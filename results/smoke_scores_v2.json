@@ -1,0 +1,1673 @@
+{
+ "summary": {
+  "n": 150,
+  "GP_mean": 0.576501058854,
+  "ER_mean": 0.019579839709774744,
+  "n_claims_skipped_total": 50
+ },
+ "cases": [
+  {
+   "case_id": "case_002",
+   "GP": 0.6764705882352942,
+   "ER": 0.3448275862068966,
+   "GF1": 0.4568023833167826,
+   "errors": {
+    "H4": 10,
+    "H1": 1,
+    "O1": 19
+   },
+   "n_checkable": 34,
+   "n_claims_skipped": 14
+  },
+  {
+   "case_id": "case_001",
+   "GP": 0.7037037037037037,
+   "ER": 0.6296296296296297,
+   "GF1": 0.6646090534979423,
+   "errors": {
+    "H3": 4,
+    "H2": 4,
+    "O1": 10
+   },
+   "n_checkable": 27,
+   "n_claims_skipped": 17
+  },
+  {
+   "case_id": "case_011",
+   "GP": 0.5538461538461539,
+   "ER": 0.7931034482758621,
+   "GF1": 0.6522252855454904,
+   "errors": {
+    "H2": 15,
+    "H4": 14,
+    "O1": 6
+   },
+   "n_checkable": 65,
+   "n_claims_skipped": 4
+  },
+  {
+   "case_id": "case_024",
+   "GP": 0.6,
+   "ER": 0.6521739130434783,
+   "GF1": 0.6250000000000001,
+   "errors": {
+    "H2": 8,
+    "H4": 8,
+    "H3": 2,
+    "O1": 8
+   },
+   "n_checkable": 45,
+   "n_claims_skipped": 12
+  },
+  {
+   "case_id": "case_013",
+   "GP": 0.3484848484848485,
+   "ER": 0.5172413793103449,
+   "GF1": 0.41641520820760414,
+   "errors": {
+    "H1": 12,
+    "H3": 16,
+    "H2": 14,
+    "H4": 1,
+    "O1": 14
+   },
+   "n_checkable": 66,
+   "n_claims_skipped": 3
+  },
+  {
+   "case_id": "case_027",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_005",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_018",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_004",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_021",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_016",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_008",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_029",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_028",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_023",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_022",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_006",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_015",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_014",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_009",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_012",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_019",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_020",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_007",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_025",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_017",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_030",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_026",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_010",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_003",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_044",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_042",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_058",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_056",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_031",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_046",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_053",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_045",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_041",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_033",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_043",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_037",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_055",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_032",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_048",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_034",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_035",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_052",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_039",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_057",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_047",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_054",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_059",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_036",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_049",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_051",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_060",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_040",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_050",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 27
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_038",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 25
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_124",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_141",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_143",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_148",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_131",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_062",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_138",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_069",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_137",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_139",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_077",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_145",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_076",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_064",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_140",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_073",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_071",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_146",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_074",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_070",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_088",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_123",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_144",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_128",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_147",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_068",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_066",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_121",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_086",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_087",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_084",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_065",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_072",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_081",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_063",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_090",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_134",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_079",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_127",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 14
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_125",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_080",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_133",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_122",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_130",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_083",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_132",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_078",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_150",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_085",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_082",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_142",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_129",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_067",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 17
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_149",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 16
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_136",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_061",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_126",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_089",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 15
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_135",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 12
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_075",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 13
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_104",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_098",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_120",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_096",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_091",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_113",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_117",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_110",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 20
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_094",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_108",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_100",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_112",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 20
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_103",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_106",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_102",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_107",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_105",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_111",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_092",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 20
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_099",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_101",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_093",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_119",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_118",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_109",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_114",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 29
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_097",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_116",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 26
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_115",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  },
+  {
+   "case_id": "case_095",
+   "GP": null,
+   "ER": 0.0,
+   "GF1": null,
+   "errors": {
+    "O1": 23
+   },
+   "n_checkable": 0,
+   "n_claims_skipped": 0
+  }
+ ]
+}

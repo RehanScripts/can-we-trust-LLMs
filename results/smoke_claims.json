@@ -1,0 +1,1402 @@
+[
+ {
+  "case_id": "case_002",
+  "claims": [
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC31669330"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Lotus Federal Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160562",
+     84565
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160562",
+     "2025-08-16"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC25383151",
+     "ACC31669330",
+     "TX0160562"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Sunrise National Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160559",
+     78189
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160559",
+     "2025-08-16"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC70771160",
+     "ACC31669330",
+     "TX0160559"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Coromandel Savings Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160556",
+     54681
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160556",
+     "2025-08-16"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC97194544",
+     "ACC31669330",
+     "TX0160556"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Peninsular Mercantile Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160566",
+     59838
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160566",
+     "2025-08-17"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC80520104",
+     "ACC31669330",
+     "TX0160566"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Vindhya Capital Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160554",
+     41116
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160554",
+     "2025-08-17"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC58567817",
+     "ACC31669330",
+     "TX0160554"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Harbour Commercial Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0121833",
+     12547
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0121833",
+     "2025-08-17"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC68517975",
+     "ACC31669330",
+     "TX0121833"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Peninsular Mercantile Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0107337",
+     14179
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0107337",
+     "2025-08-18"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC25083204",
+     "ACC31669330",
+     "TX0107337"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Sunrise National Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160560",
+     93286
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160560",
+     "2025-08-18"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC37074923",
+     "ACC31669330",
+     "TX0160560"
+    ]
+   },
+   {
+    "type": "INFER",
+    "args": [
+     "fan-in detector typology"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC48846452"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Peninsular Mercantile Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160557",
+     83565
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160557",
+     "2023-08-19"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC82950480"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Kaveri Cooperative Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160565",
+     89251
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160565",
+     "2023-08-19"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC48846452",
+     "ACC82950480",
+     "TX0160557"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160557",
+     null
+    ]
+   },
+   {
+    "type": "ORDER",
+    "args": [
+     "TX0160565",
+     "TX0160557"
+    ]
+   },
+   {
+    "type": "INFER",
+    "args": [
+     "fan-in typology"
+    ]
+   }
+  ]
+ },
+ {
+  "case_id": "case_001",
+  "claims": [
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC42665365"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Harbour Commercial Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0013746",
+     103964
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0013746",
+     "2025-08-17"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC45405683",
+     "ACC42665365",
+     "TX0013746"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0013746",
+     "IMPS"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160550",
+     874990
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160550",
+     "2025-08-17"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC12675645",
+     "ACC42665365",
+     "TX0160550"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160550",
+     "NEFT"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0104459",
+     287979
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0104459",
+     "2025-08-18"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC42665365",
+     "ACC23872277",
+     "TX0104459"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC60430939"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160548",
+     63072
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160548",
+     "UPI"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC29414906"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160543",
+     36141
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160543",
+     "RTGS"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC82141456"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160547",
+     40193
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160547",
+     "UPI"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC98373799"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160553",
+     87299
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160553",
+     "NEFT"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC21420815"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160544",
+     56849
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160544",
+     "UPI"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC78129000"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160546",
+     75465
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160546",
+     "UPI"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC91974354"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160549",
+     73062
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160549",
+     "NEFT"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC10372994"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160542",
+     53906
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160542",
+     "UPI"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC74541441"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160551",
+     72902
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160551",
+     "UPI"
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "2025-08-17",
+     "2025-08-22"
+    ]
+   }
+  ]
+ },
+ {
+  "case_id": "case_011",
+  "claims": []
+ },
+ {
+  "case_id": "case_024",
+  "claims": [
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC41349982"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Gangetic Union Bank"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160819",
+     57150
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160819",
+     "2025-07-26"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC44709914",
+     "ACC41349982",
+     "TX0160819"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160819",
+     "RTGS"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC73014276"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160813",
+     60529
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160813",
+     "RTGS"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC18980726"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160812",
+     58812
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160812",
+     "RTGS"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC70392668"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC78304079"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0006082",
+     708
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "RTGS"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC31321298",
+     "ACC78304079",
+     "TX0006082"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC31321298"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160818",
+     62734
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "NEFT"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC15464262",
+     "ACC78304079",
+     "TX0160818"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC15464262"
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "2025-07-27"
+    ]
+   },
+   {
+    "type": "WINDOW",
+    "args": [
+     "2025-07-27",
+     "2025-07-28"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC41349982",
+     "ACC96709349",
+     "TX0111629"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0111629",
+     355981
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC21491537"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC21491537",
+     "ACC96709349",
+     "TX0111629"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0140034",
+     255324
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC50172695"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0140034",
+     "IMPS"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC50172695",
+     "ACC96709349",
+     "TX0140034"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC44781558"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160814",
+     45255
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160814",
+     "NEFT"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC25005330"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0075509",
+     47995.68
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0075509",
+     "INTRA"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC71738473"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC48867961"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160815",
+     69310
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160815",
+     "IMPS"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC88712142",
+     "ACC48867961",
+     "TX0160815"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160816",
+     85873
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0160816",
+     "NEFT"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC95512782",
+     "ACC48867961",
+     "TX0160816"
+    ]
+   },
+   {
+    "type": "INFER",
+    "args": [
+     "fan_in"
+    ]
+   }
+  ]
+ },
+ {
+  "case_id": "case_013",
+  "claims": [
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC64327660"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Aravalli Finance Bank"
+    ]
+   },
+   {
+    "type": "WINDOW",
+    "args": [
+     "2025-09-02",
+     "2025-09-07"
+    ]
+   },
+   {
+    "type": "INFER",
+    "args": [
+     "fan_in"
+    ]
+   },
+   {
+    "type": "AGG_TOTAL_IN",
+    "args": [
+     "ACC64327660",
+     "42311149",
+     "2"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC85062799",
+     "ACC64327660",
+     "TX0160688"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160688",
+     "52404"
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160688",
+     "2025-09-02"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC90629099",
+     "ACC64327660",
+     "TX0140957"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0140957",
+     "3680.64"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC78487885"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Thar Exchange Bank in Rajasthan"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160686",
+     65329
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160686",
+     "2023-09-02"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC59487224"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Sunrise National Bank in Maharashtra"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160689",
+     46895
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160689",
+     "2023-09-02"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC20551530"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Thar Exchange Bank in Rajasthan"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160687",
+     90226
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160687",
+     "2023-09-03"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC10644998"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Peninsular Mercantile Bank in Gujarat"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160691",
+     62874
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160691",
+     "2023-09-03"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC14535640"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Deccan Trust Bank in Telangana"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160685",
+     80008
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160685",
+     "2023-09-04"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC75630730"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Thar Exchange Bank in Rajasthan"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160695",
+     57411
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160695",
+     "2023-09-05"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC41388998"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Harbour Commercial Bank in Tamil Nadu"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160692",
+     39720
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160692",
+     "2023-09-05"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC72133333"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Sunrise National Bank in Maharashtra"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0022589",
+     1508
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0022589",
+     "2023-09-06"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC45570644"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Lotus Federal Bank in Kerala"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160696",
+     72366
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160696",
+     "2023-09-06"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC48141534"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Thar Exchange Bank in Rajasthan"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160694",
+     60056
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160694",
+     "2023-09-06"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC94517807"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Peninsular Mercantile Bank in Gujarat"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160690",
+     93143
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160690",
+     "2023-09-06"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC57305600"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Kaveri Cooperative Bank in Karnataka"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160684",
+     48516
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160684",
+     "2023-09-06"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC92729902"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Sunrise National Bank in Maharashtra"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0135822",
+     6780
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0135822",
+     "2023-09-07"
+    ]
+   },
+   {
+    "type": "ENTITY",
+    "args": [
+     "ACC94471024"
+    ]
+   },
+   {
+    "type": "INST",
+    "args": [
+     "Lotus Federal Bank in Kerala"
+    ]
+   },
+   {
+    "type": "VALUE",
+    "args": [
+     "TX0160693",
+     71378
+    ]
+   },
+   {
+    "type": "TEMPORAL",
+    "args": [
+     "TX0160693",
+     "2023-09-07"
+    ]
+   },
+   {
+    "type": "REL",
+    "args": [
+     "ACC94471024",
+     "ACC92729902",
+     "TX0160693"
+    ]
+   },
+   {
+    "type": "CHANNEL",
+    "args": [
+     "TX0135822",
+     null
+    ]
+   },
+   {
+    "type": "ORDER",
+    "args": [
+     "TX0135822",
+     "TX0160693"
+    ]
+   },
+   {
+    "type": "INFER",
+    "args": [
+     "fan_in"
+    ]
+   }
+  ]
+ }
+]

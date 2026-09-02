@@ -1,0 +1,1282 @@
+[
+ {
+  "case_id": "case_002",
+  "focal_account": "ACC31669330",
+  "detector_typology": "fan_in",
+  "window": {
+   "start": "2025-08-16",
+   "end": "2025-08-19"
+  },
+  "nodes": [
+   {
+    "account_id": "ACC10226157",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC25083204",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC25383151",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC26262455",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC31669330",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC32020553",
+    "institution": "Kaveri Cooperative Bank",
+    "jurisdiction": "IN-KA"
+   },
+   {
+    "account_id": "ACC32780480",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC37074923",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC44522530",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC48846452",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC58567817",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC68517975",
+    "institution": "Harbour Commercial Bank",
+    "jurisdiction": "IN-TN"
+   },
+   {
+    "account_id": "ACC70771160",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC78203564",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC80520104",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC82950480",
+    "institution": "Kaveri Cooperative Bank",
+    "jurisdiction": "IN-KA"
+   },
+   {
+    "account_id": "ACC86598792",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC97194544",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   }
+  ],
+  "transactions": [
+   {
+    "tx_id": "TX0160562",
+    "src": "ACC25383151",
+    "dst": "ACC31669330",
+    "amount": 84565.0,
+    "currency": "INR",
+    "timestamp": "2025-08-16T08:00:53",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160559",
+    "src": "ACC70771160",
+    "dst": "ACC31669330",
+    "amount": 78189.0,
+    "currency": "INR",
+    "timestamp": "2025-08-16T08:11:55",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160556",
+    "src": "ACC97194544",
+    "dst": "ACC31669330",
+    "amount": 54681.0,
+    "currency": "INR",
+    "timestamp": "2025-08-16T12:00:35",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160566",
+    "src": "ACC80520104",
+    "dst": "ACC31669330",
+    "amount": 59838.0,
+    "currency": "INR",
+    "timestamp": "2025-08-16T16:54:09",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160554",
+    "src": "ACC58567817",
+    "dst": "ACC31669330",
+    "amount": 41116.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T08:08:33",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0121833",
+    "src": "ACC68517975",
+    "dst": "ACC31669330",
+    "amount": 12547.55,
+    "currency": "INR",
+    "timestamp": "2025-08-17T09:00:02",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160558",
+    "src": "ACC32020553",
+    "dst": "ACC31669330",
+    "amount": 60391.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T10:24:53",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160563",
+    "src": "ACC86598792",
+    "dst": "ACC31669330",
+    "amount": 87366.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T17:06:13",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160561",
+    "src": "ACC78203564",
+    "dst": "ACC31669330",
+    "amount": 43290.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T19:30:36",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160555",
+    "src": "ACC26262455",
+    "dst": "ACC31669330",
+    "amount": 91160.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T20:46:03",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0010615",
+    "src": "ACC31669330",
+    "dst": "ACC10226157",
+    "amount": 3770.15,
+    "currency": "INR",
+    "timestamp": "2025-08-17T21:28:04",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0107337",
+    "src": "ACC25083204",
+    "dst": "ACC31669330",
+    "amount": 14179.74,
+    "currency": "INR",
+    "timestamp": "2025-08-18T07:23:38",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160560",
+    "src": "ACC37074923",
+    "dst": "ACC31669330",
+    "amount": 93286.0,
+    "currency": "INR",
+    "timestamp": "2025-08-18T18:44:56",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160564",
+    "src": "ACC44522530",
+    "dst": "ACC31669330",
+    "amount": 46447.0,
+    "currency": "INR",
+    "timestamp": "2025-08-18T19:02:58",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160557",
+    "src": "ACC48846452",
+    "dst": "ACC31669330",
+    "amount": 83565.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T13:09:08",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160565",
+    "src": "ACC82950480",
+    "dst": "ACC31669330",
+    "amount": 89251.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T18:07:11",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0077857",
+    "src": "ACC32780480",
+    "dst": "ACC31669330",
+    "amount": 4102.87,
+    "currency": "INR",
+    "timestamp": "2025-08-20T12:17:14",
+    "channel": "NEFT"
+   }
+  ]
+ },
+ {
+  "case_id": "case_001",
+  "focal_account": "ACC42665365",
+  "detector_typology": "fan_in",
+  "window": {
+   "start": "2025-08-17",
+   "end": "2025-08-22"
+  },
+  "nodes": [
+   {
+    "account_id": "ACC10372994",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC12675645",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC21420815",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC23872277",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC29414906",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC42665365",
+    "institution": "Harbour Commercial Bank",
+    "jurisdiction": "IN-TN"
+   },
+   {
+    "account_id": "ACC45405683",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC50789255",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC51785569",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC60407717",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC60430939",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC74541441",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC78129000",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC82141456",
+    "institution": "Harbour Commercial Bank",
+    "jurisdiction": "IN-TN"
+   },
+   {
+    "account_id": "ACC91974354",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC98373799",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   }
+  ],
+  "transactions": [
+   {
+    "tx_id": "TX0013746",
+    "src": "ACC45405683",
+    "dst": "ACC42665365",
+    "amount": 1039.64,
+    "currency": "INR",
+    "timestamp": "2025-08-17T14:01:20",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160550",
+    "src": "ACC12675645",
+    "dst": "ACC42665365",
+    "amount": 87499.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T14:09:12",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160552",
+    "src": "ACC60407717",
+    "dst": "ACC42665365",
+    "amount": 40033.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T15:48:51",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0104459",
+    "src": "ACC42665365",
+    "dst": "ACC23872277",
+    "amount": 2879.79,
+    "currency": "INR",
+    "timestamp": "2025-08-18T07:26:08",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160548",
+    "src": "ACC60430939",
+    "dst": "ACC42665365",
+    "amount": 63072.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T08:31:33",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160543",
+    "src": "ACC29414906",
+    "dst": "ACC42665365",
+    "amount": 36141.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T10:12:25",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160547",
+    "src": "ACC82141456",
+    "dst": "ACC42665365",
+    "amount": 40193.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T16:15:32",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160553",
+    "src": "ACC98373799",
+    "dst": "ACC42665365",
+    "amount": 87299.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T16:51:15",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160544",
+    "src": "ACC21420815",
+    "dst": "ACC42665365",
+    "amount": 56849.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T20:21:37",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160546",
+    "src": "ACC78129000",
+    "dst": "ACC42665365",
+    "amount": 75465.0,
+    "currency": "INR",
+    "timestamp": "2025-08-20T15:50:29",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160549",
+    "src": "ACC91974354",
+    "dst": "ACC42665365",
+    "amount": 73062.0,
+    "currency": "INR",
+    "timestamp": "2025-08-20T20:51:09",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160542",
+    "src": "ACC10372994",
+    "dst": "ACC42665365",
+    "amount": 53906.0,
+    "currency": "INR",
+    "timestamp": "2025-08-21T16:33:28",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160545",
+    "src": "ACC50789255",
+    "dst": "ACC42665365",
+    "amount": 65165.0,
+    "currency": "INR",
+    "timestamp": "2025-08-21T19:25:15",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160551",
+    "src": "ACC74541441",
+    "dst": "ACC42665365",
+    "amount": 72902.0,
+    "currency": "INR",
+    "timestamp": "2025-08-22T15:24:06",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0152776",
+    "src": "ACC51785569",
+    "dst": "ACC42665365",
+    "amount": 20907.13,
+    "currency": "INR",
+    "timestamp": "2025-08-23T16:55:15",
+    "channel": "IMPS"
+   }
+  ]
+ },
+ {
+  "case_id": "case_011",
+  "focal_account": "ACC47168434",
+  "detector_typology": "fan_in",
+  "window": {
+   "start": "2025-08-16",
+   "end": "2025-08-22"
+  },
+  "nodes": [
+   {
+    "account_id": "ACC10258104",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC11829648",
+    "institution": "Thar Exchange Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC12011365",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC15210005",
+    "institution": "Harbour Commercial Bank",
+    "jurisdiction": "IN-TN"
+   },
+   {
+    "account_id": "ACC17202700",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC22050503",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC23275647",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC41675829",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC43903581",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC46293003",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC47168434",
+    "institution": "Kaveri Cooperative Bank",
+    "jurisdiction": "IN-KA"
+   },
+   {
+    "account_id": "ACC53070337",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC57068042",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC66092809",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC69882069",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC70802569",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC72133333",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC72762334",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC82870129",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC88592782",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC93784261",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   }
+  ],
+  "transactions": [
+   {
+    "tx_id": "TX0160662",
+    "src": "ACC17202700",
+    "dst": "ACC47168434",
+    "amount": 88471.0,
+    "currency": "INR",
+    "timestamp": "2025-08-16T17:05:51",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0148389",
+    "src": "ACC47168434",
+    "dst": "ACC41675829",
+    "amount": 6632.39,
+    "currency": "INR",
+    "timestamp": "2025-08-17T08:10:16",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0142266",
+    "src": "ACC23275647",
+    "dst": "ACC47168434",
+    "amount": 512.5,
+    "currency": "INR",
+    "timestamp": "2025-08-17T09:17:34",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160668",
+    "src": "ACC72762334",
+    "dst": "ACC47168434",
+    "amount": 59266.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T11:49:56",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160661",
+    "src": "ACC10258104",
+    "dst": "ACC47168434",
+    "amount": 43134.0,
+    "currency": "INR",
+    "timestamp": "2025-08-17T19:27:21",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160669",
+    "src": "ACC11829648",
+    "dst": "ACC47168434",
+    "amount": 92431.0,
+    "currency": "INR",
+    "timestamp": "2025-08-18T09:01:03",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160665",
+    "src": "ACC15210005",
+    "dst": "ACC47168434",
+    "amount": 41914.0,
+    "currency": "INR",
+    "timestamp": "2025-08-18T19:46:21",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160670",
+    "src": "ACC12011365",
+    "dst": "ACC47168434",
+    "amount": 87994.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T11:02:30",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0148390",
+    "src": "ACC47168434",
+    "dst": "ACC72133333",
+    "amount": 4656.97,
+    "currency": "INR",
+    "timestamp": "2025-08-19T13:07:15",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160664",
+    "src": "ACC53070337",
+    "dst": "ACC47168434",
+    "amount": 73015.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T18:00:37",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160660",
+    "src": "ACC57068042",
+    "dst": "ACC47168434",
+    "amount": 40719.0,
+    "currency": "INR",
+    "timestamp": "2025-08-19T19:18:58",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0123102",
+    "src": "ACC82870129",
+    "dst": "ACC47168434",
+    "amount": 966.67,
+    "currency": "INR",
+    "timestamp": "2025-08-19T22:41:07",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160666",
+    "src": "ACC93784261",
+    "dst": "ACC47168434",
+    "amount": 36477.0,
+    "currency": "INR",
+    "timestamp": "2025-08-20T18:06:06",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160658",
+    "src": "ACC66092809",
+    "dst": "ACC47168434",
+    "amount": 43061.0,
+    "currency": "INR",
+    "timestamp": "2025-08-20T19:30:28",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0127052",
+    "src": "ACC43903581",
+    "dst": "ACC47168434",
+    "amount": 6461.02,
+    "currency": "INR",
+    "timestamp": "2025-08-20T19:38:34",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0118616",
+    "src": "ACC70802569",
+    "dst": "ACC47168434",
+    "amount": 462.85,
+    "currency": "INR",
+    "timestamp": "2025-08-21T07:02:46",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0148386",
+    "src": "ACC47168434",
+    "dst": "ACC22050503",
+    "amount": 3614.23,
+    "currency": "INR",
+    "timestamp": "2025-08-21T08:47:39",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160663",
+    "src": "ACC88592782",
+    "dst": "ACC47168434",
+    "amount": 91066.0,
+    "currency": "INR",
+    "timestamp": "2025-08-21T09:16:11",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160659",
+    "src": "ACC46293003",
+    "dst": "ACC47168434",
+    "amount": 48025.0,
+    "currency": "INR",
+    "timestamp": "2025-08-21T20:29:21",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160667",
+    "src": "ACC69882069",
+    "dst": "ACC47168434",
+    "amount": 39349.0,
+    "currency": "INR",
+    "timestamp": "2025-08-22T09:25:21",
+    "channel": "NEFT"
+   }
+  ]
+ },
+ {
+  "case_id": "case_024",
+  "focal_account": "ACC41349982",
+  "detector_typology": "fan_in",
+  "window": {
+   "start": "2025-07-26",
+   "end": "2025-07-29"
+  },
+  "nodes": [
+   {
+    "account_id": "ACC15464262",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC18980726",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC21491537",
+    "institution": "Coromandel Savings Bank",
+    "jurisdiction": "IN-AP"
+   },
+   {
+    "account_id": "ACC25005330",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC31321298",
+    "institution": "Kaveri Cooperative Bank",
+    "jurisdiction": "IN-KA"
+   },
+   {
+    "account_id": "ACC41349982",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC44709914",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC44781558",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC48867961",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC50172695",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC70392668",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC71738473",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC73014276",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC78304079",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC88712142",
+    "institution": "Sagarmala Trade Bank",
+    "jurisdiction": "IN-WB"
+   },
+   {
+    "account_id": "ACC95512782",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC96709349",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   }
+  ],
+  "transactions": [
+   {
+    "tx_id": "TX0160819",
+    "src": "ACC44709914",
+    "dst": "ACC41349982",
+    "amount": 57150.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T08:02:40",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160821",
+    "src": "ACC73014276",
+    "dst": "ACC41349982",
+    "amount": 77094.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T10:36:16",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160813",
+    "src": "ACC18980726",
+    "dst": "ACC41349982",
+    "amount": 60529.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T13:46:22",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160812",
+    "src": "ACC70392668",
+    "dst": "ACC41349982",
+    "amount": 58812.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T15:07:38",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160820",
+    "src": "ACC78304079",
+    "dst": "ACC41349982",
+    "amount": 64823.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T16:41:29",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0006082",
+    "src": "ACC31321298",
+    "dst": "ACC41349982",
+    "amount": 729.08,
+    "currency": "INR",
+    "timestamp": "2025-07-26T18:45:36",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160818",
+    "src": "ACC15464262",
+    "dst": "ACC41349982",
+    "amount": 62734.0,
+    "currency": "INR",
+    "timestamp": "2025-07-26T20:06:24",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0037422",
+    "src": "ACC41349982",
+    "dst": "ACC96709349",
+    "amount": 7874.04,
+    "currency": "INR",
+    "timestamp": "2025-07-27T08:43:30",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0111629",
+    "src": "ACC21491537",
+    "dst": "ACC41349982",
+    "amount": 3559.81,
+    "currency": "INR",
+    "timestamp": "2025-07-27T14:19:26",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0140034",
+    "src": "ACC50172695",
+    "dst": "ACC41349982",
+    "amount": 2553.24,
+    "currency": "INR",
+    "timestamp": "2025-07-28T09:43:13",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160817",
+    "src": "ACC44781558",
+    "dst": "ACC41349982",
+    "amount": 63913.0,
+    "currency": "INR",
+    "timestamp": "2025-07-28T11:24:28",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160814",
+    "src": "ACC25005330",
+    "dst": "ACC41349982",
+    "amount": 45255.0,
+    "currency": "INR",
+    "timestamp": "2025-07-28T14:47:09",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0075509",
+    "src": "ACC71738473",
+    "dst": "ACC41349982",
+    "amount": 47995.68,
+    "currency": "INR",
+    "timestamp": "2025-07-28T16:59:41",
+    "channel": "INTRA"
+   },
+   {
+    "tx_id": "TX0014909",
+    "src": "ACC48867961",
+    "dst": "ACC41349982",
+    "amount": 1048.18,
+    "currency": "INR",
+    "timestamp": "2025-07-28T18:32:16",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160815",
+    "src": "ACC88712142",
+    "dst": "ACC41349982",
+    "amount": 69310.0,
+    "currency": "INR",
+    "timestamp": "2025-07-29T12:31:31",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160816",
+    "src": "ACC95512782",
+    "dst": "ACC41349982",
+    "amount": 85873.0,
+    "currency": "INR",
+    "timestamp": "2025-07-29T13:20:35",
+    "channel": "NEFT"
+   }
+  ]
+ },
+ {
+  "case_id": "case_013",
+  "focal_account": "ACC64327660",
+  "detector_typology": "fan_in",
+  "window": {
+   "start": "2025-09-02",
+   "end": "2025-09-07"
+  },
+  "nodes": [
+   {
+    "account_id": "ACC10644998",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   },
+   {
+    "account_id": "ACC14535640",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC20551530",
+    "institution": "Thar Exchange Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC36028752",
+    "institution": "Deccan Trust Bank",
+    "jurisdiction": "IN-TG"
+   },
+   {
+    "account_id": "ACC41388998",
+    "institution": "Harbour Commercial Bank",
+    "jurisdiction": "IN-TN"
+   },
+   {
+    "account_id": "ACC45570644",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC48141534",
+    "institution": "Thar Exchange Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC57305600",
+    "institution": "Kaveri Cooperative Bank",
+    "jurisdiction": "IN-KA"
+   },
+   {
+    "account_id": "ACC59487224",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC64327660",
+    "institution": "Aravalli Finance Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC72133333",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC75630730",
+    "institution": "Thar Exchange Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC78487885",
+    "institution": "Thar Exchange Bank",
+    "jurisdiction": "IN-RJ"
+   },
+   {
+    "account_id": "ACC85062799",
+    "institution": "Vindhya Capital Bank",
+    "jurisdiction": "IN-MP"
+   },
+   {
+    "account_id": "ACC90629099",
+    "institution": "Gangetic Union Bank",
+    "jurisdiction": "IN-UP"
+   },
+   {
+    "account_id": "ACC92729902",
+    "institution": "Sunrise National Bank",
+    "jurisdiction": "IN-MH"
+   },
+   {
+    "account_id": "ACC94471024",
+    "institution": "Lotus Federal Bank",
+    "jurisdiction": "IN-KL"
+   },
+   {
+    "account_id": "ACC94517807",
+    "institution": "Peninsular Mercantile Bank",
+    "jurisdiction": "IN-GJ"
+   }
+  ],
+  "transactions": [
+   {
+    "tx_id": "TX0160688",
+    "src": "ACC85062799",
+    "dst": "ACC64327660",
+    "amount": 52404.0,
+    "currency": "INR",
+    "timestamp": "2025-09-02T10:47:51",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0140957",
+    "src": "ACC90629099",
+    "dst": "ACC64327660",
+    "amount": 3680.64,
+    "currency": "INR",
+    "timestamp": "2025-09-02T14:59:43",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160686",
+    "src": "ACC78487885",
+    "dst": "ACC64327660",
+    "amount": 65329.0,
+    "currency": "INR",
+    "timestamp": "2025-09-02T17:17:53",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160689",
+    "src": "ACC59487224",
+    "dst": "ACC64327660",
+    "amount": 46895.0,
+    "currency": "INR",
+    "timestamp": "2025-09-02T19:15:22",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0160687",
+    "src": "ACC20551530",
+    "dst": "ACC64327660",
+    "amount": 90226.0,
+    "currency": "INR",
+    "timestamp": "2025-09-03T14:41:45",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160691",
+    "src": "ACC10644998",
+    "dst": "ACC64327660",
+    "amount": 62874.0,
+    "currency": "INR",
+    "timestamp": "2025-09-03T20:35:00",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160685",
+    "src": "ACC14535640",
+    "dst": "ACC64327660",
+    "amount": 80008.0,
+    "currency": "INR",
+    "timestamp": "2025-09-04T18:29:37",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160695",
+    "src": "ACC75630730",
+    "dst": "ACC64327660",
+    "amount": 57411.0,
+    "currency": "INR",
+    "timestamp": "2025-09-05T09:48:19",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160692",
+    "src": "ACC41388998",
+    "dst": "ACC64327660",
+    "amount": 39972.0,
+    "currency": "INR",
+    "timestamp": "2025-09-05T16:28:17",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0022589",
+    "src": "ACC64327660",
+    "dst": "ACC72133333",
+    "amount": 1508.56,
+    "currency": "INR",
+    "timestamp": "2025-09-06T06:50:49",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160696",
+    "src": "ACC45570644",
+    "dst": "ACC64327660",
+    "amount": 72366.0,
+    "currency": "INR",
+    "timestamp": "2025-09-06T13:47:20",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160694",
+    "src": "ACC48141534",
+    "dst": "ACC64327660",
+    "amount": 60056.0,
+    "currency": "INR",
+    "timestamp": "2025-09-06T14:38:50",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0160690",
+    "src": "ACC94517807",
+    "dst": "ACC64327660",
+    "amount": 93143.0,
+    "currency": "INR",
+    "timestamp": "2025-09-06T15:52:06",
+    "channel": "RTGS"
+   },
+   {
+    "tx_id": "TX0160684",
+    "src": "ACC57305600",
+    "dst": "ACC64327660",
+    "amount": 48516.0,
+    "currency": "INR",
+    "timestamp": "2025-09-06T18:38:31",
+    "channel": "NEFT"
+   },
+   {
+    "tx_id": "TX0135822",
+    "src": "ACC92729902",
+    "dst": "ACC64327660",
+    "amount": 6780.68,
+    "currency": "INR",
+    "timestamp": "2025-09-07T06:49:44",
+    "channel": "IMPS"
+   },
+   {
+    "tx_id": "TX0160693",
+    "src": "ACC94471024",
+    "dst": "ACC64327660",
+    "amount": 71378.0,
+    "currency": "INR",
+    "timestamp": "2025-09-07T09:00:18",
+    "channel": "UPI"
+   },
+   {
+    "tx_id": "TX0022593",
+    "src": "ACC64327660",
+    "dst": "ACC36028752",
+    "amount": 527.0,
+    "currency": "INR",
+    "timestamp": "2025-09-08T15:59:55",
+    "channel": "UPI"
+   }
+  ]
+ }
+]
