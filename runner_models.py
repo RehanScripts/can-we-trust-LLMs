@@ -1,21 +1,17 @@
-"""Model-arm runner (arms G and F) for strbench-repro.
+"""Runner for LLM narrators and the LLM claim extractor.
 
-Anthropic's assistant cannot execute model arms in its sandbox (no network /
-credentials), so this script is provided for the authors' own infrastructure.
-It is endpoint-agnostic: any OpenAI-/Anthropic-style chat endpoint works.
+Endpoint-agnostic: any OpenAI-/Anthropic-style chat endpoint works.
 
 Usage:
   export STRB_URL="https://api.example.com/v1/chat/completions"
   export STRB_KEY="..."
-  export STRB_MODEL="gemma-2-9b-it"          # arm G, or a frontier model for F
+  export STRB_MODEL="gemma-2-9b-it"
   python3 runner_models.py generate results/bench_seed7_evidence.json out_gen.json
   python3 runner_models.py extract  out_gen.json out_claims.json
   python3 runner_models.py score    out_claims.json results/bench_seed7_evidence.json \
                                     results/bench_seed7_groundtruth.json out_scores.json
 
-Prompts below are frozen re-statements of the paper's Appendix A / B protocols;
-before any scored run, diff them against the archive copies and smoke-test on
-5 cases with manual inspection (per the pre-registered protocol).
+The prompts are those of Appendices A and B. Smoke-test on a few cases and read the output before a scored run.
 """
 
 import json

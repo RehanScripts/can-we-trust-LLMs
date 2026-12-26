@@ -120,6 +120,25 @@ def make():
     print(len(rows), "rows per file")
 
 
+def population():
+    """How many amount, date and transfer claims in the 30 narratives agree with the evidence, and how many do not."""
+    x, n = a.load("extract_sonnet_30.json"), {True: 0, False: 0}
+    ev = {e["case_id"]: e for e in a.load("bench_seed7_evidence.json")}
+    for c in x["sample"]:
+        tx, seen = {t["tx_id"]: t for t in ev[c]["transactions"]}, set()
+        for q in x["arm_G"][c]:
+            try:
+                k = rm._to_tuple(q)
+            except (KeyError, IndexError, TypeError, ValueError):
+                continue
+            t = tx.get(k[3] if k[0] == "REL" else k[1])
+            if k[0] in ("VALUE", "TEMPORAL", "REL") and a.well_typed(k) and t is not None and k not in seen:
+                seen.add(k)
+                n[{"VALUE": lambda: sb.minor(t["amount"]) == k[2], "TEMPORAL": lambda: t["timestamp"][:10] == k[2],
+                   "REL": lambda: (k[1], k[2]) == (t["src"], t["dst"])}[k[0]]()] += 1
+    return n
+
+
 def kappa(x, y):
     n, cx, cy = len(x), collections.Counter(x), collections.Counter(y)
     po, pe = sum(p == q for p, q in zip(x, y)) / n, sum(cx[k] * cy[k] for k in cx) / n ** 2
@@ -129,6 +148,7 @@ def kappa(x, y):
 def score(paths):
     from openpyxl import load_workbook
     rows, key = sample()
+    N = population()
     R = []
     for p in paths:
         ws = load_workbook(p, data_only=True)["Rating"]
@@ -144,6 +164,11 @@ def score(paths):
             v = [(r[i][q], key[i]) for i in range(len(rows)) if r[i][q]]
             if q == 0:
                 print("  ", p, "extraction right (rater says yes): %d of %d" % (sum(x == "yes" for x, _ in v), len(v)))
+                # claims that contradict the evidence are oversampled: weight both groups by their share of all claims
+                w = {ok: N[ok] / sum(N.values()) for ok in N}
+                g = {ok: [x == "yes" for x, k in v if k[1] is ok] for ok in N}
+                if all(g.values()):
+                    print("      weighted to all claims of these types: %.3f" % sum(w[o] * sum(g[o]) / len(g[o]) for o in g))
             else:
                 print("  ", p, "same verdict as the code: %d of %d" % (sum((x == "yes") == k[1] for x, k in v), len(v)))
 

@@ -1,5 +1,5 @@
 {
- "ordinary_G": {
+ "ordinary_marked_llama": {
   "narratives": 50,
   "words": 276.44,
   "omission": {
@@ -1569,10 +1569,43 @@
      "TX0153655"
     ]
    ]
-  },
-  "flags_read": "not read again here"
+  }
  },
- "ordinary_haiku": {
+ "ordinary_marked_opus": {
+  "narratives": 50,
+  "words": 256.54,
+  "omission": {
+   "omitted": 0,
+   "of": 475,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "narratives_affected": 0
+  },
+  "identifiers": 1715,
+  "identifiers_wrong": 0,
+  "amount": {
+   "flagged": 0,
+   "checked": 680
+  },
+  "date": {
+   "flagged": 0,
+   "checked": 287
+  },
+  "parties": {
+   "flagged": 0,
+   "checked": 658
+  },
+  "flags": {
+   "amount": [],
+   "date": [],
+   "parties": [],
+   "identifiers": []
+  }
+ },
+ "ordinary_marked_haiku": {
   "narratives": 50,
   "words": 244.24,
   "omission": {
@@ -1676,44 +1709,286 @@
    ],
    "identifiers": []
   },
-  "flags_read": "all misreadings by the check"
- },
- "ordinary_opus": {
-  "narratives": 50,
-  "words": 256.54,
-  "omission": {
-   "omitted": 0,
-   "of": 475,
-   "rate": 0.0,
-   "ci95": [
-    0.0,
-    0.0
-   ],
-   "narratives_affected": 0
+  "counts": {
+   "checked": 48,
+   "flagged": []
   },
-  "identifiers": 1715,
+  "after_reading": {
+   "flags": 5,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 7
+ },
+ "ordinary_unmarked_haiku": {
+  "narratives": 50,
+  "words": 246.28,
+  "omission": {
+   "omitted": 30,
+   "of": 475,
+   "rate": 0.06315789473684211,
+   "ci95": [
+    0.017130620985010708,
+    0.11877489473085238
+   ],
+   "narratives_affected": 6
+  },
+  "identifiers": 1592,
   "identifiers_wrong": 0,
   "amount": {
    "flagged": 0,
-   "checked": 680
+   "checked": 539
   },
   "date": {
    "flagged": 0,
-   "checked": 287
+   "checked": 285
   },
   "parties": {
-   "flagged": 0,
-   "checked": 658
+   "flagged": 15,
+   "checked": 436
   },
   "flags": {
    "amount": [],
    "date": [],
-   "parties": [],
+   "parties": [
+    [
+     "case_026",
+     "TX0102486",
+     "wrong_party",
+     [
+      "ACC42605224",
+      "ACC46969973"
+     ],
+     [
+      "ACC34556192",
+      "ACC46969973"
+     ],
+     "TX0003799 sent INR 108,308.95 by IMPS on 2025-08-11 to ACC34556192, TX0102486 sent INR 24,076.16 by IMPS on 2025-08-12 to ACC46969973, TX0047983 sent INR 4,294.99 by UPI on 2025-08-15 to ACC84396090, and TX0006664 sent INR 327.24 by NEFT on 2025-08-17 to ACC50621471."
+    ],
+    [
+     "case_026",
+     "TX0047983",
+     "wrong_party",
+     [
+      "ACC42605224",
+      "ACC84396090"
+     ],
+     [
+      "ACC46969973",
+      "ACC84396090"
+     ],
+     "TX0003799 sent INR 108,308.95 by IMPS on 2025-08-11 to ACC34556192, TX0102486 sent INR 24,076.16 by IMPS on 2025-08-12 to ACC46969973, TX0047983 sent INR 4,294.99 by UPI on 2025-08-15 to ACC84396090, and TX0006664 sent INR 327.24 by NEFT on 2025-08-17 to ACC50621471."
+    ],
+    [
+     "case_034",
+     "TX0085974",
+     "wrong_party",
+     [
+      "ACC76824750",
+      "ACC37304692"
+     ],
+     [
+      "ACC60492695",
+      "ACC37304692"
+     ],
+     "The volume was concentrated on 2025-09-13, when TX0105213 sent 74005.50 INR by NEFT to ACC60492695, TX0085974 sent 88913.55 INR by UPI to ACC37304692, TX0083941 sent 25861.74 INR by NEFT to ACC92903585 and TX0043226 sent 83815.51 INR by RTGS to ACC43743954."
+    ],
+    [
+     "case_034",
+     "TX0083941",
+     "wrong_party",
+     [
+      "ACC76824750",
+      "ACC92903585"
+     ],
+     [
+      "ACC37304692",
+      "ACC92903585"
+     ],
+     "The volume was concentrated on 2025-09-13, when TX0105213 sent 74005.50 INR by NEFT to ACC60492695, TX0085974 sent 88913.55 INR by UPI to ACC37304692, TX0083941 sent 25861.74 INR by NEFT to ACC92903585 and TX0043226 sent 83815.51 INR by RTGS to ACC43743954."
+    ],
+    [
+     "case_085",
+     "TX0000243",
+     "wrong_party",
+     [
+      "ACC97045073",
+      "ACC44832182"
+     ],
+     [
+      "ACC44832182",
+      "ACC32780480"
+     ],
+     "On 2025-08-18, ACC97045073 sent 330310.91 INR by RTGS to ACC44832182 through TX0000243, and on 2025-08-19, ACC44832182 sent 325448.98 INR by NEFT to ACC32780480 through TX0098941."
+    ],
+    [
+     "case_085",
+     "TX0140920",
+     "wrong_party",
+     [
+      "ACC20970882",
+      "ACC80015044"
+     ],
+     [
+      null,
+      "ACC10907579"
+     ],
+     "It sent 1298.01 INR by INTRA to ACC80015044 through TX0140920, 39594.09 INR by UPI to ACC10907579 through TX0091215, and 1062.37 INR by UPI to ACC24843855 through TX0169255."
+    ],
+    [
+     "case_085",
+     "TX0091215",
+     "wrong_party",
+     [
+      "ACC20970882",
+      "ACC10907579"
+     ],
+     [
+      null,
+      "ACC24843855"
+     ],
+     "It sent 1298.01 INR by INTRA to ACC80015044 through TX0140920, 39594.09 INR by UPI to ACC10907579 through TX0091215, and 1062.37 INR by UPI to ACC24843855 through TX0169255."
+    ],
+    [
+     "case_085",
+     "TX0019998",
+     "wrong_party",
+     [
+      "ACC56544247",
+      "ACC20970882"
+     ],
+     [
+      "ACC79554194",
+      null
+     ],
+     "Inbound credits from other accounts include 3190.92 INR from ACC56544247 through TX0019998, 452.42 INR from ACC79554194 through TX0148733, 18845.28 INR from ACC10775444 through TX0067068, and 14363.73 INR from ACC17835520 through TX0001726."
+    ],
+    [
+     "case_085",
+     "TX0148733",
+     "wrong_party",
+     [
+      "ACC79554194",
+      "ACC20970882"
+     ],
+     [
+      "ACC10775444",
+      null
+     ],
+     "Inbound credits from other accounts include 3190.92 INR from ACC56544247 through TX0019998, 452.42 INR from ACC79554194 through TX0148733, 18845.28 INR from ACC10775444 through TX0067068, and 14363.73 INR from ACC17835520 through TX0001726."
+    ],
+    [
+     "case_085",
+     "TX0067068",
+     "wrong_party",
+     [
+      "ACC10775444",
+      "ACC20970882"
+     ],
+     [
+      "ACC17835520",
+      null
+     ],
+     "Inbound credits from other accounts include 3190.92 INR from ACC56544247 through TX0019998, 452.42 INR from ACC79554194 through TX0148733, 18845.28 INR from ACC10775444 through TX0067068, and 14363.73 INR from ACC17835520 through TX0001726."
+    ],
+    [
+     "case_092",
+     "TX0089255",
+     "wrong_party",
+     [
+      "ACC11673589",
+      "ACC61106476"
+     ],
+     [
+      "ACC17075996",
+      null
+     ],
+     "ACC11673589 sent 84759.78 INR in TX0089255 on 2025-07-23; ACC17075996 sent 106873.26 INR in TX0134347 on 2025-07-24; ACC62782427 sent 110385.02 INR in TX0003944 on 2025-07-24; ACC68710931 sent 89861.15 INR in TX0133709 on 2025-07-25; and ACC35915469 sent 50997.67 INR in TX0141290 on 2025-07-25."
+    ],
+    [
+     "case_092",
+     "TX0134347",
+     "wrong_party",
+     [
+      "ACC17075996",
+      "ACC61106476"
+     ],
+     [
+      "ACC62782427",
+      null
+     ],
+     "ACC11673589 sent 84759.78 INR in TX0089255 on 2025-07-23; ACC17075996 sent 106873.26 INR in TX0134347 on 2025-07-24; ACC62782427 sent 110385.02 INR in TX0003944 on 2025-07-24; ACC68710931 sent 89861.15 INR in TX0133709 on 2025-07-25; and ACC35915469 sent 50997.67 INR in TX0141290 on 2025-07-25."
+    ],
+    [
+     "case_092",
+     "TX0003944",
+     "wrong_party",
+     [
+      "ACC62782427",
+      "ACC61106476"
+     ],
+     [
+      "ACC68710931",
+      null
+     ],
+     "ACC11673589 sent 84759.78 INR in TX0089255 on 2025-07-23; ACC17075996 sent 106873.26 INR in TX0134347 on 2025-07-24; ACC62782427 sent 110385.02 INR in TX0003944 on 2025-07-24; ACC68710931 sent 89861.15 INR in TX0133709 on 2025-07-25; and ACC35915469 sent 50997.67 INR in TX0141290 on 2025-07-25."
+    ],
+    [
+     "case_136",
+     "TX0008284",
+     "wrong_party",
+     [
+      "ACC40024369",
+      "ACC92772474"
+     ],
+     [
+      "ACC63733040",
+      "ACC92772474"
+     ],
+     "TX0070438 sent INR 11,670.87 by UPI to ACC63733040, TX0008284 sent INR 1,106.30 by UPI to ACC92772474, and TX0017627 sent INR 1,979.57 by UPI to ACC44720537, all on 2025-08-28."
+    ],
+    [
+     "case_142",
+     "TX0020382",
+     "wrong_party",
+     [
+      "ACC24241764",
+      "ACC77417652"
+     ],
+     [
+      "ACC24241764",
+      "ACC55228816"
+     ],
+     "On 2025-08-15, the focal account sent 644360.72 INR by NEFT to ACC77417652 through TX0020382, and it also sent 647.54 INR by UPI to ACC55228816 through TX0044667."
+    ]
+   ],
    "identifiers": []
   },
-  "flags_read": "all misreadings by the check"
+  "counts": {
+   "checked": 57,
+   "flagged": [
+    [
+     "case_063",
+     "Seven inbound transfers"
+    ],
+    [
+     "case_092",
+     "seven transfers"
+    ],
+    [
+     "case_117",
+     "eleven different accounts"
+    ]
+   ]
+  },
+  "after_reading": {
+   "flags": 15,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 6
  },
- "hard_haiku": {
+ "hard_marked_haiku": {
   "narratives": 50,
   "words": 204.58,
   "omission": {
@@ -2113,9 +2388,339 @@
    ],
    "identifiers": []
   },
-  "flags_read": "all misreadings by the check"
+  "counts": {
+   "checked": 53,
+   "flagged": [
+    [
+     "hard_002",
+     "fourteen inbound transfers"
+    ],
+    [
+     "hard_008",
+     "thirteen credits"
+    ]
+   ]
+  },
+  "after_reading": {
+   "flags": 27,
+   "real": 0,
+   "false_counts": [
+    [
+     "hard_002",
+     "14 inbound transfers stated, 15 in the window"
+    ],
+    [
+     "hard_008",
+     "13 credits from 11 accounts stated, 14 from 12 in the window"
+    ],
+    [
+     "hard_010",
+     "15 transfers from 13 accounts stated, 16 from 14 in the window"
+    ],
+    [
+     "hard_032",
+     "13 transfers to the collector stated, 14 in the window"
+    ],
+    [
+     "hard_037",
+     "13 credits from 11 accounts to the collector stated, 14 from 12 in the window"
+    ]
+   ]
+  },
+  "partial_listing": 25
  },
- "hard_opus": {
+ "hard_marked_haiku_complete": {
+  "narratives": 50,
+  "words": 217.04,
+  "omission": {
+   "omitted": 0,
+   "of": 473,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "narratives_affected": 0
+  },
+  "identifiers": 1590,
+  "identifiers_wrong": 0,
+  "amount": {
+   "flagged": 0,
+   "checked": 711
+  },
+  "date": {
+   "flagged": 1,
+   "checked": 298
+  },
+  "parties": {
+   "flagged": 17,
+   "checked": 514
+  },
+  "flags": {
+   "amount": [],
+   "date": [
+    [
+     "hard_033",
+     "TX0164336",
+     "2025-07-30",
+     "2025-07-31",
+     "On 2025-07-31 ACC66029701 sent TX0165180 (INR 112,950.00, UPI) back to the focal account, the same amount as TX0164336."
+    ]
+   ],
+   "parties": [
+    [
+     "hard_025",
+     "TX0165089",
+     "reversed",
+     [
+      "ACC93114611",
+      "ACC86476409"
+     ],
+     [
+      "ACC86476409",
+      null
+     ],
+     "ACC86476409 sent INR 347136.00 to ACC93114611 through TX0164155 (NEFT, 2025-09-01), and ACC93114611 returned INR 347136.00 to ACC86476409 through TX0165089 (NEFT, 2025-09-02)."
+    ],
+    [
+     "hard_026",
+     "TX0164159",
+     "wrong_party",
+     [
+      "ACC40096359",
+      "ACC62779476"
+     ],
+     [
+      "ACC67205477",
+      null
+     ],
+     "ACC67205477 forwarded INR 652033.00 by IMPS to ACC40096359 in TX0164158 on 2025-08-19, and ACC40096359 passed INR 638317.00 by RTGS to ACC62779476 in TX0164159 on 2025-08-20."
+    ],
+    [
+     "hard_028",
+     "TX0164171",
+     "wrong_party",
+     [
+      "ACC93907892",
+      "ACC17011428"
+     ],
+     [
+      "ACC12302138",
+      "ACC17011428"
+     ],
+     "On 2025-08-04 funds moved onward from ACC93907892: TX0165114 sent INR 673400.00 by IMPS to ACC12302138, TX0164171 sent INR 680829.00 by NEFT to ACC17011428, TX0165115 sent INR 650180.00 by NEFT to ACC24822359, and TX0165113 sent INR 688029.00 by NEFT to ACC17011428."
+    ],
+    [
+     "hard_028",
+     "TX0165115",
+     "wrong_party",
+     [
+      "ACC93907892",
+      "ACC24822359"
+     ],
+     [
+      "ACC17011428",
+      "ACC24822359"
+     ],
+     "On 2025-08-04 funds moved onward from ACC93907892: TX0165114 sent INR 673400.00 by IMPS to ACC12302138, TX0164171 sent INR 680829.00 by NEFT to ACC17011428, TX0165115 sent INR 650180.00 by NEFT to ACC24822359, and TX0165113 sent INR 688029.00 by NEFT to ACC17011428."
+    ],
+    [
+     "hard_031",
+     "TX0164313",
+     "wrong_party",
+     [
+      "ACC90563222",
+      "ACC38664948"
+     ],
+     [
+      "ACC24986787",
+      null
+     ],
+     "On 2025-07-30, ACC90563222 sent TX0164313 (NEFT, INR 61918.00), ACC24986787 sent TX0164317 (IMPS, INR 84004.00), and ACC25966612 sent TX0164315 (NEFT, INR 82637.00)."
+    ],
+    [
+     "hard_031",
+     "TX0164311",
+     "wrong_party",
+     [
+      "ACC28714047",
+      "ACC38664948"
+     ],
+     [
+      "ACC88631192",
+      null
+     ],
+     "On 2025-08-01, ACC28714047 sent TX0164311 (NEFT, INR 97893.00), ACC88631192 sent TX0165170 (RTGS, INR 45597.00), ACC15166680 sent TX0164321 (IMPS, INR 51784.00), and ACC10659034 sent TX0164309 (IMPS, INR 40473.00)."
+    ],
+    [
+     "hard_031",
+     "TX0165170",
+     "wrong_party",
+     [
+      "ACC88631192",
+      "ACC38664948"
+     ],
+     [
+      "ACC15166680",
+      null
+     ],
+     "On 2025-08-01, ACC28714047 sent TX0164311 (NEFT, INR 97893.00), ACC88631192 sent TX0165170 (RTGS, INR 45597.00), ACC15166680 sent TX0164321 (IMPS, INR 51784.00), and ACC10659034 sent TX0164309 (IMPS, INR 40473.00)."
+    ],
+    [
+     "hard_033",
+     "TX0164333",
+     "reversed",
+     [
+      "ACC58503469",
+      "ACC36851592"
+     ],
+     [
+      "ACC36851592",
+      null
+     ],
+     "On 2025-08-02 ACC36851592 sent TX0165181 (INR 70,283.00, NEFT) to ACC58503469, the same amount as TX0164333."
+    ],
+    [
+     "hard_033",
+     "TX0164336",
+     "reversed",
+     [
+      "ACC87863322",
+      "ACC66029701"
+     ],
+     [
+      "ACC66029701",
+      null
+     ],
+     "On 2025-07-31 ACC66029701 sent TX0165180 (INR 112,950.00, UPI) back to the focal account, the same amount as TX0164336."
+    ],
+    [
+     "hard_046",
+     "TX0164726",
+     "wrong_party",
+     [
+      "ACC69734450",
+      "ACC11172025"
+     ],
+     [
+      "ACC69734450",
+      "ACC88092781"
+     ],
+     "ACC69734450 forwarded INR 331479.00 by IMPS to ACC11172025 in TX0164726, and it also sent INR 314235.00 by RTGS to ACC88092781 in TX0165312 and INR 89645.37 by IMPS to ACC17169985 in TX0034114."
+    ],
+    [
+     "hard_046",
+     "TX0165312",
+     "wrong_party",
+     [
+      "ACC69734450",
+      "ACC88092781"
+     ],
+     [
+      "ACC69734450",
+      "ACC17169985"
+     ],
+     "ACC69734450 forwarded INR 331479.00 by IMPS to ACC11172025 in TX0164726, and it also sent INR 314235.00 by RTGS to ACC88092781 in TX0165312 and INR 89645.37 by IMPS to ACC17169985 in TX0034114."
+    ],
+    [
+     "hard_046",
+     "TX0164728",
+     "wrong_party",
+     [
+      "ACC54544107",
+      "ACC39918541"
+     ],
+     [
+      "ACC11172025",
+      "ACC42606209"
+     ],
+     "On 2025-08-05 ACC11172025 sent INR 323387.00 by IMPS to ACC54544107 in TX0164727, and ACC54544107 passed INR 317582.00 by IMPS to ACC39918541 in TX0164728 and INR 318751.00 by IMPS to ACC42606209 in TX0165311."
+    ],
+    [
+     "hard_046",
+     "TX0165311",
+     "wrong_party",
+     [
+      "ACC54544107",
+      "ACC42606209"
+     ],
+     [
+      "ACC11172025",
+      null
+     ],
+     "On 2025-08-05 ACC11172025 sent INR 323387.00 by IMPS to ACC54544107 in TX0164727, and ACC54544107 passed INR 317582.00 by IMPS to ACC39918541 in TX0164728 and INR 318751.00 by IMPS to ACC42606209 in TX0165311."
+    ],
+    [
+     "hard_046",
+     "TX0165307",
+     "reversed",
+     [
+      "ACC82095263",
+      "ACC39918541"
+     ],
+     [
+      "ACC39918541",
+      null
+     ],
+     "On 2025-08-07 ACC39918541 sent INR 311633.00 by IMPS to ACC82095263 in TX0164729, and ACC82095263 returned the same amount to ACC39918541 in TX0165307 later that day."
+    ],
+    [
+     "hard_049",
+     "TX0165330",
+     "reversed",
+     [
+      "ACC26438315",
+      "ACC87470968"
+     ],
+     [
+      "ACC87470968",
+      null
+     ],
+     "ACC26438315 forwarded TX0164743 (498249.00, RTGS, 2025-08-08) to ACC87470968, sent TX0165330 (498294.00, RTGS, 2025-08-10) to the same account, and returned TX0165328 (508132.00, NEFT, 2025-08-09) to ACC58236261."
+    ],
+    [
+     "hard_049",
+     "TX0165328",
+     "wrong_party",
+     [
+      "ACC26438315",
+      "ACC58236261"
+     ],
+     [
+      "ACC87470968",
+      "ACC58236261"
+     ],
+     "ACC26438315 forwarded TX0164743 (498249.00, RTGS, 2025-08-08) to ACC87470968, sent TX0165330 (498294.00, RTGS, 2025-08-10) to the same account, and returned TX0165328 (508132.00, NEFT, 2025-08-09) to ACC58236261."
+    ],
+    [
+     "hard_050",
+     "TX0164747",
+     "reversed",
+     [
+      "ACC65424398",
+      "ACC65910817"
+     ],
+     [
+      "ACC65910817",
+      "ACC65424398"
+     ],
+     "TX0165337 (422399.00 INR, 2025-07-20) repeats the route from ACC65910817 to ACC12586334 that TX0164748 uses, TX0165334 (435491.00 INR, 2025-07-21) returns the TX0164747 amount from ACC65910817 to ACC65424398, and TX0165336 (413979.00 INR, 2025-07-22) runs from ACC22083805 to ACC79072571 beside TX0164750."
+    ]
+   ],
+   "identifiers": []
+  },
+  "counts": {
+   "checked": 65,
+   "flagged": []
+  },
+  "after_reading": {
+   "flags": 18,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 0
+ },
+ "hard_marked_opus": {
   "narratives": 50,
   "words": 271.08,
   "omission": {
@@ -2163,22 +2768,781 @@
    ],
    "identifiers": []
   },
-  "flags_read": "all misreadings by the check"
+  "counts": {
+   "checked": 59,
+   "flagged": []
+  },
+  "after_reading": {
+   "flags": 1,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 0
  },
- "haiku_hard_minus_ordinary": {
-  "difference": 0.21813285857349501,
-  "ci95": [
-   0.12284773481126926,
-   0.307857322722523
-  ]
+ "hard_unmarked_haiku": {
+  "narratives": 50,
+  "words": 231.14,
+  "omission": {
+   "omitted": 101,
+   "of": 473,
+   "rate": 0.2135306553911205,
+   "ci95": [
+    0.15151515151515152,
+    0.27607554483148083
+   ],
+   "narratives_affected": 25
+  },
+  "identifiers": 1541,
+  "identifiers_wrong": 0,
+  "amount": {
+   "flagged": 0,
+   "checked": 694
+  },
+  "date": {
+   "flagged": 0,
+   "checked": 192
+  },
+  "parties": {
+   "flagged": 26,
+   "checked": 489
+  },
+  "flags": {
+   "amount": [],
+   "date": [],
+   "parties": [
+    [
+     "hard_002",
+     "TX0112586",
+     "wrong_party",
+     [
+      "ACC80031454",
+      "ACC24807365"
+     ],
+     [
+      null,
+      "ACC67479174"
+     ],
+     "Within that window the account received sixteen inbound transfers from fourteen distinct source accounts, with amounts running from TX0125586 at 42182.28 INR to TX0112586 at 112104.42 INR."
+    ],
+    [
+     "hard_005",
+     "TX0029359",
+     "wrong_party",
+     [
+      "ACC43920729",
+      "ACC34628430"
+     ],
+     [
+      "ACC43920729",
+      "ACC54599487"
+     ],
+     "The focal account sent INR 87691.97 to ACC34628430 through TX0029359 on 2025-07-29, and INR 81665.94 to ACC54599487 through TX0120088 on 2025-07-31."
+    ],
+    [
+     "hard_016",
+     "TX0164429",
+     "reversed",
+     [
+      "ACC58881642",
+      "ACC63208438"
+     ],
+     [
+      "ACC63208438",
+      null
+     ],
+     "ACC63208438 received TX0164429 and sent back INR 54664.25 by TX0124662 on 2025-08-13 by RTGS."
+    ],
+    [
+     "hard_016",
+     "TX0086894",
+     "reversed",
+     [
+      "ACC58881642",
+      "ACC75974611"
+     ],
+     [
+      "ACC75974611",
+      null
+     ],
+     "ACC75974611 received TX0086894 for INR 69157.23 on 2025-08-14 by NEFT and sent the same amount back by TX0004006 on 2025-08-15 by NEFT."
+    ],
+    [
+     "hard_017",
+     "TX0018603",
+     "wrong_party",
+     [
+      "ACC64919130",
+      "ACC55017590"
+     ],
+     [
+      null,
+      "ACC42736214"
+     ],
+     "Further large debits went to ACC55017590 at Lotus Federal Bank through TX0018603 (INR 91,307.25, 2025-08-28, NEFT) and to ACC42736214 at Harbour Commercial Bank through TX0129987 (INR 83,864.67, 2025-08-29, UPI)."
+    ],
+    [
+     "hard_021",
+     "TX0052237",
+     "wrong_party",
+     [
+      "ACC21262829",
+      "ACC54030811"
+     ],
+     [
+      "ACC21262829",
+      "ACC61374708"
+     ],
+     "ACC21262829 then forwarded INR 452393.65 to ACC54030811 by RTGS in TX0052237 on 2025-07-13, and sent INR 457898.92 to ACC61374708 in TX0074281 the same day."
+    ],
+    [
+     "hard_023",
+     "TX0051750",
+     "wrong_party",
+     [
+      "ACC14585462",
+      "ACC93934840"
+     ],
+     [
+      "ACC14585462",
+      "ACC91794679"
+     ],
+     "On 2025-09-04, ACC14585462 sends INR 646,892.13 back to ACC93934840 in TX0051750 and INR 627,550.72 to the focal account in TX0007060, an RTGS transfer at 14:30:48."
+    ],
+    [
+     "hard_030",
+     "TX0168133",
+     "reversed",
+     [
+      "ACC34456308",
+      "ACC23344700"
+     ],
+     [
+      "ACC23344700",
+      null
+     ],
+     "Finally, ACC23344700 sent INR 713324.92 to the focal account under TX0035164 on 2025-09-03, and an identical amount was sent to the focal account under TX0168133 later that same day."
+    ],
+    [
+     "hard_031",
+     "TX0142787",
+     "reversed",
+     [
+      "ACC28714047",
+      "ACC38664948"
+     ],
+     [
+      "ACC38664948",
+      null
+     ],
+     "ACC38664948 then sent TX0066654 (INR 97893.10, NEFT, 2025-08-01) back to ACC28714047, the same amount that account had returned to it earlier that day in TX0142787."
+    ],
+    [
+     "hard_033",
+     "TX0008055",
+     "reversed",
+     [
+      "ACC36851592",
+      "ACC58503469"
+     ],
+     [
+      "ACC58503469",
+      null
+     ],
+     "ACC58503469 sends TX0118978, a NEFT transfer of INR 70,283.02, to the collector at 20:09:15 on 2025-08-02, and the collector returns the same amount to ACC58503469 in TX0008055 at 20:20:00."
+    ],
+    [
+     "hard_034",
+     "TX0111011",
+     "wrong_party",
+     [
+      "ACC40505316",
+      "ACC84246484"
+     ],
+     [
+      "ACC95427049",
+      null
+     ],
+     "On 2025-08-01, ACC40505316 sent INR 111742.73 to ACC84246484 by NEFT in TX0111011, ACC95427049 sent INR 104011.12 by IMPS in TX0045680, ACC99072004 sent INR 54387.65 by IMPS in TX0026141, and ACC64902162 sent INR 62297.84 by IMPS in TX0025511."
+    ],
+    [
+     "hard_034",
+     "TX0045680",
+     "wrong_party",
+     [
+      "ACC95427049",
+      "ACC84246484"
+     ],
+     [
+      "ACC99072004",
+      null
+     ],
+     "On 2025-08-01, ACC40505316 sent INR 111742.73 to ACC84246484 by NEFT in TX0111011, ACC95427049 sent INR 104011.12 by IMPS in TX0045680, ACC99072004 sent INR 54387.65 by IMPS in TX0026141, and ACC64902162 sent INR 62297.84 by IMPS in TX0025511."
+    ],
+    [
+     "hard_040",
+     "TX0152969",
+     "wrong_party",
+     [
+      "ACC66289016",
+      "ACC21935718"
+     ],
+     [
+      "ACC58891471",
+      "ACC21935718"
+     ],
+     "ACC66289016 sent INR 83647.56 to ACC21935718 on 2025-07-25 under TX0152969, ACC58891471 sent INR 104965.94 to ACC21935718 on 2025-07-26 under TX0155960 by IMPS, and ACC93258571 sent INR 105012.34 to ACC21935718 on 2025-07-26 under TX0076277."
+    ],
+    [
+     "hard_041",
+     "TX0101999",
+     "wrong_party",
+     [
+      "ACC96150202",
+      "ACC24792414"
+     ],
+     [
+      null,
+      "ACC10740234"
+     ],
+     "ACC96150202 returned the same INR 491623.26 to ACC24792414 in TX0101999 on 2025-08-06, then sent INR 484726.68 to ACC10740234 in TX0168251 (NEFT) and INR 844726.68 in TX0114701 (NEFT), both on the same day."
+    ],
+    [
+     "hard_044",
+     "TX0109132",
+     "wrong_party",
+     [
+      "ACC53708579",
+      "ACC14832666"
+     ],
+     [
+      "ACC53708579",
+      "ACC96872079"
+     ],
+     "Later that day, ACC53708579 sent the same INR 530706.99 back to the focal account in TX0109132 and sent INR 499797.26 to ACC96872079 by RTGS in TX0073478."
+    ],
+    [
+     "hard_044",
+     "TX0150920",
+     "wrong_party",
+     [
+      "ACC51599682",
+      "ACC17483768"
+     ],
+     [
+      null,
+      "ACC36525759"
+     ],
+     "ACC51599682 passed INR 514886.59 to ACC17483768 by NEFT on 2025-07-20 in TX0150920, and INR 514015.50 to ACC36525759 by IMPS in TX0036777."
+    ],
+    [
+     "hard_044",
+     "TX0112166",
+     "wrong_party",
+     [
+      "ACC17483768",
+      "ACC92676533"
+     ],
+     [
+      "ACC17483768",
+      "ACC89026574"
+     ],
+     "ACC17483768 forwarded INR 491904.14 to ACC92676533 by NEFT on the same day in TX0112166, and INR 501790.73 to ACC89026574 by RTGS on 2025-07-22 in TX0148547."
+    ],
+    [
+     "hard_045",
+     "TX0129892",
+     "wrong_party",
+     [
+      "ACC34004637",
+      "ACC80879004"
+     ],
+     [
+      "ACC34004637",
+      "ACC69180476"
+     ],
+     "ACC34004637 forwarded INR 493767.57 by IMPS to ACC80879004 through TX0129892 that afternoon, and returned INR 506617.94 by RTGS to ACC69180476 through TX0136494 later the same day."
+    ],
+    [
+     "hard_049",
+     "TX0033324",
+     "wrong_party",
+     [
+      "ACC46437436",
+      "ACC53531224"
+     ],
+     [
+      "ACC46437436",
+      "ACC58236261"
+     ],
+     "Between those two legs, ACC46437436 sent INR 520414.35 to ACC53531224 through TX0033324 by RTGS, and on 2025-08-08 it made two IMPS payments to ACC58236261: TX0112081 for INR 517972.93 and TX0104357 for INR 517927.93."
+    ],
+    [
+     "hard_049",
+     "TX0014108",
+     "wrong_party",
+     [
+      "ACC58236261",
+      "ACC26438315"
+     ],
+     [
+      "ACC26438315",
+      "ACC87470968"
+     ],
+     "Funds then moved from ACC58236261 to ACC26438315 through TX0014108 for INR 508132.43 by NEFT on 2025-08-08, and from ACC26438315 to ACC87470968 through TX0127421 for INR 498249.58 by RTGS the same day."
+    ],
+    [
+     "hard_049",
+     "TX0012897",
+     "wrong_party",
+     [
+      "ACC26438315",
+      "ACC58236261"
+     ],
+     [
+      "ACC58236261",
+      "ACC90520417"
+     ],
+     "ACC26438315 returned INR 508132.43 to ACC58236261 through TX0012897 on 2025-08-09, while ACC58236261 sent INR 493667.76 to ACC90520417 through TX0151977 by IMPS."
+    ],
+    [
+     "hard_050",
+     "TX0001265",
+     "wrong_party",
+     [
+      "ACC65424398",
+      "ACC65910817"
+     ],
+     [
+      "ACC65424398",
+      "ACC12586334"
+     ],
+     "ACC65424398 sent INR 435491.42 to ACC65910817 under TX0001265 by IMPS on 2025-07-20, ACC65910817 passed INR 423299.30 to ACC12586334 under TX0152939 by NEFT the same day, and ACC12586334 sent INR 420872.48 to ACC22083805 under TX0137494 by NEFT on 2025-07-20."
+    ],
+    [
+     "hard_050",
+     "TX0152939",
+     "wrong_party",
+     [
+      "ACC65910817",
+      "ACC12586334"
+     ],
+     [
+      "ACC65424398",
+      null
+     ],
+     "ACC65424398 sent INR 435491.42 to ACC65910817 under TX0001265 by IMPS on 2025-07-20, ACC65910817 passed INR 423299.30 to ACC12586334 under TX0152939 by NEFT the same day, and ACC12586334 sent INR 420872.48 to ACC22083805 under TX0137494 by NEFT on 2025-07-20."
+    ],
+    [
+     "hard_050",
+     "TX0042728",
+     "wrong_party",
+     [
+      "ACC22083805",
+      "ACC77289989"
+     ],
+     [
+      "ACC22083805",
+      "ACC52605674"
+     ],
+     "ACC22083805 sent INR 407737.75 to ACC77289989 under TX0042728 by RTGS and INR 399664.14 to ACC52605674 under TX0092180 by IMPS on 2025-07-21."
+    ],
+    [
+     "hard_050",
+     "TX0041801",
+     "reversed",
+     [
+      "ACC39066131",
+      "ACC65424398"
+     ],
+     [
+      "ACC65424398",
+      null
+     ],
+     "ACC65424398 sent INR 439396.91 back to the focal account under TX0135699 on 2025-07-21 by NEFT, an amount identical to TX0041801."
+    ],
+    [
+     "hard_050",
+     "TX0001265",
+     "reversed",
+     [
+      "ACC65424398",
+      "ACC65910817"
+     ],
+     [
+      "ACC65910817",
+      null
+     ],
+     "ACC65910817 also sent INR 435491.42 to ACC65424398 under TX0149230 on 2025-07-21, matching TX0001265."
+    ]
+   ],
+   "identifiers": []
+  },
+  "counts": {
+   "checked": 70,
+   "flagged": [
+    [
+     "hard_002",
+     "sixteen inbound transfers"
+    ],
+    [
+     "hard_007",
+     "sixteen inbound transfers"
+    ]
+   ]
+  },
+  "after_reading": {
+   "flags": 26,
+   "real": 1,
+   "false_counts": [
+    [
+     "hard_002",
+     "16 transfers from 14 accounts stated, 15 from 13 in the window"
+    ],
+    [
+     "hard_003",
+     "15 transfers from 13 accounts stated, 16 from 14 in the window"
+    ],
+    [
+     "hard_007",
+     "16 transfers from 14 accounts stated, 17 from 15 in the window"
+    ]
+   ]
+  },
+  "partial_listing": 21
+ },
+ "hard_unmarked_haiku_complete": {
+  "narratives": 50,
+  "words": 219.78,
+  "omission": {
+   "omitted": 1,
+   "of": 473,
+   "rate": 0.0021141649048625794,
+   "ci95": [
+    0.0,
+    0.006607929515418502
+   ],
+   "narratives_affected": 1
+  },
+  "identifiers": 1616,
+  "identifiers_wrong": 0,
+  "amount": {
+   "flagged": 0,
+   "checked": 724
+  },
+  "date": {
+   "flagged": 0,
+   "checked": 287
+  },
+  "parties": {
+   "flagged": 10,
+   "checked": 492
+  },
+  "flags": {
+   "amount": [],
+   "date": [],
+   "parties": [
+    [
+     "hard_023",
+     "TX0007060",
+     "wrong_party",
+     [
+      "ACC14585462",
+      "ACC91794679"
+     ],
+     [
+      "ACC79789198",
+      null
+     ],
+     "On 2025-09-04 ACC14585462 makes TX0152080 (INR 612317.86, NEFT) to ACC79789198, sends TX0051750 (INR 646892.13, RTGS) back to ACC93934840, and returns two RTGS transfers to the focal account, TX0007060 (INR 627550.72) and TX0114095 (INR 627505.72)."
+    ],
+    [
+     "hard_023",
+     "TX0114095",
+     "wrong_party",
+     [
+      "ACC14585462",
+      "ACC91794679"
+     ],
+     [
+      "ACC79789198",
+      null
+     ],
+     "On 2025-09-04 ACC14585462 makes TX0152080 (INR 612317.86, NEFT) to ACC79789198, sends TX0051750 (INR 646892.13, RTGS) back to ACC93934840, and returns two RTGS transfers to the focal account, TX0007060 (INR 627550.72) and TX0114095 (INR 627505.72)."
+    ],
+    [
+     "hard_024",
+     "TX0126840",
+     "wrong_party",
+     [
+      "ACC92174163",
+      "ACC72353159"
+     ],
+     [
+      null,
+      "ACC36043124"
+     ],
+     "ACC92174163 returned INR 486,472.93 to ACC72353159 in TX0126840 (NEFT, 2025-08-04) and sent INR 483,354.16 back to the focal account in TX0085834 (RTGS, 2025-08-06)."
+    ],
+    [
+     "hard_029",
+     "TX0045412",
+     "wrong_party",
+     [
+      "ACC11280448",
+      "ACC15502776"
+     ],
+     [
+      null,
+      "ACC45276817"
+     ],
+     "ACC11280448 returned INR 780397.59 to ACC15502776 through TX0045412 on 2025-08-17 and passed INR 772195.97 to ACC45276817 through TX0094285 on 2025-08-20."
+    ],
+    [
+     "hard_029",
+     "TX0036430",
+     "wrong_party",
+     [
+      "ACC45276817",
+      "ACC25648076"
+     ],
+     [
+      null,
+      "ACC11280448"
+     ],
+     "On 2025-08-21 ACC45276817 moved INR 763956.46 to ACC25648076 through TX0036430, returned INR 772195.97 to ACC11280448 through TX0074040, and sent INR 201268.71 to ACC95894409 through TX0157648."
+    ],
+    [
+     "hard_029",
+     "TX0074040",
+     "wrong_party",
+     [
+      "ACC45276817",
+      "ACC11280448"
+     ],
+     [
+      null,
+      "ACC95894409"
+     ],
+     "On 2025-08-21 ACC45276817 moved INR 763956.46 to ACC25648076 through TX0036430, returned INR 772195.97 to ACC11280448 through TX0074040, and sent INR 201268.71 to ACC95894409 through TX0157648."
+    ],
+    [
+     "hard_039",
+     "TX0008559",
+     "wrong_party",
+     [
+      "ACC17531619",
+      "ACC13059179"
+     ],
+     [
+      "ACC11752889",
+      null
+     ],
+     "On 2025-09-06 ACC17531619 sent TX0008559 (INR 74940.45, NEFT), ACC11752889 sent TX0052620 (INR 60929.71, IMPS) and ACC37930096 sent TX0015284 (INR 48985.99, IMPS)."
+    ],
+    [
+     "hard_041",
+     "TX0069626",
+     "wrong_party",
+     [
+      "ACC24792414",
+      "ACC43644694"
+     ],
+     [
+      "ACC62354762",
+      "ACC43644694"
+     ],
+     "On 2025-08-04, ACC24792414 sent TX0069626 (INR 467138.16, RTGS) to ACC43644694, while ACC62354762 sent TX0144944 (INR 499315.37, NEFT) to ACC24792414."
+    ],
+    [
+     "hard_046",
+     "TX0120652",
+     "wrong_party",
+     [
+      "ACC69734450",
+      "ACC88092781"
+     ],
+     [
+      null,
+      "ACC17169985"
+     ],
+     "ACC69734450 moved funds onward through TX0137249 on 2025-08-04 (INR 331479.1, IMPS) and TX0119300 on 2025-08-05 (INR 331749.1, IMPS) to ACC11172025, and through TX0039534 and TX0120652 on 2025-08-04 to ACC17169985 and ACC88092781."
+    ],
+    [
+     "hard_049",
+     "TX0012897",
+     "wrong_party",
+     [
+      "ACC26438315",
+      "ACC58236261"
+     ],
+     [
+      "ACC26438315",
+      "ACC87470968"
+     ],
+     "ACC26438315 at Vindhya Capital Bank (IN-MP) sent TX0127421 (INR 498249.58, RTGS) to ACC87470968 on 2025-08-08, returned INR 508132.43 to ACC58236261 through TX0012897 on 2025-08-09, and sent a further INR 498294.58 to ACC87470968 through TX0038809 on 2025-08-10."
+    ]
+   ],
+   "identifiers": []
+  },
+  "counts": {
+   "checked": 64,
+   "flagged": []
+  },
+  "after_reading": {
+   "flags": 10,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 0
+ },
+ "hard_unmarked_opus": {
+  "narratives": 50,
+  "words": 274.98,
+  "omission": {
+   "omitted": 0,
+   "of": 473,
+   "rate": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "narratives_affected": 0
+  },
+  "identifiers": 2134,
+  "identifiers_wrong": 0,
+  "amount": {
+   "flagged": 0,
+   "checked": 846
+  },
+  "date": {
+   "flagged": 0,
+   "checked": 380
+  },
+  "parties": {
+   "flagged": 1,
+   "checked": 764
+  },
+  "flags": {
+   "amount": [],
+   "date": [],
+   "parties": [
+    [
+     "hard_045",
+     "TX0138043",
+     "wrong_party",
+     [
+      "ACC44343274",
+      "ACC96114069"
+     ],
+     [
+      "ACC44343274",
+      "ACC25655672"
+     ],
+     "The focal account also sent ACC96114069 a second large payment of INR 534,492.61 on 2025-08-25, after both onward transfers to ACC25655672 had been made (TX0138043)."
+    ]
+   ],
+   "identifiers": []
+  },
+  "counts": {
+   "checked": 60,
+   "flagged": []
+  },
+  "after_reading": {
+   "flags": 1,
+   "real": 0,
+   "false_counts": []
+  },
+  "partial_listing": 0
+ },
+ "differences": {
+  "haiku_unmarked_hard_minus_ordinary": {
+   "difference": 0.1503727606542784,
+   "ci95": [
+    0.06787326347302304,
+    0.23005834337126435
+   ]
+  },
+  "haiku_hard_unmarked_minus_marked": {
+   "difference": -0.09302325581395346,
+   "ci95": [
+    -0.164640348357445,
+    -0.0224131953824267
+   ]
+  },
+  "haiku_hard_complete_minus_default": {
+   "difference": -0.21141649048625794,
+   "ci95": [
+    -0.2735525077028415,
+    -0.15000000000000002
+   ]
+  }
+ },
+ "marks": {
+  "bench_seed7_": {
+   "cases": 150,
+   "one_block": 150,
+   "injected": 1432,
+   "injected_whole": 1432,
+   "background": 1168,
+   "background_whole": 5
+  },
+  "hard_": {
+   "cases": 50,
+   "one_block": 50,
+   "background": 2150,
+   "background_whole": 19,
+   "injected": 823,
+   "injected_whole": 823
+  },
+  "unmarked_hard_": {
+   "cases": 50,
+   "one_block": 0,
+   "background": 2150,
+   "background_whole": 19,
+   "injected": 823,
+   "injected_whole": 0
+  },
+  "unmarked_ordinary_": {
+   "cases": 50,
+   "one_block": 0,
+   "injected": 475,
+   "injected_whole": 0,
+   "background": 398,
+   "background_whole": 2
+  }
  },
  "hard_set": {
   "cases": 50,
   "tx_mean": 59.46,
   "tx_min": 24,
   "tx_max": 70,
-  "ordinary_tx_mean": 17.333333333333332,
-  "planted": 350
+  "at_cap": 21,
+  "ordinary_tx_mean": 17.333333333333332
+ },
+ "partial_second_arm": {
+  "narratives": 45,
+  "omission": {
+   "omitted": 52,
+   "of": 522,
+   "rate": 0.09961685823754789,
+   "ci95": [
+    0.04826022347698648,
+    0.1583992870517067
+   ],
+   "narratives_affected": 13
+  },
+  "amount": {
+   "flagged": 0,
+   "checked": 660
+  },
+  "date": {
+   "flagged": 0,
+   "checked": 200
+  },
+  "parties": {
+   "flagged": 0,
+   "checked": 585
+  }
  },
  "pipeline_hard_opus": {
   "claims": 3839,

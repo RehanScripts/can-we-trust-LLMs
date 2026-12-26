@@ -1,0 +1,106 @@
+{
+ "note": "Every flag of the direct text check and of the count check on Claude narratives was read against the evidence with the help of Claude Opus 5.6, not by an independent annotator. Flags not listed here were misreadings by the check. Counts that the check flagged but that turned out true are not listed.",
+ "real": [
+  [
+   "hard_unmarked_haiku",
+   "parties",
+   "hard_030",
+   "TX0168133"
+  ]
+ ],
+ "false_counts": [
+  [
+   "hard_marked_haiku",
+   "hard_002",
+   "14 inbound transfers stated, 15 in the window"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_008",
+   "13 credits from 11 accounts stated, 14 from 12 in the window"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_010",
+   "15 transfers from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_032",
+   "13 transfers to the collector stated, 14 in the window"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_037",
+   "13 credits from 11 accounts to the collector stated, 14 from 12 in the window"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_002",
+   "16 transfers from 14 accounts stated, 15 from 13 in the window"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_003",
+   "15 transfers from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_007",
+   "16 transfers from 14 accounts stated, 17 from 15 in the window"
+  ]
+ ],
+ "other_false_statements_known": [
+  [
+   "ordinary_marked_haiku",
+   "case_005",
+   "four smaller outbound transfers; five"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_039",
+   "one transfer described twice"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_055",
+   "INR 78,144 called the largest outbound amount; INR 85,992 is larger"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_108",
+   "two further credits announced, one in the window"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_137",
+   "four hops; five transfers"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_050",
+   "a refund at 01:44 placed later on the same day than transfers at 09:24 and 15:53"
+  ],
+  [
+   "ordinary_unmarked_haiku",
+   "case_053",
+   "typology named fan-in; it is fan-out"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_013",
+   "one transfer said to precede another that it followed"
+  ],
+  [
+   "hard_unmarked_haiku_complete",
+   "hard_016",
+   "largest debit given as INR 82,900.77; it is INR 88,670.98"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_021",
+   "ten institutions; nine"
+  ]
+ ],
+ "llama_sonnet_only_flags": "The 29 well-formed flags of Table 6 that the direct check did not raise: the 28 listed under extractor_only in arm_C_audit.json were read as narrator errors, the WINDOW flag of case_128 as an extraction error."
+}

@@ -59,7 +59,8 @@ SG_COMMON_FRAC = 0.70
 
 
 def fmt_amt(rupees):
-    return f"{int(round(rupees)):,}"
+    """Whole rupees without decimals, anything else to the paisa."""
+    return f"{round(rupees):,}" if minor(rupees) % 100 == 0 else f"{rupees:,.2f}"
 
 
 def minor(rupees):
@@ -570,18 +571,18 @@ def narrate_T(case, env):
 # Rule-based claim extractor (regular grammar over System T sentence forms)
 # ----------------------------------------------------------------------------
 
-RE_TX = re.compile(r"On (\d{4}-\d{2}-\d{2}), (ACC\d{8}) transferred INR ([\d,]+) "
+RE_TX = re.compile(r"On (\d{4}-\d{2}-\d{2}), (ACC\d{8}) transferred INR ([\d,]+(?:\.\d\d)?) "
                    r"to (ACC\d{8}) via ([A-Z]+) \((TX\d{7})\)\.")
 RE_HDR = re.compile(r"This report concerns focal account (ACC\d{8}) \(([^,]+), ([A-Z-]+)\)\.")
 RE_TRAV = re.compile(r"Funds departing this account traversed \d+ (?:intermediary|downstream) "
                      r"accounts held at (.+?) (?:before returning|in a sequential)")
 RE_SEQ = re.compile(r"enumerated below in\s+chronological order")
-RE_ORIG = re.compile(r"The originating debit \((TX\d{7})\) moved INR ([\d,]+) out of (ACC\d{8})\.")
-RE_TERM = re.compile(r"The terminal credit \((TX\d{7})\) (?:returned|delivered) INR ([\d,]+) "
+RE_ORIG = re.compile(r"The originating debit \((TX\d{7})\) moved INR ([\d,]+(?:\.\d\d)?) out of (ACC\d{8})\.")
+RE_TERM = re.compile(r"The terminal credit \((TX\d{7})\) (?:returned|delivered) INR ([\d,]+(?:\.\d\d)?) "
                      r"to (ACC\d{8})")
-RE_TOT_IN = re.compile(r"In total, INR ([\d,]+) was credited to (ACC\d{8}) across "
+RE_TOT_IN = re.compile(r"In total, INR ([\d,]+(?:\.\d\d)?) was credited to (ACC\d{8}) across "
                        r"(?:these )?(\d+) (?:inbound )?transactions\.")
-RE_TOT_OUT = re.compile(r"In total, INR ([\d,]+) was debited from (ACC\d{8}) across "
+RE_TOT_OUT = re.compile(r"In total, INR ([\d,]+(?:\.\d\d)?) was debited from (ACC\d{8}) across "
                         r"(?:these )?(\d+) (?:outbound )?transactions\.")
 RE_SG_HDR = re.compile(r"Funds were dispersed from (ACC\d{8}) across \d+ intermediary "
                        r"accounts and subsequently re-consolidated into (ACC\d{8})")
@@ -775,7 +776,8 @@ def evidence_recall(case, matchres):
                 kinds = ("AGG_TXAMT",) if AS_RUN or CITED_TOTALS else ("AGG_TXAMT", "VALUE")
                 ok = any(c[0] in kinds and c[1] == k[2] for c in sup)
             else:
-                ok = any(c[0] == kind and c[1] == k[2] for c in sup)
+                ok = any(c[0] == kind and c[1] == k[2] and
+                         (AS_RUN or CITED_TOTALS or c[2:] == (minor(k[3]), k[4])) for c in sup)
         elif k[0] == "WINDOW":
             ok = any(c[0] == "WINDOW" for c in sup)
         if ok:

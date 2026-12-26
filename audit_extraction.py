@@ -11,7 +11,7 @@ NARRATIVE and how much is about the EXTRACTOR, using only deterministic checks:
   3. direct text check - identifiers, amounts, dates and transfer parties read from
                          the narrative text itself, with no claim extraction between.
 
-It is NOT the human precision/recall audit the protocol requires (Section VII-B).
+It is NOT the human precision/recall audit the protocol requires (Section 7.2).
 
 Run from the repository root:   python3 audit_extraction.py
 Reads results/bench_seed7_{evidence,groundtruth}.json and results/arm_G_150_*.json;

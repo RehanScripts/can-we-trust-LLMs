@@ -235,7 +235,7 @@ C = load("arm_C_audit.json")
 row = lambda k: "{claims:,} {rejected} {flagged} {flagged_ill_typed} {GP:.3f} {ER:.3f}".format(**C["pipeline"][k])
 eq("Table 6 arm G by Llama", "1,680 161 543 309 0.690 0.629", row("G_by_llama"))
 eq("Table 6 arm G by Sonnet", "1,735 6 113 31 0.942 0.813", row("G_by_sonnet"))
-eq("Table 6 arm C by Sonnet", "1,883 0 0 0 1.000 0.996", row("C_by_sonnet"))
+eq("Table 6 arm C by Sonnet", "1,883 0 0 0 1.000 0.993", row("C_by_sonnet"))
 for k, p in (("G_by_llama", "1/12 4/4 14/42"), ("G_by_sonnet", "12/12 4/4 37/42")):
     m = C["agreement_with_direct_check"][k]
     eq(f"Table 6 agreement {k}", p, " ".join(f"{m[x]['both']}/{m[x]['direct']}" for x in ("amount", "date", "parties")))
@@ -297,18 +297,65 @@ eq("5.4 wrong totals refused", "24,000 24,000 10,719 12,000", "{:,} {:,} {:,} {:
     W["amount"] + W["count"], W["amount_n"] + W["count_n"], W["one_left_out"], W["one_left_out_n"]))
 H = load("hard_audit.json")
 hs = H["hard_set"]
-eq("8.7 hard set: cases, transactions, ordinary", "50 59.5 17.3", f"{hs['cases']} {hs['tx_mean']:.1f} {hs['ordinary_tx_mean']:.1f}")
-for k, p in (("ordinary_G", "276 30/555 16/342 86/553 134/475 28.2 [20.2, 36.7]"), ("ordinary_haiku", "244 0/621 0/305 5/470 42/475 8.8 [3.7, 14.3]"),
-             ("ordinary_opus", "257 0/680 0/287 0/658 0/475 0.0 [0.0, 0.0]"), ("hard_haiku", "205 1/564 1/175 25/413 145/473 30.7 [23.0, 37.9]"),
-             ("hard_opus", "271 0/843 0/394 1/763 0/473 0.0 [0.0, 0.0]")):
-    h = H[k]
-    eq(f"Table 7 {k} (raw flags)", p, "{:.0f} {} {}/{} {} [{}, {}]".format(
-        h["words"], " ".join(f"{h[x]['flagged']}/{h[x]['checked']}" for x in ("amount", "date", "parties")),
-        h["omission"]["omitted"], h["omission"]["of"], pct(h["omission"]["rate"]), *map(pct, h["omission"]["ci95"])))
-d = H["haiku_hard_minus_ordinary"]
-eq("8.7 arm H, harder minus ordinary", "21.8 12.3 30.8", " ".join(map(pct, (d["difference"], *d["ci95"]))))
-eq("8.7 raw flags on arms H and C", "33", sum(len(x) for k in ("ordinary_haiku", "ordinary_opus", "hard_haiku", "hard_opus")
-                                                 for x in H[k]["flags"].values()))
+eq("8.7 hard set: cases, transactions, at the cap, ordinary", "50 59.5 21 17.3",
+   f"{hs['cases']} {hs['tx_mean']:.1f} {hs['at_cap']} {hs['ordinary_tx_mean']:.1f}")
+mk = H["marks"]
+eq("4.4 marks: one block, whole rupees injected, background", "150/150 1,432/1,432 5/1,168",
+   "{one_block}/{cases} {injected_whole:,}/{injected:,} {background_whole}/{background:,}".format(**mk["bench_seed7_"]))
+eq("4.4 marks gone", "0 0 0 0", " ".join(str(mk[k][x]) for k in ("unmarked_hard_", "unmarked_ordinary_") for x in ("one_block", "injected_whole")))
+om = lambda k: "{} [{}, {}]".format(pct(H[k]["omission"]["rate"]), *map(pct, H[k]["omission"]["ci95"]))
+for k, p in (("ordinary_marked_llama", "28.2 [20.2, 36.7]"), ("ordinary_unmarked_haiku", "6.3 [1.7, 11.9]"), ("ordinary_marked_haiku", "8.8 [3.7, 14.3]"),
+             ("ordinary_marked_opus", "0.0 [0.0, 0.0]"), ("hard_unmarked_haiku", "21.4 [15.2, 27.6]"), ("hard_marked_haiku", "30.7 [23.0, 37.9]"),
+             ("hard_unmarked_haiku_complete", "0.2 [0.0, 0.7]"), ("hard_marked_haiku_complete", "0.0 [0.0, 0.0]"),
+             ("hard_unmarked_opus", "0.0 [0.0, 0.0]"), ("hard_marked_opus", "0.0 [0.0, 0.0]")):
+    eq(f"Table 7 omission {k}", p, om(k))
+
+
+def errors(k):
+    h, real = H[k], [x for x in load("flag_readings.json")["real"] if x[0] == k]
+    n = {t: sum(x[1] == t for x in real) for t in ("amount", "date", "parties")}
+    return " ".join(f"{n[t]}/{h[t]['checked']}" for t in n) + f" {len(h['after_reading']['false_counts'])}/{h['counts']['checked']}"
+
+
+for k, p in (("ordinary_unmarked_haiku", "0/539 0/285 0/436 0/57"), ("hard_unmarked_haiku", "0/694 0/192 1/489 3/70"),
+             ("hard_unmarked_haiku_complete", "0/724 0/287 0/492 0/64"), ("hard_unmarked_opus", "0/846 0/380 0/764 0/60")):
+    eq(f"Table 7 errors {k}", p, errors(k))
+eq("8.7 false counts on the marked harder cases", "5 0 0", " ".join(
+    str(len(H[k]["after_reading"]["false_counts"])) for k in ("hard_marked_haiku", "hard_marked_opus", "hard_marked_haiku_complete")))
+for k, p in (("haiku_unmarked_hard_minus_ordinary", "15.0 6.8 23.0"), ("haiku_hard_complete_minus_default", "-21.1 -27.4 -15.0"),
+             ("haiku_hard_unmarked_minus_marked", "-9.3 -16.5 -2.2")):
+    d = H["differences"][k]
+    eq(f"8.7 {k}", p, " ".join(map(pct, (d["difference"], *d["ci95"]))))
+u = [k for k in H if "_unmarked_" in k]
+eq("8.7 flags on parties, unmarked runs; real", "52 1", "{} {}".format(
+    sum(H[k]["parties"]["flagged"] for k in u), sum(H[k]["after_reading"]["real"] for k in u)))
+h = H["hard_unmarked_haiku"]
+eq("8.7 incomplete narratives, with partial listing; words", "25 21 231 220", "{} {} {:.0f} {:.0f}".format(
+    h["omission"]["narratives_affected"], h["partial_listing"], h["words"], H["hard_unmarked_haiku_complete"]["words"]))
+eq("8.7 upper limit, 0 of 50", "7.1", pct(1 - 0.025 ** (1 / 50)))
+f2 = H["partial_second_arm"]
+eq("8.1 unscored second model", "45 0/660 0/200 0/585 52/522 10.0", "{} {} {}/{} {}".format(
+    f2["narratives"], " ".join(f"{f2[x]['flagged']}/{f2[x]['checked']}" for x in ("amount", "date", "parties")),
+    f2["omission"]["omitted"], f2["omission"]["of"], pct(f2["omission"]["rate"])))
+L8 = {c["case_id"]: c["claims"] for c in load("arm_G_150_claims.json")}
+
+
+def gp_of(claims, cid):
+    ok = []
+    for x in claims[cid]:
+        try:
+            ok.append(rm._to_tuple(x))
+        except (KeyError, IndexError, TypeError, ValueError):
+            pass
+    g = gt7[cid]
+    return sb.score_narrative("", {"K": [tuple(k) for k in g["K"]], "focal": ev7[cid]["focal_account"],
+                                   "counterparties": g["counterparties"]}, ev7[cid], mode="EXT", claims=ok)["GP"]
+
+
+dg = np.array([gp_of(xs["arm_G"], c) - gp_of(L8, c) for c in xs["sample"]])
+bt_ = dg[np.random.default_rng(0).integers(0, len(dg), (10_000, len(dg)))].mean(1)
+eq("8.6 GP gain from the other extractor", "0.252 0.182 0.321 28", "{:.3f} {:.3f} {:.3f} {}".format(
+    dg.mean(), *np.quantile(bt_, [.025, .975]), int((dg > 0).sum())))
 po, ph = H["pipeline_hard_opus"], H["pipeline_hard_haiku"]
 eq("8.7 pipeline on harder narratives", "6,473 0 3,839 0 7 6 0.974", "{:,} {} {:,} {} {} {} {:.3f}".format(
     po["claims"] + ph["claims"], po["ill_typed"] + ph["ill_typed"], po["claims"], len(po["flags"]), po["totals"],
