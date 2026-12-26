@@ -189,6 +189,31 @@ def coupling_by_typology(built, mode="BASE", seed=99):
             for t, (k, n) in out.items()}
 
 
+def wrong_total_study(built, seed=4242, n_rep=20):
+    """Is a WRONG stated total still refused, now that several reference totals are accepted?
+    amount: the total moves by INR 1-10,000; count: the count is off by one; one_left_out: amount and
+    count are those of the pattern without one random transaction (true of the evidence only by chance)."""
+    rng = random.Random(seed)
+    out = {k: [0, 0] for k in ("amount", "count", "one_left_out")}
+    for c in built["cases"]:
+        for k in c["case"]["K"]:
+            if k[0] != "AGG" or k[1] == "AGG_TXAMT":
+                continue
+            kind, acct, total, cnt = k[1:]
+            side = "dst" if kind == "AGG_TOTAL_IN" else "src"
+            legs = [t for t in c["case"]["pattern_txs"] if getattr(t, side) == acct]
+            base = [x for x in sb.extract_rule(c["narrative"]) if x[0] != kind]
+            for _ in range(n_rep):
+                bad = {"amount": (total + rng.choice((-1, 1)) * rng.randrange(1, 10_001), cnt),
+                       "count": (total, cnt + rng.choice((-1, 1))),
+                       "one_left_out": (total - rng.choice(legs).amount, cnt - 1)}
+                for name, (amt, n) in bad.items():
+                    r = sb.score_narrative("", c["case"], c["ser"], claims=base + [(kind, acct, sb.minor(amt), n)])
+                    out[name][1] += 1
+                    out[name][0] += "H2" in r["errors"]
+    return {k: {"refused": v[0], "n": v[1]} for k, v in out.items()}
+
+
 # ----------------------------------------------------------------------------
 # V3: multi-error injection (k co-occurring distinct codes)
 # ----------------------------------------------------------------------------

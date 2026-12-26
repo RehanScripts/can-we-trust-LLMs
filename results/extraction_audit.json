@@ -208,9 +208,9 @@
   }
  },
  "scores_EXT_corrected": {
-  "GP": 0.6710468380895755,
-  "ER": 0.5566147219933092,
-  "GF1": 0.5774945230316134
+  "GP": 0.6726815590654913,
+  "ER": 0.5611745117062958,
+  "GF1": 0.5811462658059647
  },
  "cases_with_no_checkable_claim": [
   "case_093",
@@ -394,9 +394,9 @@
   "pattern_tx_omitted": 364,
   "parties_right": 1423,
   "amount_right": 1641,
-  "date_right": 1007,
-  "date_wrong": 49,
-  "date_not_decidable": 727,
+  "date_right": 1004,
+  "date_wrong": 48,
+  "date_not_decidable": 731,
   "parties_reversed": 141,
   "amount_not_stated": 62,
   "amount_unbound": 27,
@@ -415,12 +415,12 @@
     "narratives_affected": 24
    },
    "date": {
-    "wrong": 49,
-    "checked": 1056,
-    "rate": 0.04640151515151515,
+    "wrong": 48,
+    "checked": 1052,
+    "rate": 0.045627376425855515,
     "ci95": [
-     0.03196803196803197,
-     0.0623378242704926
+     0.031413355666421755,
+     0.061750233448346646
     ],
     "narratives_affected": 32
    },
@@ -1095,13 +1095,6 @@
    "2025-09-06",
    "2025-09-05",
    "On 2025-09-05, a transaction of INR 458,561.0 (TX0056682) was received by the focal account from ACC40525559 at Deccan Trust Bank."
-  ],
-  [
-   "case_104",
-   "TX0049311",
-   "2025-08-11",
-   "2025-08-12",
-   "On the same day, it sent INR 11,695.4 to ACC42088772 at Sunrise National Bank in Maharashtra (TX0049311) is not present in the evidence, however, on August 12, 2025, the focal account sent INR 48,701.0 to ACC50693209 at Lotus Federal Bank in Kerala (TX0161598)."
   ],
   [
    "case_104",

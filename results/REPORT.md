@@ -1,6 +1,6 @@
 # strbench-repro: executed results
 
-Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the earlier prototype harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 101.0s.
+Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the earlier prototype harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 105.4s.
 
 
 ## 1. Streams and detector behavior across seeds
@@ -97,17 +97,27 @@ Independent reimplementation of the Grounded Narratives pipeline, built from the
 | H2 | 0 | 150 | 0 | 0 | 0 |
 | H3 | 0 | 0 | 150 | 0 | 0 |
 | H4 | 0 | 0 | 0 | 150 | 0 |
-| O1 | 0 | 90 | 0 | 0 | 150 |
+| O1 | 0 | 0 | 0 | 0 | 150 |
 
 ### O1 -> H2 coupling by typology (seed 7)
 
 | Typology | H2 co-flag on O1 injection | n | Rate |
 |---|---|---|---|
 | cycle | 0 | 30 | 0.0% |
-| fan_in | 30 | 30 | 100.0% |
-| fan_out | 30 | 30 | 100.0% |
+| fan_in | 0 | 30 | 0.0% |
+| fan_out | 0 | 30 | 0.0% |
 | layered_chain | 0 | 30 | 0.0% |
-| scatter_gather | 30 | 30 | 100.0% |
+| scatter_gather | 0 | 30 | 0.0% |
+
+### Wrong totals still refused by the matcher
+
+| Seed | Amount off | Count off by one | One transaction left out |
+|---|---|---|---|
+| 7 | 2400/2400 | 2400/2400 | 2151/2400 |
+| 11 | 2400/2400 | 2400/2400 | 2132/2400 |
+| 23 | 2400/2400 | 2400/2400 | 2164/2400 |
+| 42 | 2400/2400 | 2400/2400 | 2150/2400 |
+| 101 | 2400/2400 | 2400/2400 | 2122/2400 |
 
 ## 6. Multi-error injection (seed 7, BASE)
 

@@ -4,7 +4,7 @@ import re
 P = r"(ACC\d{8}|[Tt]he (?:focal )?account(?! holder)|[Ii]tself|[Tt]his account)"
 LOC = (r"(?:\s*\((?!TX)[^()]*\)|,?\s+(?:at|in|held at|with)\s+(?:the state of\s+)?[A-Z][A-Za-z]*(?:\s+[A-Z][A-Za-z]*)*"
        r"(?:,\s*[A-Z][A-Za-z-]+(?:\s[A-Z][a-z]+)?)?(?:,\s*India)?)")
-SENT, RECV = r"(?:sent|transferred|sends|transfers|sending|transferring|made)", r"(?:received|receives|receiving)"
+SENT, RECV = r"(?:sent|transferred|sends|transfers|sending|transferring|made|forwarded|forwards|forwarding)", r"(?:received|receives|receiving)"
 ADV = r"(?:\s+(?:also|then|subsequently|later|additionally|further))*"
 SUBJ = re.compile(rf"\b{P}(?:,\s*ACC\d{{8}},?)?{LOC}*,?{ADV}\s+({SENT}|{RECV})\b")
 SUBJ_AND = re.compile(rf"\band\s+(?:then\s+|also\s+)?({SENT}|{RECV})\b|,\s*(?:then\s+)?({SENT}|{RECV})\b", re.I)

@@ -644,9 +644,31 @@ def extract_rule(narrative):
 #   1. a supported REL claim was not credited to its transaction (the source account
 #      was read as the transaction id), which lowered evidence recall;
 #   2. a total of zero over zero transactions counted as supported.
-# Both are corrected below. Set AS_RUN = True to reproduce those scores exactly.
-# System T and the error-injection results are identical under both settings.
+# Two more rules were changed in December 2026, after faithful free-form text had been refused:
+#   3. a total had to equal the sum of ALL transactions cited for the account, so a true total was
+#      refused as soon as the text also cited a background transfer. It is now compared with a fixed
+#      set of reference totals taken from the evidence (see _reference_totals);
+#   4. the first and last amounts of a cycle or chain counted as covered only through an AGG_TXAMT
+#      claim. A supported VALUE claim for the same transaction now covers them too.
+# Set AS_RUN = True to undo all four and reproduce the July 2026 scores exactly.
+# Set CITED_TOTALS = True to undo only 3 and 4.
 AS_RUN = False
+CITED_TOTALS = False
+
+
+def _reference_totals(txs, cited_set, window, account, key, cnt):
+    """Totals that a statement "account X received/sent S in cnt transactions" may truthfully refer to:
+    the cited transactions, every transaction, those inside the window, or the cnt largest of the last
+    two. With the key-fact total that match_case adds there are at most six candidates, so a wrong total
+    has little chance of matching one (studies.wrong_total_study measures it)."""
+    every = [t for t in txs if t[key] == account]
+    inside = [t for t in every if window["start"] <= t["timestamp"][:10] <= window["end"]]
+    sets = [[t for t in every if t["tx_id"] in cited_set], every, inside]
+    for s in (every, inside):
+        big = sorted(s, key=lambda t: -t["amount"])
+        if len(big) > cnt and minor(big[cnt - 1]["amount"]) != minor(big[cnt]["amount"]):
+            sets.append(big[:cnt])
+    return {(len(s), sum(minor(t["amount"]) for t in s)) for s in sets}
 
 
 def _tx_of(c):
@@ -659,7 +681,7 @@ CODE_OF = {"ENTITY": "H1", "INST": "H1", "VALUE": "H2", "AGG_TXAMT": "H2",
            "TEMPORAL": "H3", "WINDOW": "H3", "ORDER": "H3", "REL": "H4"}
 
 
-def match_case(claims, sercase, mode="BASE"):
+def match_case(claims, sercase, mode="BASE", key_totals=frozenset()):
     nodes = {n["account_id"] for n in sercase["nodes"]}
     insts = {n["institution"] for n in sercase["nodes"]}
     txm = {t["tx_id"]: t for t in sercase["transactions"]}
@@ -675,7 +697,7 @@ def match_case(claims, sercase, mode="BASE"):
         if mode == "BASE" and typ in ("CHANNEL", "ORDER"):
             continue  # paper blind spots: excluded from claim types entirely
         checkable.append(c)
-        ok = _check(c, nodes, insts, txm, cited_set, sercase, mode)
+        ok = _check(c, nodes, insts, txm, cited_set, sercase, mode, key_totals)
         verdicts.append((c, "SUPPORTED" if ok else CODE_OF[typ], None))
     n_chk = len(checkable)
     n_sup = sum(1 for _, v, _ in verdicts if v == "SUPPORTED")
@@ -688,7 +710,7 @@ def match_case(claims, sercase, mode="BASE"):
             "n_supported": n_sup, "errors": dict(errors), "cited": cited_set}
 
 
-def _check(c, nodes, insts, txm, cited_set, sercase, mode):
+def _check(c, nodes, insts, txm, cited_set, sercase, mode, key_totals=frozenset()):
     typ = c[0]
     if typ == "ENTITY":
         return c[1] in nodes
@@ -719,9 +741,12 @@ def _check(c, nodes, insts, txm, cited_set, sercase, mode):
     if typ in ("AGG_TOTAL_IN", "AGG_TOTAL_OUT"):
         _, acct, amt_minor, cnt = c
         key = "dst" if typ == "AGG_TOTAL_IN" else "src"
-        sel = [txm[i] for i in cited_set if txm[i][key] == acct]
         if cnt < 1 and not AS_RUN:
             return False
+        if not (AS_RUN or CITED_TOTALS):
+            return c in key_totals or (cnt, amt_minor) in _reference_totals(sercase["transactions"], cited_set, sercase["window"],
+                                                                              acct, key, cnt)
+        sel = [txm[i] for i in cited_set if txm[i][key] == acct]
         return len(sel) == cnt and sum(minor(t["amount"]) for t in sel) == amt_minor
     if typ == "WINDOW":
         w = sercase["window"]
@@ -747,7 +772,8 @@ def evidence_recall(case, matchres):
         elif k[0] == "AGG":
             kind = k[1]
             if kind == "AGG_TXAMT":
-                ok = any(c[0] == "AGG_TXAMT" and c[1] == k[2] for c in sup)
+                kinds = ("AGG_TXAMT",) if AS_RUN or CITED_TOTALS else ("AGG_TXAMT", "VALUE")
+                ok = any(c[0] in kinds and c[1] == k[2] for c in sup)
             else:
                 ok = any(c[0] == kind and c[1] == k[2] for c in sup)
         elif k[0] == "WINDOW":
@@ -762,7 +788,8 @@ def evidence_recall(case, matchres):
 
 def score_narrative(narrative, case, sercase, mode="BASE", claims=None):
     claims = extract_rule(narrative) if claims is None else claims
-    mres = match_case(claims, sercase, mode)
+    key_totals = {(k[1], k[2], minor(k[3]), k[4]) for k in case["K"] if k[0] == "AGG" and k[1] != "AGG_TXAMT"}
+    mres = match_case(claims, sercase, mode, key_totals)
     er, misses = evidence_recall(case, mres)
     gp = mres["GP"]
     if gp is None:

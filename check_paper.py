@@ -2,6 +2,9 @@
 
 Order:  python3 run_all.py            (five seeds, about two minutes)
         python3 audit_extraction.py   (free-form audit, seconds)
+        python3 compare_arms.py       (second extractor and narrator, seconds)
+        python3 hardset.py            (the 50 harder cases, seconds)
+        python3 hard_arms.py          (narrators on the harder cases, seconds)
         python3 check_paper.py        (this file)
 """
 import collections
@@ -41,21 +44,21 @@ def rng(xs):
     return f"{min(xs)}-{max(xs)}"
 
 
-# ---- Section IV: benchmark
-eq("IV-A accounts", "4,000", len(env["accounts"]))
-eq("IV-A reserved pool", "1,400", len(env["reserved"]))
-eq("IV-A background", "160,541", env["n_background"])
-eq("IV-A injected", "1,432", sum(len(c["pattern_txs"]) for c in env["injected"]))
-eq("IV-A stream", "161,973", len(env["txs"]))
+# ---- Section 4: benchmark
+eq("4.1 accounts", "4,000", len(env["accounts"]))
+eq("4.1 reserved pool", "1,400", len(env["reserved"]))
+eq("4.1 background", "160,541", env["n_background"])
+eq("4.1 injected", "1,432", sum(len(c["pattern_txs"]) for c in env["injected"]))
+eq("4.1 stream", "161,973", len(env["txs"]))
 by = {t: [c for c in cases if c["case"]["typology"] == t] for t in sb.TYPOLOGIES}
 ncp = lambda t: [len(c["case"]["counterparties"]) for c in by[t]]
-eq("IV-A fan-in senders", "10-13", rng(ncp("fan_in")))
-eq("IV-A fan-out receivers", "10-13", rng(ncp("fan_out")))
-eq("IV-A cycle intermediaries", "4-6", rng(ncp("cycle")))
-eq("IV-A mules (collector excluded)", "5-8", rng(n - 1 for n in ncp("scatter_gather")))
-eq("IV-A chain hops", "4-6", rng(len(c["case"]["pattern_txs"]) for c in by["layered_chain"]))
+eq("4.1 fan-in senders", "10-13", rng(ncp("fan_in")))
+eq("4.1 fan-out receivers", "10-13", rng(ncp("fan_out")))
+eq("4.1 cycle intermediaries", "4-6", rng(ncp("cycle")))
+eq("4.1 mules (collector excluded)", "5-8", rng(n - 1 for n in ncp("scatter_gather")))
+eq("4.1 chain hops", "4-6", rng(len(c["case"]["pattern_txs"]) for c in by["layered_chain"]))
 used = [a for c in env["injected"] for a in [c["focal"], *c["counterparties"]]]
-eq("IV-A no shared accounts", "True", str(len(used) == len(set(used))))
+eq("4.1 no shared accounts", "True", str(len(used) == len(set(used))))
 full = collections.Counter(c["typology"] for c in B["cands"])
 back = collections.Counter(c["typology"] for c in B["cands_bg"])
 TAB1 = {"fan_in": "2,369 2,276 30 19.5 18.5 11.8 26.5 5.5", "fan_out": "3,394 3,324 30 18.9 17.9 11.4 25.7 5.6",
@@ -72,52 +75,49 @@ def row(cs, f, b):
 
 
 for t in sb.TYPOLOGIES:
-    eq(f"Table I {t}", TAB1[t], row(by[t], full[t], back[t]))
-eq("Table I all", TAB1["all"], row(cases, sum(full.values()), sum(back.values())))
-eq("III-B |K| range", "12-29", rng(len(c["case"]["K"]) for c in cases))
+    eq(f"Table 1 {t}", TAB1[t], row(by[t], full[t], back[t]))
+eq("Table 1 all", TAB1["all"], row(cases, sum(full.values()), sum(back.values())))
+eq("3.2 |K| range", "12-29", rng(len(c["case"]["K"]) for c in cases))
 conf = {c["focal"] for c in B["confirmed"] if c["typology"] == "layered_chain"}
 multi = {a for c in env["injected"] if c["typology"] in ("cycle", "layered_chain")
          for a in [c["focal"], *c["counterparties"]]}
 extra = [c for c in B["cands"] if c["typology"] == "layered_chain" and c["focal"] not in conf]
-eq("IV-B surplus chain candidates", "128", len(extra))
-eq("IV-B all start at injected accounts", "True", str(all(c["focal"] in multi for c in extra)))
-eq("IV-B confirmed at each seed", "150 150 150 150 150",
+eq("4.2 surplus chain candidates", "128", len(extra))
+eq("4.2 all start at injected accounts", "True", str(all(c["focal"] in multi for c in extra)))
+eq("4.2 confirmed at each seed", "150 150 150 150 150",
    " ".join(str(sum(p["confirmed"].values())) for p in S["per_seed"].values()))
 E = sum(len(c["ser"]["transactions"]) for c in cases)
 P = sum(len(c["case"]["pattern_txs"]) for c in cases)
-eq("IV-C distractor share %", "45", pct(1 - P / E, 0))
-eq("IV-C distractors per case", "7.8", (E - P) / 150, "{:.1f}")
+eq("4.3 distractor share %", "45", pct(1 - P / E, 0))
+eq("4.3 distractors per case", "7.8", (E - P) / 150, "{:.1f}")
 
-# ---- Section V: validation
+# ---- Section 5: validation
 ex = [p["extractor_audit"] for p in S["per_seed"].values()]
-eq("V-C claims, five seeds", "55,099", sum(x["claims_total"] for x in ex))
-eq("V-C claims, seed 7", "11,150", ex[0]["claims_total"])
-eq("V-C claims per narrative", "74", ex[0]["mean_claims"], "{:.0f}")
-eq("V-C extraction errors", "0", sum(x["fp"] + x["fn"] for x in ex))
+eq("5.3 claims, five seeds", "55,099", sum(x["claims_total"] for x in ex))
+eq("5.3 claims, seed 7", "11,150", ex[0]["claims_total"])
+eq("5.3 claims per narrative", "74", ex[0]["mean_claims"], "{:.0f}")
+eq("5.3 extraction errors", "0", sum(x["fp"] + x["fn"] for x in ex))
 par = S["deep"]["paraphrase"]
-eq("V-C paraphrase recall %", "10.1 11.4 11.4 14.6 100.0",
+eq("5.3 paraphrase recall %", "10.1 11.4 11.4 14.6 100.0",
    " ".join(pct(next(v["recall"] for k, v in par.items() if k.startswith(p))) for p in ("P1", "P3", "P4", "P5", "P2")))
 pool = S["deep"]["single_error_pooled_BASE"]
-eq("Table III detections", "750/750 " * 5, " ".join(f"{pool['per_code'][c]['k']}/{pool['per_code'][c]['n']}" for c in
+eq("Table 3 detections", "750/750 " * 5, " ".join(f"{pool['per_code'][c]['k']}/{pool['per_code'][c]['n']}" for c in
                                                  ("H1", "H2", "H3", "H4", "O1")) + " ")
-eq("Table III CI", "[99.5, 100.0]", "[{:.1f}, {:.1f}]".format(*(100 * x for x in pool["per_code"]["H1"]["ci"])))
-eq("Table III clean flagged", "0/750 [0.0, 0.5]", "{}/{} [{:.1f}, {:.1f}]".format(
+eq("Table 3 CI", "[99.5, 100.0]", "[{:.1f}, {:.1f}]".format(*(100 * x for x in pool["per_code"]["H1"]["ci"])))
+eq("Table 3 clean flagged", "0/750 [0.0, 0.5]", "{}/{} [{:.1f}, {:.1f}]".format(
     pool["fp"]["k"], pool["fp"]["n"], *(100 * x for x in pool["fp"]["ci"])))
 co = S["per_seed"]["7"]["single_error_BASE"]["cooccurrence"]
-eq("V-D H1 edit also raises H4, O1", "150 30", f"{co['H1']['H4']} {co['H1']['O1']}")
-eq("V-D O1 edit also raises H2", "90", co["O1"]["H2"])
-cpl = S["deep"]["coupling_O1_H2"]
-eq("V-D O1-H2 coupling by typology", "30 30 30 0 0", " ".join(
-    str(cpl[t]["h2_co"]) for t in ("fan_in", "fan_out", "scatter_gather", "cycle", "layered_chain")))
+eq("5.4 H1 edit also raises H4, O1", "150 30", f"{co['H1']['H4']} {co['H1']['O1']}")
+eq("5.4 O1 edit raises no other code", "['O1']", str(sorted(co["O1"])))
 me = S["deep"]["multi_error_BASE"]
-eq("V-D multi-error", "150/150 150/150 148/148", " ".join(
+eq("5.4 multi-error", "150/150 150/150 148/148", " ".join(
     "{k}/{n}".format(**me[k]["all_codes_flagged"]) for k in ("2", "3", "4")))
 bs = S["deep"]["blind_spots"]
-eq("V-D blind spots, base", "0/150 0/21", "{k}/{n} ".format(**bs["channel"]["BASE"]) + "{k}/{n}".format(**bs["same_day_order"]["BASE"]))
-eq("V-D blind spots, extended", "150/150 21/21", "{k}/{n} ".format(**bs["channel"]["EXT"]) + "{k}/{n}".format(**bs["same_day_order"]["EXT"]))
-eq("V-D extended false positives", "0", bs["ext_fp_clean"])
+eq("5.4 blind spots, base", "0/150 0/21", "{k}/{n} ".format(**bs["channel"]["BASE"]) + "{k}/{n}".format(**bs["same_day_order"]["BASE"]))
+eq("5.4 blind spots, extended", "150/150 21/21", "{k}/{n} ".format(**bs["channel"]["EXT"]) + "{k}/{n}".format(**bs["same_day_order"]["EXT"]))
+eq("5.4 extended false positives", "0", bs["ext_fp_clean"])
 
-# ---- Section VI: template
+# ---- Section 6: template
 eq("VI System T scores and flags, all seeds and settings", "True", str(all(
     p[m]["GP_mean"] == p[m]["ER_mean"] == p[m]["GF1_mean"] == 1.0 and not p[m]["errors_per100"]
     for p in S["per_seed"].values() for m in ("T_BASE", "T_EXT"))))
@@ -127,22 +127,22 @@ eq("VI words range", "141-251", rng(w))
 eq("VI below 150 words, all chains", "9 True", "{} {}".format(sum(x < 150 for x in w), all(
     c["case"]["typology"] == "layered_chain" for c, x in zip(cases, w) if x < 150)))
 
-# ---- Section VII: power
+# ---- Section 7: power
 pw, pt = S["deep"]["power_wilcoxon"], S["deep"]["power_timing_n15"]
-eq("VII-C timing study d_z, n", "0.78 34", f"{pt['mdes_dz']:.2f} {pt['n_for_dz_0.5']}")
-eq("VII-D power at 1 and 2 points", "0.48 0.98", f"{pw['0.01']:.2f} {pw['0.02']:.2f}")
+eq("7.3 timing study d_z, n", "0.78 34", f"{pt['mdes_dz']:.2f} {pt['n_for_dz_0.5']}")
+eq("7.4 power at 1 and 2 points", "0.48 0.98", f"{pw['0.01']:.2f} {pw['0.02']:.2f}")
 
-# ---- Section VIII: free-form run
+# ---- Section 8: free-form run
 nw = A["narrative_words"]
-eq("VIII-A words", "263 107-510", f"{nw['mean']:.0f} {nw['min']}-{nw['max']}")
+eq("8.1 words", "263 107-510", f"{nw['mean']:.0f} {nw['min']}-{nw['max']}")
 gen = {g["case_id"]: g["narrative"] for g in load("arm_G_150_gen.json")}
-eq("VIII-A narratives that stop mid-sentence", "2", sum(not re.search(r'[.!?)"*]\s*$', g.strip()) for g in gen.values()))
-eq("VIII-A arm F narratives", "45", len(load("arm_F_150_gen.json")))
+eq("8.1 narratives that stop mid-sentence", "2", sum(not re.search(r'[.!?)"*]\s*$', g.strip()) for g in gen.values()))
+eq("8.1 arm F narratives", "45", len(load("arm_F_150_gen.json")))
 X = A["scores_EXT"]
 TAB4 = {"fan_in": "0.697 0.550 0.574 13.8", "fan_out": "0.597 0.433 0.476 10.1", "cycle": "0.638 0.478 0.513 8.2",
         "scatter_gather": "0.694 0.550 0.583 8.7", "layered_chain": "0.732 0.664 0.677 7.8", "all": "0.671 0.535 0.564 9.8"}
 for t, p in TAB4.items():
-    eq(f"Table IV {t}", p, "{GP:.3f} {ER:.3f} {GF1:.3f} ".format(**X[t]) + pct(X[t]["skip_rate"]))
+    eq(f"Table 4 {t}", p, "{GP:.3f} {ER:.3f} {GF1:.3f} ".format(**X[t]) + pct(X[t]["skip_rate"]))
 rows = load("arm_G_150_scores.json")["cases"]
 
 
@@ -153,11 +153,11 @@ def boot(v):
 
 
 for k, p in (("GP", "[0.645, 0.698]"), ("ER", "[0.495, 0.575]"), ("GF1", "[0.532, 0.596]")):
-    eq(f"Table IV CI {k}", p, boot([r[k] for r in rows if r[k] is not None]))
-eq("Table IV note: cases with GP", "28 148", f"{X['scatter_gather']['n_gp_defined']} {X['all']['n_gp_defined']}")
-eq("Table IV note: base matcher", "0.696 0.528 0.570", "{GP:.3f} {ER:.3f} {GF1:.3f}".format(**A["scores_BASE"]["all"]))
+    eq(f"Table 4 CI {k}", p, boot([r[k] for r in rows if r[k] is not None]))
+eq("Table 4 note: cases with GP", "28 148", f"{X['scatter_gather']['n_gp_defined']} {X['all']['n_gp_defined']}")
+eq("Table 4 note: base matcher", "0.696 0.528 0.570", "{GP:.3f} {ER:.3f} {GF1:.3f}".format(**A["scores_BASE"]["all"]))
 e = X["all"]["errors"]
-eq("VIII-B flags H2 H4 H3 H1 O1", "1,174 771 414 108 1,525", " ".join(f"{e[k]:,}" for k in ("H2", "H4", "H3", "H1", "O1")))
+eq("8.2 flags H2 H4 H3 H1 O1", "1,174 771 414 108 1,525", " ".join(f"{e[k]:,}" for k in ("H2", "H4", "H3", "H1", "O1")))
 raw = collections.Counter(c["type"] for x in load("arm_G_150_claims.json") for c in x["claims"])
 bt, L = A["loss"]["by_type"], A["loss"]
 NAMES = {"Account": ["ENTITY"], "Institution": ["INST"], "Amount": ["VALUE"], "Date": ["TEMPORAL"], "Transfer": ["REL"],
@@ -173,52 +173,52 @@ for n, ts in NAMES.items():
     v = [sum(raw[t] for t in ts), None, g("ill_typed_scored_as_fabrication"), g("unsupported_well_typed"),
          g("supported") + g("vacuously_supported")]
     v[1] = v[0] - sum(v[2:])
-    eq(f"Table V {n}", TAB5[n], " ".join(map(str, v)))
+    eq(f"Table 5 {n}", TAB5[n], " ".join(map(str, v)))
     tot.update(dict(enumerate(v)))
 inf = raw["INFER"] - bt["INFER"]["inferential"]
-eq("Table V inference", "176 2 174", f"{raw['INFER']} {inf} {bt['INFER']['inferential']}")
-eq("Table V all", "7847 766 1361 1106 4440", " ".join(map(str, [tot[0] + raw["INFER"], tot[1] + inf, tot[2], tot[3], tot[4]])))
+eq("Table 5 inference", "176 2 174", f"{raw['INFER']} {inf} {bt['INFER']['inferential']}")
+eq("Table 5 all", "7847 766 1361 1106 4440", " ".join(map(str, [tot[0] + raw["INFER"], tot[1] + inf, tot[2], tot[3], tot[4]])))
 si = L["schema_invalid"]
-eq("VIII-C missing, bare, swapped, too many", "575 536 149 42", "{} {} {} {}".format(
+eq("8.3 missing, bare, swapped, too many", "575 536 149 42", "{} {} {} {}".format(
     si["too_few_arguments"], L["too_few_by_type"]["VALUE"], si["transposed_arguments"], si["too_many_arguments"]))
-eq("VIII-C too many, share %", "0.5", pct(si["too_many_arguments"] / L["raw"]))
+eq("8.3 too many, share %", "0.5", pct(si["too_many_arguments"] / L["raw"]))
 uns = L["verdicts"]["ill_typed_scored_as_fabrication"] + L["verdicts"]["unsupported_well_typed"]
-eq("VIII-C unsupported verdicts, ill-typed share %", "2,467 55", f"{uns:,} {pct(L['ill_typed_share_of_unsupported'], 0)}")
-eq("VIII-C GP without ill-typed", "0.828", L["GP_excluding_ill_typed"], "{:.3f}")
-eq("VIII-C chunks", "235 12", f"{A['chunks']['with_tx_ids']} {A['chunks']['no_trace']}")
+eq("8.3 unsupported verdicts, ill-typed share %", "2,467 55", f"{uns:,} {pct(L['ill_typed_share_of_unsupported'], 0)}")
+eq("8.3 GP without ill-typed", "0.828", L["GP_excluding_ill_typed"], "{:.3f}")
+eq("8.3 chunks", "235 12", f"{A['chunks']['with_tx_ids']} {A['chunks']['no_trace']}")
 cites = lambda i: len(re.findall(r"TX\d{7}", gen[i]))
-eq("VIII-C empty cases and their citations", "case_093 22 case_118 13",
+eq("8.3 empty cases and their citations", "case_093 22 case_118 13",
    " ".join(f"{i} {cites(i)}" for i in A["cases_with_no_checkable_claim"]))
 v, r = A["value_claims"], A["repair"]
-eq("VIII-C amount claims, usable, supported", "1,424 163 160", f"{v['raw']:,} {v['usable_tx_and_amount']} {v['supported']}")
-eq("VIII-C usable %", "11", pct(v["usable_tx_and_amount"] / v["raw"], 0))
-eq("VIII-C bare amounts found; swaps that hold", "471/536 134/149", "{}/{} {}/{}".format(
+eq("8.3 amount claims, usable, supported", "1,424 163 160", f"{v['raw']:,} {v['usable_tx_and_amount']} {v['supported']}")
+eq("8.3 usable %", "11", pct(v["usable_tx_and_amount"] / v["raw"], 0))
+eq("8.3 bare amounts found; swaps that hold", "471/536 134/149", "{}/{} {}/{}".format(
     r["of_which_equal_an_evidence_amount"], r["unanchored_amounts"], r["of_which_supported_after_swap"], r["transposed"]))
-eq("VIII-C identifiers", "2 8,150", "{absent_from_narrative} {emitted:,}".format(**A["extractor_identifiers"]))
+eq("8.3 identifiers", "2 8,150", "{absent_from_narrative} {emitted:,}".format(**A["extractor_identifiers"]))
 T = A["text"]
 R = T["rates"]
-eq("VIII-D accounts", "0 2,321", f"{T['account_mentions_not_in_evidence']} {T['account_mentions']:,}")
-eq("VIII-D transactions", "1 1,784", f"{T['tx_mentions_not_in_evidence']} {T['tx_mentions']:,}")
-eq("VIII-D banks", "1 1,586", f"{T['bank_mentions_not_in_evidence']} {T['bank_mentions']:,}")
-for k, p in (("amount", "53 1,694 3.1 (1.7-4.8)"), ("date", "49 1,056 4.6 (3.2-6.2)"),
+eq("8.4 accounts", "0 2,321", f"{T['account_mentions_not_in_evidence']} {T['account_mentions']:,}")
+eq("8.4 transactions", "1 1,784", f"{T['tx_mentions_not_in_evidence']} {T['tx_mentions']:,}")
+eq("8.4 banks", "1 1,586", f"{T['bank_mentions_not_in_evidence']} {T['bank_mentions']:,}")
+for k, p in (("amount", "53 1,694 3.1 (1.7-4.8)"), ("date", "48 1,052 4.6 (3.1-6.2)"),
              ("parties", "262 1,685 15.5 (11.8-19.7)"), ("pattern_tx_omitted", "364 1,432 25.4 (20.9-30.1)")):
     q = R[k]
-    eq(f"VIII-D {k}", p, f"{q['wrong']} {q['checked']:,} {pct(q['rate'])} ({pct(q['ci95'][0])}-{pct(q['ci95'][1])})")
+    eq(f"8.4 {k}", p, f"{q['wrong']} {q['checked']:,} {pct(q['rate'])} ({pct(q['ci95'][0])}-{pct(q['ci95'][1])})")
 eq("Abstract: amounts right %", "97", pct(1 - R["amount"]["rate"], 0))
 am = A["amount_mismatches"]
 p10 = sum(any(abs(got - true * 10.0 ** k) < 0.011 for k in (-3, -2, -1, 1, 2, 3)) for _, _, true, got, _ in am)
-eq("VIII-D power of ten; paise dropped", "12 10", f"{p10} {sum(got == int(true) for _, _, true, got, _ in am)}")
+eq("8.4 power of ten; paise dropped", "12 10", f"{p10} {sum(got == int(true) for _, _, true, got, _ in am)}")
 d = [abs((dt.date.fromisoformat(b) - dt.date.fromisoformat(a)).days) for _, _, a, b, _ in A["date_mismatches"]]
-eq("VIII-D dates off by one day", "45", d.count(1))
+eq("8.4 dates off by one day", "44", d.count(1))
 ev = {x["case_id"]: x for x in load("bench_seed7_evidence.json")}
 wp = [x for x in A["party_mismatches"] if x[2] == "wrong_party"]
 foc = sum(ev[c]["focal_account"] in said and ev[c]["focal_account"] not in true for c, _, _, true, said, _ in wp)
-eq("VIII-D reversed, wrong party, credited to focal", "141 121 119", f"{T['parties_reversed']} {len(wp)} {foc}")
-eq("VIII-D narratives affected; scatter-gather; re-consolidation", "64 153 96", "{} {} {}".format(
+eq("8.4 reversed, wrong party, credited to focal", "141 121 119", f"{T['parties_reversed']} {len(wp)} {foc}")
+eq("8.4 narratives affected; scatter-gather; re-consolidation", "64 153 96", "{} {} {}".format(
     R["parties"]["narratives_affected"], T["party_errors_by_typology"]["scatter_gather"],
     T["scatter_gather_party_errors_by_leg"]["re-consolidation"]))
 cov, n = A["metric_pattern_tx_covered"]
-eq("VIII-D omitted per metric; of those cited", "741 377", f"{n - cov} {n - cov - R['pattern_tx_omitted']['wrong']}")
+eq("8.4 omitted per metric; of those cited", "741 377", f"{n - cov} {n - cov - R['pattern_tx_omitted']['wrong']}")
 sc = lambda *ts: (sum(bt[t].get(k, 0) for t in ts for k in ("ill_typed_scored_as_fabrication", "unsupported_well_typed")),
                   sum(sum(bt[t].values()) for t in ts))
 for lab, ts, p in (("accounts, banks", ("ENTITY", "INST"), "108 1,955 5.5"), ("amounts", ("VALUE",), "565 725 77.9"),
@@ -228,7 +228,94 @@ for lab, ts, p in (("accounts, banks", ("ENTITY", "INST"), "108 1,955 5.5"), ("a
 eq("Fig. 3 pipeline: omitted", "741 1,432 51.7", f"{n - cov} {n:,} {pct(1 - cov / n)}")
 eq("Fig. 3 text: accounts and banks", "1 3,907", f"{T['bank_mentions_not_in_evidence']} {T['account_mentions'] + T['bank_mentions']:,}")
 fx = A["scores_EXT_corrected"]
-eq("VIII-E corrected ER; GP moves < 0.001", "0.557 True", f"{fx['ER']:.3f} {abs(fx['GP'] - X['all']['GP']) < 0.001}")
+eq("8.5 corrected ER and GP", "0.561 0.673", f"{fx['ER']:.3f} {fx['GP']:.3f}")
+
+# ---- Section 8.6
+C = load("arm_C_audit.json")
+row = lambda k: "{claims:,} {rejected} {flagged} {flagged_ill_typed} {GP:.3f} {ER:.3f}".format(**C["pipeline"][k])
+eq("Table 6 arm G by Llama", "1,680 161 543 309 0.690 0.629", row("G_by_llama"))
+eq("Table 6 arm G by Sonnet", "1,735 6 113 31 0.942 0.813", row("G_by_sonnet"))
+eq("Table 6 arm C by Sonnet", "1,883 0 0 0 1.000 0.996", row("C_by_sonnet"))
+for k, p in (("G_by_llama", "1/12 4/4 14/42"), ("G_by_sonnet", "12/12 4/4 37/42")):
+    m = C["agreement_with_direct_check"][k]
+    eq(f"Table 6 agreement {k}", p, " ".join(f"{m[x]['both']}/{m[x]['direct']}" for x in ("amount", "date", "parties")))
+p1, p2 = C["pipeline"]["G_by_llama"], C["pipeline"]["G_by_sonnet"]
+eq("8.6 rejected and ill-typed", "470 37", f"{p1['rejected'] + p1['ill_typed']} {p2['rejected'] + p2['ill_typed']}")
+m = C["agreement_with_direct_check"]["G_by_sonnet"]
+wf, both = p2["flagged"] - p2["flagged_ill_typed"], sum(v["both"] for v in m.values())
+eq("8.6 well-formed flags, shared, others, dates among them", "82 53 29 17",
+   f"{wf} {both} {wf - both} {len(m['date']['extractor_only'])}")
+t = C["arm_C_text"]
+eq("8.6 arm C words", "259 203 310", "{mean:.0f} {min} {max}".format(**C["arm_C_words"]))
+eq("8.6 arm C accounts, amounts, dates, parties, omitted", "0/2,574 0/2,066 0/858 0/1,961 0/1,432",
+   f"{t['account_mentions_not_in_evidence']}/{t['account_mentions']:,} " + " ".join(
+       f"{t['rates'][k]['wrong']}/{t['rates'][k]['checked']:,}" for k in ("amount", "date", "parties", "pattern_tx_omitted")))
+eq("8.6 upper limit, 0 of 150", "2.4", pct(1 - 0.025 ** (1 / 150)))
+da = C["derived_amounts"]
+eq("8.6 totals and differences; rest are round thresholds", "210 True", "{} {}".format(
+    da["equal_a_total_or_difference"], all(x[1] % 1000 == 0 for x in da["left_to_read"])))
+gt7 = {g["case_id"]: g for g in load("bench_seed7_groundtruth.json")}
+ev7 = {e["case_id"]: e for e in load("bench_seed7_evidence.json")}
+e21, p21 = ev7["case_021"], set(gt7["case_021"]["pattern_tx_ids"])
+bank = {n["account_id"]: n["institution"] for n in e21["nodes"]}
+eq("8.6 case 021 senders, institutions", "10 9", "{} {}".format(
+    len({x["src"] for x in e21["transactions"] if x["tx_id"] in p21}),
+    len({bank[x["src"]] for x in e21["transactions"] if x["tx_id"] in p21})))
+
+
+def true_total(cid, claim):
+    """Is a stated total the sum of the pattern transactions, or of them and one more cited transaction?"""
+    side = "dst" if claim[0] == "AGG_TOTAL_IN" else "src"
+    T = [x for x in ev7[cid]["transactions"] if x[side] == claim[1]]
+    P = [x for x in T if x["tx_id"] in gt7[cid]["pattern_tx_ids"]]
+    return any(len(z) == claim[3] and sum(sb.minor(x["amount"]) for x in z) == claim[2]
+               for z in [P] + [P + [x] for x in T if x not in P])
+
+
+import runner_models as rm  # noqa: E402
+xs = load("extract_sonnet_30.json")
+sb.CITED_TOTALS, old = True, []
+for cid in xs["sample"]:
+    g = gt7[cid]
+    old.append((cid, sb.score_narrative("", {"K": [tuple(k) for k in g["K"]], "focal": ev7[cid]["focal_account"],
+                                             "counterparties": g["counterparties"]}, ev7[cid], mode="EXT",
+                                        claims=[rm._to_tuple(x) for x in xs["arm_C"][cid]])))
+sb.CITED_TOTALS = False
+refused = [(cid, c) for cid, q in old for c, v, _ in q["verdicts"] if v not in ("SUPPORTED", "INFERENTIAL")]
+eq("8.6 earlier rule: flags, of them totals, of them true", "14 14 14", "{} {} {}".format(
+    len(refused), sum(c[0].startswith("AGG_TOTAL") for _, c in refused), sum(true_total(cid, c) for cid, c in refused)))
+eq("8.6 earlier rule: arm C GP and ER", "0.993 0.922",
+   "{:.3f} {:.3f}".format(np.mean([q["GP"] for _, q in old]), np.mean([q["ER"] for _, q in old])))
+
+# ---- Section 8.7, harder cases
+W = collections.Counter()
+for v in S["per_seed"].values():
+    for k, x in v["wrong_totals"].items():
+        W[k] += x["refused"]
+        W[k + "_n"] += x["n"]
+eq("5.4 wrong totals refused", "24,000 24,000 10,719 12,000", "{:,} {:,} {:,} {:,}".format(
+    W["amount"] + W["count"], W["amount_n"] + W["count_n"], W["one_left_out"], W["one_left_out_n"]))
+H = load("hard_audit.json")
+hs = H["hard_set"]
+eq("8.7 hard set: cases, transactions, ordinary", "50 59.5 17.3", f"{hs['cases']} {hs['tx_mean']:.1f} {hs['ordinary_tx_mean']:.1f}")
+for k, p in (("ordinary_G", "276 30/555 16/342 86/553 134/475 28.2 [20.2, 36.7]"), ("ordinary_haiku", "244 0/621 0/305 5/470 42/475 8.8 [3.7, 14.3]"),
+             ("ordinary_opus", "257 0/680 0/287 0/658 0/475 0.0 [0.0, 0.0]"), ("hard_haiku", "205 1/564 1/175 25/413 145/473 30.7 [23.0, 37.9]"),
+             ("hard_opus", "271 0/843 0/394 1/763 0/473 0.0 [0.0, 0.0]")):
+    h = H[k]
+    eq(f"Table 7 {k} (raw flags)", p, "{:.0f} {} {}/{} {} [{}, {}]".format(
+        h["words"], " ".join(f"{h[x]['flagged']}/{h[x]['checked']}" for x in ("amount", "date", "parties")),
+        h["omission"]["omitted"], h["omission"]["of"], pct(h["omission"]["rate"]), *map(pct, h["omission"]["ci95"])))
+d = H["haiku_hard_minus_ordinary"]
+eq("8.7 arm H, harder minus ordinary", "21.8 12.3 30.8", " ".join(map(pct, (d["difference"], *d["ci95"]))))
+eq("8.7 raw flags on arms H and C", "33", sum(len(x) for k in ("ordinary_haiku", "ordinary_opus", "hard_haiku", "hard_opus")
+                                                 for x in H[k]["flags"].values()))
+po, ph = H["pipeline_hard_opus"], H["pipeline_hard_haiku"]
+eq("8.7 pipeline on harder narratives", "6,473 0 3,839 0 7 6 0.974", "{:,} {} {:,} {} {} {} {:.3f}".format(
+    po["claims"] + ph["claims"], po["ill_typed"] + ph["ill_typed"], po["claims"], len(po["flags"]), po["totals"],
+    po["totals_refused_by_earlier_rule"], po["ER"]))
+eq("8.7 arm C totals never stated", "33", sum(po["missed_key_facts"].values()))
+eq("8.7 arm H pipeline", "0.999 0.745 2 hard_050 ORDER", "{:.3f} {:.3f} {} {} {}".format(
+    ph["GP"], ph["ER"], len(ph["flags"]), *{f[0] for f in ph["flags"]}, *{f[2][0] for f in ph["flags"]}))
 
 # ---- Appendix D
 c61 = next(c for c in cases if c["case"]["case_id"] == "case_061")

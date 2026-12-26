@@ -183,9 +183,22 @@
       "H4": 150
      },
      "O1": {
-      "H2": 90,
       "O1": 150
      }
+    }
+   },
+   "wrong_totals": {
+    "amount": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "count": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "one_left_out": {
+     "refused": 2151,
+     "n": 2400
     }
    }
   },
@@ -365,9 +378,22 @@
       "H4": 150
      },
      "O1": {
-      "H2": 90,
       "O1": 150
      }
+    }
+   },
+   "wrong_totals": {
+    "amount": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "count": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "one_left_out": {
+     "refused": 2132,
+     "n": 2400
     }
    }
   },
@@ -547,9 +573,22 @@
       "H4": 150
      },
      "O1": {
-      "H2": 90,
       "O1": 150
      }
+    }
+   },
+   "wrong_totals": {
+    "amount": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "count": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "one_left_out": {
+     "refused": 2164,
+     "n": 2400
     }
    }
   },
@@ -729,9 +768,22 @@
       "H4": 150
      },
      "O1": {
-      "H2": 90,
       "O1": 150
      }
+    }
+   },
+   "wrong_totals": {
+    "amount": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "count": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "one_left_out": {
+     "refused": 2150,
+     "n": 2400
     }
    }
   },
@@ -911,9 +963,22 @@
       "H4": 150
      },
      "O1": {
-      "H2": 90,
       "O1": 150
      }
+    }
+   },
+   "wrong_totals": {
+    "amount": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "count": {
+     "refused": 2400,
+     "n": 2400
+    },
+    "one_left_out": {
+     "refused": 2122,
+     "n": 2400
     }
    }
   }
@@ -989,7 +1054,6 @@
      "H4": 150
     },
     "O1": {
-     "H2": 90,
      "O1": 150
     }
    }
@@ -1100,14 +1164,14 @@
   },
   "coupling_O1_H2": {
    "fan_in": {
-    "h2_co": 30,
+    "h2_co": 0,
     "n": 30,
-    "rate": 1.0
+    "rate": 0.0
    },
    "fan_out": {
-    "h2_co": 30,
+    "h2_co": 0,
     "n": 30,
-    "rate": 1.0
+    "rate": 0.0
    },
    "layered_chain": {
     "h2_co": 0,
@@ -1120,9 +1184,9 @@
     "rate": 0.0
    },
    "scatter_gather": {
-    "h2_co": 30,
+    "h2_co": 0,
     "n": 30,
-    "rate": 1.0
+    "rate": 0.0
    }
   },
   "paraphrase": {
@@ -1180,7 +1244,7 @@
   },
   "power_timing_n15": {
    "n": 15,
-   "mdes_dz": 0.7780225697854273,
+   "mdes_dz": 0.7780225697856631,
    "n_for_dz_0.5": 34
   },
   "single_error_pooled_BASE": {
@@ -1241,5 +1305,5 @@
    }
   }
  },
- "runtime_s": 101.0
+ "runtime_s": 105.4
 }

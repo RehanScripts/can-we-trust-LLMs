@@ -128,6 +128,7 @@ def dates(u):
     return out
 
 
+DATE_ANY = re.compile(r"\d{4}-\d\d-\d\d|\b[A-Z][a-z]+ \d{1,2}(?:st|nd|rd|th)?,? \d{4}")
 RANGE = re.compile(r"\b(?:between|from|through|until|window)\b", re.I)
 
 
@@ -194,7 +195,8 @@ def text_check(gen, ev, gt):
                     c["amount_right"] += 1
                 else:
                     c["amount_unbound"] += 1              # counts differ: undecidable
-                if len(D) == 1 and not RANGE.search(u.split("TX")[0][:60]):
+                if len(D) == 1 and not RANGE.search(u.split("TX")[0][:60]) and not (
+                        len(here) > 1 and DATE_ANY.search(u, u.find(here[0]))):   # date after the first of several ids
                     ok = D[0] == tx[t]["timestamp"][:10]
                     c["date_right" if ok else "date_wrong"] += 1
                     if not ok:

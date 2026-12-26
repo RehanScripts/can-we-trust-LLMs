@@ -39,6 +39,7 @@ def main():
         summ["T_EXT"] = {k: v for k, v in tscore_ext.items() if k != "rows"}
         summ["single_error_BASE"] = st.single_error_study(built, mode="BASE",
                                                           seed=1000 + seed)
+        summ["wrong_totals"] = st.wrong_total_study(built, seed=4242 + seed)
         all_seed[seed] = summ
         if seed == SEEDS[0]:
             primary = built
@@ -185,6 +186,13 @@ def write_report(R):
     A("|---|---|---|---|")
     for t, d in sorted(R["deep"]["coupling_O1_H2"].items()):
         A(f"| {t} | {d['h2_co']} | {d['n']} | {pct(d['rate'])} |")
+
+    A("\n### Wrong totals still refused by the matcher\n")
+    A("| Seed | Amount off | Count off by one | One transaction left out |")
+    A("|---|---|---|---|")
+    for s in seeds:
+        w = R["per_seed"][s]["wrong_totals"]
+        A(f"| {s} | " + " | ".join(f"{w[k]['refused']}/{w[k]['n']}" for k in ("amount", "count", "one_left_out")) + " |")
 
     A("\n## 6. Multi-error injection (seed {}, BASE)\n".format(seeds[0]))
     A("| k errors | All injected codes flagged | Per-code recall |")
