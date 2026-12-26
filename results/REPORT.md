@@ -1,6 +1,6 @@
 # strbench-repro: executed results
 
-Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the authors' original harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 101.0s.
+Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the earlier prototype harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 101.0s.
 
 
 ## 1. Streams and detector behavior across seeds

@@ -38,5 +38,4 @@ figures). The template and error-injection results are the same either way.
 ## About the exploratory run
 
 The arm G run has no manifest: the exact model tag, the split between serving endpoints and the decoding
-settings were not recorded. Do not cite its scores as the faithfulness of a named model. `GAPS.md` and
-`paper_addendum.md` are working notes from July 2026; where they differ from the paper, the paper is right.
+settings were not recorded. Do not cite its scores as the faithfulness of a named model.

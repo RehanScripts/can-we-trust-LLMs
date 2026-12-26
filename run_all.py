@@ -109,7 +109,7 @@ def write_report(R):
     A("# strbench-repro: executed results\n")
     A("Independent reimplementation of the Grounded Narratives pipeline, built "
       "from the paper's specification and executed end to end. **These numbers "
-      "characterize this reimplementation, not the authors' original harness.** "
+      "characterize this reimplementation, not the earlier prototype harness.** "
       f"Seeds: {seeds}. Runtime: {R['runtime_s']}s.\n")
 
     A("\n## 1. Streams and detector behavior across seeds\n")

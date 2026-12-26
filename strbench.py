@@ -1,7 +1,7 @@
 """strbench-repro: independent reimplementation of the Grounded Narratives pipeline.
 
 Built from the paper's specification (sections 3-6, Appendix A/D). This is NOT the
-authors' original harness; all numbers produced here characterize this
+earlier prototype harness; all numbers produced here characterize this
 reimplementation of the same design. Deterministic given a seed.
 
 Matcher modes:
