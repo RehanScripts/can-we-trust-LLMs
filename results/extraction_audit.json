@@ -1,0 +1,4871 @@
+{
+ "scores_BASE": {
+  "all": {
+   "n": 150,
+   "n_gp_defined": 148,
+   "GP": 0.6963189987386482,
+   "ER": 0.5279294649755493,
+   "GF1": 0.5702539000203647,
+   "errors": {
+    "H2": 841,
+    "H3": 281,
+    "O1": 1548,
+    "H4": 771,
+    "H1": 108
+   },
+   "raw": 7847,
+   "skipped": 766,
+   "skip_rate": 0.09761692366509495
+  },
+  "fan_in": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.6987234776757977,
+   "ER": 0.5367824976400688,
+   "GF1": 0.5685492334945225,
+   "errors": {
+    "H2": 128,
+    "H3": 40,
+    "O1": 367,
+    "H4": 198,
+    "H1": 32
+   },
+   "raw": 1621,
+   "skipped": 223,
+   "skip_rate": 0.13756940160394818
+  },
+  "fan_out": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.6180764959890942,
+   "ER": 0.4225165195180188,
+   "GF1": 0.4752521754992758,
+   "errors": {
+    "H3": 68,
+    "H4": 213,
+    "H2": 170,
+    "O1": 447,
+    "H1": 23
+   },
+   "raw": 1523,
+   "skipped": 154,
+   "skip_rate": 0.10111621799080761
+  },
+  "cycle": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.6762493988326721,
+   "ER": 0.47344394167923576,
+   "GF1": 0.5244596655164688,
+   "errors": {
+    "H3": 67,
+    "H4": 134,
+    "O1": 242,
+    "H2": 230,
+    "H1": 11
+   },
+   "raw": 1578,
+   "skipped": 130,
+   "skip_rate": 0.08238276299112801
+  },
+  "scatter_gather": {
+   "n": 30,
+   "n_gp_defined": 28,
+   "GP": 0.707653688434231,
+   "ER": 0.5480750009610579,
+   "GF1": 0.5871108861821117,
+   "errors": {
+    "H2": 197,
+    "O1": 343,
+    "H3": 46,
+    "H4": 155,
+    "H1": 23
+   },
+   "raw": 1662,
+   "skipped": 145,
+   "skip_rate": 0.08724428399518652
+  },
+  "layered_chain": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.7816475787411516,
+   "ER": 0.6588293650793651,
+   "GF1": 0.6970213384868946,
+   "errors": {
+    "H3": 60,
+    "O1": 149,
+    "H2": 116,
+    "H4": 71,
+    "H1": 19
+   },
+   "raw": 1463,
+   "skipped": 114,
+   "skip_rate": 0.07792207792207792
+  }
+ },
+ "scores_EXT": {
+  "all": {
+   "n": 150,
+   "n_gp_defined": 148,
+   "GP": 0.6712822301854328,
+   "ER": 0.5347533371975459,
+   "GF1": 0.5643473733504887,
+   "errors": {
+    "H2": 1174,
+    "H3": 414,
+    "O1": 1525,
+    "H4": 771,
+    "H1": 108
+   },
+   "raw": 7847,
+   "skipped": 766,
+   "skip_rate": 0.09761692366509495
+  },
+  "fan_in": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.6966743962235057,
+   "ER": 0.5503627445536491,
+   "GF1": 0.5742878717601312,
+   "errors": {
+    "H2": 153,
+    "H3": 57,
+    "O1": 356,
+    "H4": 198,
+    "H1": 32
+   },
+   "raw": 1621,
+   "skipped": 223,
+   "skip_rate": 0.13756940160394818
+  },
+  "fan_out": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.5970031580811929,
+   "ER": 0.4326614470542507,
+   "GF1": 0.47568467207273596,
+   "errors": {
+    "H3": 96,
+    "H4": 213,
+    "H2": 225,
+    "O1": 440,
+    "H1": 23
+   },
+   "raw": 1523,
+   "skipped": 154,
+   "skip_rate": 0.10111621799080761
+  },
+  "cycle": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.638277680543807,
+   "ER": 0.47762694821518353,
+   "GF1": 0.5130979168034548,
+   "errors": {
+    "H3": 113,
+    "H4": 134,
+    "H2": 332,
+    "O1": 240,
+    "H1": 11
+   },
+   "raw": 1578,
+   "skipped": 130,
+   "skip_rate": 0.08238276299112801
+  },
+  "scatter_gather": {
+   "n": 30,
+   "n_gp_defined": 28,
+   "GP": 0.694127371537448,
+   "ER": 0.5495242763233767,
+   "GF1": 0.5833121560342095,
+   "errors": {
+    "H2": 245,
+    "O1": 342,
+    "H3": 70,
+    "H4": 155,
+    "H1": 23
+   },
+   "raw": 1662,
+   "skipped": 145,
+   "skip_rate": 0.08724428399518652
+  },
+  "layered_chain": {
+   "n": 30,
+   "n_gp_defined": 30,
+   "GP": 0.7318515539646779,
+   "ER": 0.6635912698412698,
+   "GF1": 0.6766185689274936,
+   "errors": {
+    "H3": 78,
+    "O1": 147,
+    "H2": 219,
+    "H4": 71,
+    "H1": 19
+   },
+   "raw": 1463,
+   "skipped": 114,
+   "skip_rate": 0.07792207792207792
+  }
+ },
+ "scores_EXT_corrected": {
+  "GP": 0.6710468380895755,
+  "ER": 0.5566147219933092,
+  "GF1": 0.5774945230316134
+ },
+ "cases_with_no_checkable_claim": [
+  "case_093",
+  "case_118"
+ ],
+ "loss": {
+  "raw": 7847,
+  "schema_invalid": {
+   "too_few_arguments": 575,
+   "too_many_arguments": 42,
+   "transposed_arguments": 149
+  },
+  "too_few_by_type": {
+   "VALUE": 536,
+   "TEMPORAL": 15,
+   "REL": 24
+  },
+  "verdicts": {
+   "supported": 4437,
+   "inferential": 174,
+   "ill_typed_scored_as_fabrication": 1361,
+   "unsupported_well_typed": 1106,
+   "vacuously_supported": 3
+  },
+  "by_type": {
+   "ENTITY": {
+    "supported": 886,
+    "ill_typed_scored_as_fabrication": 38
+   },
+   "INST": {
+    "supported": 961,
+    "unsupported_well_typed": 32,
+    "ill_typed_scored_as_fabrication": 38
+   },
+   "WINDOW": {
+    "supported": 157,
+    "ill_typed_scored_as_fabrication": 17,
+    "unsupported_well_typed": 31
+   },
+   "INFER": {
+    "inferential": 174
+   },
+   "VALUE": {
+    "ill_typed_scored_as_fabrication": 562,
+    "supported": 160,
+    "unsupported_well_typed": 3
+   },
+   "TEMPORAL": {
+    "ill_typed_scored_as_fabrication": 114,
+    "supported": 980,
+    "unsupported_well_typed": 119
+   },
+   "REL": {
+    "ill_typed_scored_as_fabrication": 343,
+    "unsupported_well_typed": 428,
+    "supported": 627
+   },
+   "CHANNEL": {
+    "ill_typed_scored_as_fabrication": 178,
+    "supported": 170,
+    "unsupported_well_typed": 155
+   },
+   "ORDER": {
+    "unsupported_well_typed": 99,
+    "supported": 230,
+    "ill_typed_scored_as_fabrication": 34
+   },
+   "AGG_TOTAL_IN": {
+    "ill_typed_scored_as_fabrication": 12,
+    "unsupported_well_typed": 107,
+    "vacuously_supported": 3,
+    "supported": 10
+   },
+   "AGG_TXAMT": {
+    "ill_typed_scored_as_fabrication": 19,
+    "supported": 249,
+    "unsupported_well_typed": 20
+   },
+   "AGG_TOTAL_OUT": {
+    "unsupported_well_typed": 112,
+    "supported": 7,
+    "ill_typed_scored_as_fabrication": 6
+   }
+  },
+  "ill_typed_share_of_unsupported": 0.551682205107418,
+  "GP_excluding_ill_typed": 0.8276235181364211,
+  "n_cases_GP_excluding": 148
+ },
+ "value_claims": {
+  "raw": 1424,
+  "usable_tx_and_amount": 163,
+  "supported": 160
+ },
+ "extractor_identifiers": {
+  "emitted": 8150,
+  "absent_from_narrative": 2
+ },
+ "repair": {
+  "unanchored_amounts": 536,
+  "of_which_equal_an_evidence_amount": 471,
+  "transposed": 149,
+  "of_which_supported_after_swap": 134
+ },
+ "chunks": {
+  "total": 270,
+  "with_tx_ids": 235,
+  "no_trace": 12,
+  "tx_mentions_in_untraced": 140,
+  "where": [
+   [
+    "case_002",
+    0,
+    16
+   ],
+   [
+    "case_059",
+    1,
+    4
+   ],
+   [
+    "case_073",
+    0,
+    10
+   ],
+   [
+    "case_072",
+    2,
+    1
+   ],
+   [
+    "case_063",
+    1,
+    10
+   ],
+   [
+    "case_150",
+    1,
+    1
+   ],
+   [
+    "case_067",
+    0,
+    13
+   ],
+   [
+    "case_104",
+    0,
+    18
+   ],
+   [
+    "case_092",
+    0,
+    14
+   ],
+   [
+    "case_093",
+    0,
+    22
+   ],
+   [
+    "case_118",
+    0,
+    13
+   ],
+   [
+    "case_097",
+    0,
+    18
+   ]
+  ]
+ },
+ "text": {
+  "account_mentions": 2321,
+  "account_mentions_not_in_evidence": 0,
+  "tx_mentions": 1784,
+  "tx_mentions_not_in_evidence": 1,
+  "bank_mentions": 1586,
+  "bank_mentions_not_in_evidence": 1,
+  "pattern_tx": 1432,
+  "pattern_tx_mentioned": 1068,
+  "pattern_tx_omitted": 364,
+  "parties_right": 1423,
+  "amount_right": 1641,
+  "date_right": 1007,
+  "date_wrong": 49,
+  "date_not_decidable": 727,
+  "parties_reversed": 141,
+  "amount_not_stated": 62,
+  "amount_unbound": 27,
+  "amount_wrong": 53,
+  "parties_undecidable": 98,
+  "parties_wrong_party": 121,
+  "rates": {
+   "amount": {
+    "wrong": 53,
+    "checked": 1694,
+    "rate": 0.03128689492325856,
+    "ci95": [
+     0.017300989789298074,
+     0.04782608695652174
+    ],
+    "narratives_affected": 24
+   },
+   "date": {
+    "wrong": 49,
+    "checked": 1056,
+    "rate": 0.04640151515151515,
+    "ci95": [
+     0.03196803196803197,
+     0.0623378242704926
+    ],
+    "narratives_affected": 32
+   },
+   "parties": {
+    "wrong": 262,
+    "checked": 1685,
+    "rate": 0.15548961424332344,
+    "ci95": [
+     0.11777971232311257,
+     0.19670155121710667
+    ],
+    "narratives_affected": 64
+   },
+   "pattern_tx_omitted": {
+    "wrong": 364,
+    "checked": 1432,
+    "rate": 0.2541899441340782,
+    "ci95": [
+     0.2092348299665225,
+     0.3013294461426032
+    ],
+    "narratives_affected": 92
+   }
+  },
+  "pattern_tx_mentioned_mean_per_case": 0.7417593795093795,
+  "party_errors_by_typology": {
+   "fan_in": 12,
+   "fan_out": 42,
+   "cycle": 43,
+   "layered_chain": 12,
+   "scatter_gather": 153
+  },
+  "scatter_gather_party_errors_by_leg": {
+   "distractor": 14,
+   "re-consolidation": 96,
+   "dispersal": 43
+  }
+ },
+ "metric_pattern_tx_covered": [
+  691,
+  1432
+ ],
+ "amount_mismatches": [
+  [
+   "case_015",
+   "TX0160721",
+   44838.0,
+   104885.18,
+   "On 2025-07-19, the focal account received INR 1,04,885.18 from ACC12072464 at Sagarmala Trade Bank in West Bengal (TX0160721) and INR 91,103.0 from ACC20460227 at Deccan Trust Bank in Telangana (TX0160718)."
+  ],
+  [
+   "case_044",
+   "TX0161047",
+   47184.0,
+   4718.4,
+   "On August 4, 2025, the focal account sent INR 4,718.4 to ACC91355693 at Peninsular Mercantile Bank in Gujarat (TX0161047)."
+  ],
+  [
+   "case_055",
+   "TX0161176",
+   56472.0,
+   64472.0,
+   "Additionally, the focal account sent INR 64,472 to ACC79173339 at Thar Exchange Bank in Rajasthan, India, via UPI on August 20, 2025 (TX0161176)."
+  ],
+  [
+   "case_048",
+   "TX0126369",
+   4839.75,
+   48039.75,
+   "On 2025-08-23, the focal account sent INR 48,039.75 to ACC52339662 at Coromandel Savings Bank in the state of Andhra Pradesh, India (TX0126369), INR 420.4 to ACC58350710 at Thar Exchange Bank in the state of Rajasthan, India (TX0041334), INR 51,211 to ACC62198161 at Deccan Trust Bank in the state of Telangana, India (TX0161095), INR 41,457 to ACC39394757 at Sunrise National Bank in the state of Maharashtra, India (TX0161088), INR 89,205 to ACC72024233 at Deccan Trust Bank in the state of Telangana, India (TX0161092), and INR 46,485 to ACC91844187 at Sagarmala Trade Bank in the state of West Bengal, India (TX0161100)."
+  ],
+  [
+   "case_035",
+   "TX0053969",
+   3593.72,
+   37593.72,
+   "On 2025-09-09, the focal account sent INR 37,593.72 to ACC10258104 at Coromandel Savings Bank in the state of Andhra Pradesh via IMPS (TX0053969), INR 78,962.0 to ACC96918958 at Sagarmala Trade Bank in the state of West Bengal via UPI (TX0160944), and INR 55,287.0 to ACC75557693 at Lotus Federal Bank in the state of Kerala via NEFT (TX0160939)."
+  ],
+  [
+   "case_054",
+   "TX0149984",
+   4045.78,
+   40045.78,
+   "On August 10, 2025, the focal account sent transactions to multiple recipients, including INR 40,045.78 to ACC43415188 at Thar Exchange Bank in Rajasthan (TX0149984), INR 90,522 to ACC48563325 at Aravalli Finance Bank in Rajasthan (TX0161162), and INR 16,838.87 to ACC92903585 at Gangetic Union Bank in Uttar Pradesh (TX0107763)."
+  ],
+  [
+   "case_040",
+   "TX0159623",
+   1271.21,
+   12971.21,
+   "The next day, the focal account sent INR 12,971.21 to ACC31868753 at Coromandel Savings Bank (TX0159623)."
+  ],
+  [
+   "case_040",
+   "TX0161009",
+   81070.0,
+   80370.0,
+   "Over the next few days, the focal account continued to make multiple transactions to various recipient accounts, including sending INR 19,295.47 to ACC67843421 at Sagarmala Trade Bank (TX0090219), INR 66,649.0 to ACC84396090 at Peninsular Mercantile Bank (TX0160998), and INR 80,370.0 to ACC23286558 at Sunrise National Bank (TX0161009)."
+  ],
+  [
+   "case_143",
+   "TX0131422",
+   14175.39,
+   141175.39,
+   "On 2025-08-21, a transaction of INR 141,175.39 (TX0131422) was received by ACC62075324 from ACC26758091 at Sagarmala Trade Bank in West Bengal (IN-WB)."
+  ],
+  [
+   "case_148",
+   "TX0058394",
+   2288.46,
+   228888.46,
+   "This was followed by a series of transactions involving ACC48590663, including INR 228,888.46 to ACC42846574 via NEFT (TX0058394), INR 662.62 to ACC48590663 via UPI (TX0049572), and INR 10,695.91 to ACC48590663 via INTRA (TX0133829)."
+  ],
+  [
+   "case_148",
+   "TX0002663",
+   34238.19,
+   342338.19,
+   "On the same day, a transaction of INR 342,338.19 was made from ACC70288912 to ACC48590663 via IMPS (TX0002663)."
+  ],
+  [
+   "case_139",
+   "TX0161909",
+   572819.0,
+   57281.9,
+   "On 2025-07-16, the focal account received INR 7,600.76 from ACC76966245 at Deccan Trust Bank (TX0083250), INR 1482.25 from ACC43234300 at Peninsular Mercantile Bank (TX0002501), INR 57,281.90 from ACC29934448 at Vindhya Capital Bank (TX0161909), and INR 13,450.05 from ACC11024376 at Coromandel Savings Bank (TX0111966)."
+  ],
+  [
+   "case_145",
+   "TX0161942",
+   823396.0,
+   8234960.0,
+   "On 2025-08-02, a transaction of INR 8,234,960 was sent from ACC82084240 to ACC66446184 at Sunrise National Bank in Maharashtra, India (TX0161942)."
+  ],
+  [
+   "case_140",
+   "TX0161915",
+   600103.0,
+   60010.3,
+   "On 2025-07-21, a transaction of INR 60,010.30 (TX0161915) was made from ACC36631571 at Sagarmala Trade Bank, IN-WB, to ACC89191803 at Vindhya Capital Bank, IN-MP."
+  ],
+  [
+   "case_140",
+   "TX0161916",
+   592336.0,
+   59233.6,
+   "On 2025-07-23, transactions of INR 5,396.83 (TX0016957) and INR 59,233.60 (TX0161916) were made from the focal account to ACC55335368 at Kaveri Cooperative Bank, IN-KA, and ACC32338301 at Thar Exchange Bank, IN-RJ, respectively."
+  ],
+  [
+   "case_140",
+   "TX0161917",
+   588373.0,
+   58837.3,
+   "On 2025-07-24, a transaction of INR 58,837.30 (TX0161917) was made from ACC32338301 to ACC10492005 at Kaveri Cooperative Bank, IN-KA."
+  ],
+  [
+   "case_086",
+   "TX0089467",
+   10795.39,
+   107995.39,
+   "On the same day, the focal account received INR 107,995.39 from ACC93583487 at Sunrise National Bank in the state of Maharashtra, India (TX0089467)."
+  ],
+  [
+   "case_086",
+   "TX0089900",
+   4069.55,
+   3008969.55,
+   "On the same day, the focal account received INR 3,008,969.55 from ACC76221856 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0089900)."
+  ],
+  [
+   "case_086",
+   "TX0161391",
+   687458.0,
+   68745800.0,
+   "On the same day, the focal account received INR 68,745,800 from ACC23604527 at Sagarmala Trade Bank in the state of West Bengal, India (TX0161391)."
+  ],
+  [
+   "case_127",
+   "TX0125361",
+   10665.15,
+   106665.15,
+   "On the same day, the focal account also sent INR 106,665.15 to ACC24630814 at Vindhya Capital Bank via IMPS (TX0125361)."
+  ],
+  [
+   "case_127",
+   "TX0088530",
+   2207.59,
+   220758.0,
+   "Additionally, the focal account received INR 220,758 from ACC33852308 at Sagarmala Trade Bank via UPI (TX0088530) on 2025-08-07."
+  ],
+  [
+   "case_127",
+   "TX0125401",
+   6564.83,
+   656484.83,
+   "The focal account also sent INR 656,484.83 to ACC67585827 at Harbour Commercial Bank via UPI (TX0125401) on 2025-08-07, and INR 204,230 to ACC97289485 at Peninsular Mercantile Bank via NEFT (TX0125394) on the same day."
+  ],
+  [
+   "case_127",
+   "TX0125394",
+   2042.3,
+   204230.0,
+   "The focal account also sent INR 656,484.83 to ACC67585827 at Harbour Commercial Bank via UPI (TX0125401) on 2025-08-07, and INR 204,230 to ACC97289485 at Peninsular Mercantile Bank via NEFT (TX0125394) on the same day."
+  ],
+  [
+   "case_127",
+   "TX0125391",
+   3915.17,
+   391517.0,
+   "On 2025-08-08, the focal account sent INR 391,517 to ACC97939507 at Sagarmala Trade Bank via IMPS (TX0125391)."
+  ],
+  [
+   "case_061",
+   "TX0101984",
+   72550.72,
+   725500.72,
+   "On the same day, a transaction of INR 725,500.72 (TX0101984) was received by the focal account from ACC76856078 at Gangetic Union Bank."
+  ],
+  [
+   "case_061",
+   "TX0056682",
+   45856.1,
+   458561.0,
+   "On 2025-09-05, a transaction of INR 458,561.0 (TX0056682) was received by the focal account from ACC40525559 at Deccan Trust Bank."
+  ],
+  [
+   "case_135",
+   "TX0161888",
+   321092.0,
+   31209.2,
+   "On the same day, a transaction of INR 31,209.2 (TX0161888) was made from the focal account to ACC79897824 at Lotus Federal Bank."
+  ],
+  [
+   "case_104",
+   "TX0049377",
+   4412.43,
+   44112.43,
+   "On August 12, 2025, the focal account made multiple transactions, including sending INR 44,112.43 to ACC15663839 at Harbour Commercial Bank in Tamil Nadu (TX0049377), INR 70,805.0 to ACC94378806 at Lotus Federal Bank in Kerala (TX0161596), INR 55,483.0 to ACC45608398 at Gangetic Union Bank in Uttar Pradesh (TX0161604), INR 96,781.0 to ACC34473646 at Lotus Federal Bank in Kerala (TX0161600), and INR 99,316.0 to ACC60464783 at Peninsular Mercantile Bank in Gujarat (TX0161602)."
+  ],
+  [
+   "case_096",
+   "TX0032460",
+   3020.06,
+   30020.06,
+   "On September 6, 2025, the focal account received INR 30,020.06 from ACC11542972 at Aravalli Finance Bank (TX0032460), and sent INR 113,183.00 from ACC55604375 at Sunrise National Bank to ACC46645224 at Vindhya Capital Bank (TX0161495), INR 40,419.00 from ACC60024878 to ACC42800611 at Sagarmala Trade Bank (TX0161484), INR 110,821.00 from ACC59318305 at Gangetic Union Bank to ACC46645224 at Vindhya Capital Bank (TX0161489), and INR 79,686.00 from ACC33993287 at Aravalli Finance Bank to ACC46645224 at Vindhya Capital Bank (TX0161487)."
+  ],
+  [
+   "case_091",
+   "TX0153599",
+   119835.52,
+   11983.52,
+   "On August 14, 2025, the focal account also received INR 11,983.52 from ACC10287458 at Harbour Commercial Bank in Tamil Nadu (TX0153599) and INR 69,530 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161429)."
+  ],
+  [
+   "case_091",
+   "TX0065146",
+   9200.1,
+   9620.0,
+   "On August 15, 2025, the focal account sent INR 9,620 to ACC16070132 at Thar Exchange Bank in Rajasthan (TX0065146), INR 14,747 to ACC63366917 at Gangetic Union Bank in Uttar Pradesh (TX0065152), and INR 96,274 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161423)."
+  ],
+  [
+   "case_091",
+   "TX0065152",
+   147.45,
+   14747.0,
+   "On August 15, 2025, the focal account sent INR 9,620 to ACC16070132 at Thar Exchange Bank in Rajasthan (TX0065146), INR 14,747 to ACC63366917 at Gangetic Union Bank in Uttar Pradesh (TX0065152), and INR 96,274 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161423)."
+  ],
+  [
+   "case_117",
+   "TX0105461",
+   2820.78,
+   2820.0,
+   "On 2025-07-20, the focal account received a transaction of INR 2,820 from ACC99632217 at Deccan Trust Bank in Tamil Nadu, India (TX0105461)."
+  ],
+  [
+   "case_117",
+   "TX0161767",
+   88393.0,
+   883930.0,
+   "On 2025-07-21, the focal account sent a series of large transactions, including INR 883,930 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161767), INR 113,974 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161763), and INR 123,320 to ACC81900607 at Sagarmala Trade Bank in West Bengal, India (TX0153678)."
+  ],
+  [
+   "case_117",
+   "TX0153678",
+   12332.24,
+   123320.0,
+   "On 2025-07-21, the focal account sent a series of large transactions, including INR 883,930 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161767), INR 113,974 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161763), and INR 123,320 to ACC81900607 at Sagarmala Trade Bank in West Bengal, India (TX0153678)."
+  ],
+  [
+   "case_117",
+   "TX0161773",
+   92713.0,
+   927130.0,
+   "On 2025-07-22, the focal account sent a series of large transactions, including INR 927,130 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161773), INR 64,769 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161769), and INR 6,658 to ACC21406348 at Kaveri Cooperative Bank in Karnataka, India (TX0153651)."
+  ],
+  [
+   "case_117",
+   "TX0153651",
+   6658.46,
+   6658.0,
+   "On 2025-07-22, the focal account sent a series of large transactions, including INR 927,130 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161773), INR 64,769 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161769), and INR 6,658 to ACC21406348 at Kaveri Cooperative Bank in Karnataka, India (TX0153651)."
+  ],
+  [
+   "case_117",
+   "TX0069080",
+   6114.04,
+   6114.0,
+   "The focal account also received a transaction of INR 6,114 from ACC47737420 at Coromandel Savings Bank in Andhra Pradesh, India (TX0069080) on 2025-07-23."
+  ],
+  [
+   "case_092",
+   "TX0048654",
+   4771.1,
+   47771.1,
+   "On 2025-07-25, the focal account received INR 998.84 from ACC78953226 at Deccan Trust Bank (TX0126607), INR 2,056.65 from ACC17068021 at Thar Exchange Bank (TX0016398), and INR 47,771.1 from ACC48025131 at Thar Exchange Bank (TX0048654)."
+  ],
+  [
+   "case_093",
+   "TX0077785",
+   7498.46,
+   74498.46,
+   "The focal account then sent INR 74,498.46 to ACC89084215 (TX0077785), INR 95,843 to ACC11834385 (TX0161444), INR 68,915 to ACC16480894 (TX0161450), and INR 75,591 to ACC10287458 (TX0161448)."
+  ],
+  [
+   "case_093",
+   "TX0136945",
+   7246.72,
+   72246.72,
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_097",
+   "TX0161497",
+   56998.0,
+   57998.0,
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0097345",
+   48124.39,
+   48124.0,
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0154283",
+   22752.82,
+   22752.0,
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0099210",
+   26862.61,
+   26862.0,
+   "On September 8, 2025, the focal account received INR 26,862 from ACC68427783 at Peninsular Mercantile Bank (TX0099210), and INR 83,400 from ACC52970559 at Deccan Trust Bank (TX0161499)."
+  ],
+  [
+   "case_097",
+   "TX0097883",
+   4331.82,
+   4331.0,
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0035037",
+   4656.16,
+   4656.0,
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0113690",
+   1095.39,
+   1095.0,
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0137666",
+   12674.37,
+   12674.0,
+   "On September 10, 2025, the focal account received INR 12,674 from ACC34283220 at Deccan Trust Bank (TX0137666), and INR 86,531 from ACC26547593 at Peninsular Mercantile Bank (TX0161505)."
+  ],
+  [
+   "case_116",
+   "TX0161748",
+   66506.0,
+   65606.0,
+   "On 2025-09-02, the focal account received INR 65,606 from ACC63800388 at Harbour Commercial Bank (TX0161748)."
+  ],
+  [
+   "case_116",
+   "TX0004636",
+   3167.41,
+   31167.41,
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0063700",
+   3308.06,
+   33308.0,
+   "The focal account also made several outgoing transactions during this period, including INR 33,308 to ACC71436445 at Sagarmala Trade Bank (TX0063700) and INR 8,294.3 to ACC18336964 from ACC99295127 at Lotus Federal Bank (TX0043869)."
+  ],
+  [
+   "case_116",
+   "TX0043869",
+   829.43,
+   8294.3,
+   "The focal account also made several outgoing transactions during this period, including INR 33,308 to ACC71436445 at Sagarmala Trade Bank (TX0063700) and INR 8,294.3 to ACC18336964 from ACC99295127 at Lotus Federal Bank (TX0043869)."
+  ]
+ ],
+ "date_mismatches": [
+  [
+   "case_002",
+   "TX0160564",
+   "2025-08-18",
+   "2025-08-19",
+   "On August 19, 2025, the focal account received INR 46,447 from ACC44522530 at Vindhya Capital Bank (TX0160564), INR 83,565 from ACC48846452 at Peninsular Mercantile Bank (TX0160557), and INR 89,251 from ACC82950480 at Kaveri Cooperative Bank (TX0160565)."
+  ],
+  [
+   "case_018",
+   "TX0140939",
+   "2025-09-04",
+   "2025-09-05",
+   "On 2025-09-05, the focal account sent transactions to ACC26050411 at Coromandel Savings Bank (TX0140939) and ACC29680239 at Sagarmala Trade Bank (TX0140930)."
+  ],
+  [
+   "case_012",
+   "TX0160681",
+   "2025-07-26",
+   "2025-07-25",
+   "On 2025-07-25, the focal account received transactions of INR 37518.0 from ACC26799506 (TX0160680), INR 51999.0 from ACC22562241 (TX0160672), and INR 79822.0 from ACC41448582 (TX0160681)."
+  ],
+  [
+   "case_020",
+   "TX0080704",
+   "2025-08-17",
+   "2025-08-18",
+   "On August 18, 2025, the focal account received INR 5025.79 from ACC57722796 at Thar Exchange Bank (TX0080704), INR 51740.0 from ACC35387474 at Deccan Trust Bank (TX0160777), INR 61610.0 from ACC50328427 at Gangetic Union Bank (TX0160773), INR 77676.0 from ACC85977983 at Thar Exchange Bank (TX0160770), and INR 79641.0 from ACC42762079 at Harbour Commercial Bank (TX0160772)."
+  ],
+  [
+   "case_031",
+   "TX0087681",
+   "2025-07-12",
+   "2025-07-13",
+   "On 2025-07-13, the focal account sent INR 6,304.43 to ACC77867728 at Coromandel Savings Bank (TX0087681) and INR 10,992.92 to ACC14859658 at Peninsular Mercantile Bank (TX0087707)."
+  ],
+  [
+   "case_031",
+   "TX0160901",
+   "2025-07-13",
+   "2025-07-14",
+   "On 2025-07-14, the focal account sent INR 64,075.0 to ACC63082563 at Gangetic Union Bank (TX0160901), INR 47,957.0 to ACC54312207 at Peninsular Mercantile Bank (TX0160900), and INR 59,787.0 to ACC46930712 at Aravalli Finance Bank (TX0160902)."
+  ],
+  [
+   "case_031",
+   "TX0160900",
+   "2025-07-13",
+   "2025-07-14",
+   "On 2025-07-14, the focal account sent INR 64,075.0 to ACC63082563 at Gangetic Union Bank (TX0160901), INR 47,957.0 to ACC54312207 at Peninsular Mercantile Bank (TX0160900), and INR 59,787.0 to ACC46930712 at Aravalli Finance Bank (TX0160902)."
+  ],
+  [
+   "case_046",
+   "TX0161076",
+   "2025-08-24",
+   "2025-08-23",
+   "On 2025-08-23, the focal account also sent TX0161071 (INR 43,016) to ACC50991670 at Sunrise National Bank in Maharashtra, and TX0161076 (INR 87,990) to ACC79493726 at Harbour Commercial Bank in Tamil Nadu."
+  ],
+  [
+   "case_046",
+   "TX0161068",
+   "2025-08-25",
+   "2025-08-24",
+   "On 2025-08-24, the focal account sent TX0009318 (INR 1,207.73) to ACC19899204 at Lotus Federal Bank in Kerala, and TX0161068 (INR 78,251) to ACC66896504 at Sunrise National Bank in Maharashtra."
+  ],
+  [
+   "case_043",
+   "TX0161044",
+   "2025-09-04",
+   "2025-09-03",
+   "On September 3, 2025, the focal account sent INR 55638.0 to ACC99460464 (TX0161038), INR 16520.47 to ACC33290960 (TX0079882), INR 77458.0 to ACC39592035 (TX0161043), INR 75002.0 to ACC39328025 (TX0161044), and INR 48732.0 to ACC98118217 (TX0161041)."
+  ],
+  [
+   "case_043",
+   "TX0161041",
+   "2025-09-04",
+   "2025-09-03",
+   "On September 3, 2025, the focal account sent INR 55638.0 to ACC99460464 (TX0161038), INR 16520.47 to ACC33290960 (TX0079882), INR 77458.0 to ACC39592035 (TX0161043), INR 75002.0 to ACC39328025 (TX0161044), and INR 48732.0 to ACC98118217 (TX0161041)."
+  ],
+  [
+   "case_048",
+   "TX0161100",
+   "2025-08-24",
+   "2025-08-23",
+   "On 2025-08-23, the focal account sent INR 48,039.75 to ACC52339662 at Coromandel Savings Bank in the state of Andhra Pradesh, India (TX0126369), INR 420.4 to ACC58350710 at Thar Exchange Bank in the state of Rajasthan, India (TX0041334), INR 51,211 to ACC62198161 at Deccan Trust Bank in the state of Telangana, India (TX0161095), INR 41,457 to ACC39394757 at Sunrise National Bank in the state of Maharashtra, India (TX0161088), INR 89,205 to ACC72024233 at Deccan Trust Bank in the state of Telangana, India (TX0161092), and INR 46,485 to ACC91844187 at Sagarmala Trade Bank in the state of West Bengal, India (TX0161100)."
+  ],
+  [
+   "case_048",
+   "TX0041330",
+   "2025-08-25",
+   "2025-08-24",
+   "On 2025-08-24, the focal account sent INR 81,645 to ACC39225521 at Sunrise National Bank in the state of Maharashtra, India (TX0161089), INR 45,827 to ACC12373955 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161099), and INR 16,917.57 to ACC26352868 at Sunrise National Bank in the state of Maharashtra, India (TX0041330)."
+  ],
+  [
+   "case_048",
+   "TX0161096",
+   "2025-08-26",
+   "2025-08-25",
+   "On 2025-08-25, the focal account sent INR 7,801.09 to ACC47836011 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0158445), INR 92,292 to ACC84255925 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161093), and INR 64,462 to ACC64964723 at Sunrise National Bank in the state of Maharashtra, India (TX0161096)."
+  ],
+  [
+   "case_035",
+   "TX0160939",
+   "2025-09-10",
+   "2025-09-09",
+   "On 2025-09-09, the focal account sent INR 37,593.72 to ACC10258104 at Coromandel Savings Bank in the state of Andhra Pradesh via IMPS (TX0053969), INR 78,962.0 to ACC96918958 at Sagarmala Trade Bank in the state of West Bengal via UPI (TX0160944), and INR 55,287.0 to ACC75557693 at Lotus Federal Bank in the state of Kerala via NEFT (TX0160939)."
+  ],
+  [
+   "case_035",
+   "TX0160941",
+   "2025-09-11",
+   "2025-09-10",
+   "On 2025-09-10, the focal account sent INR 68,815.0 to ACC51501444 at Lotus Federal Bank in the state of Kerala via IMPS (TX0160943), and INR 44,394.0 to ACC80287170 at Lotus Federal Bank in the state of Kerala via IMPS (TX0160941)."
+  ],
+  [
+   "case_035",
+   "TX0129588",
+   "2025-09-14",
+   "2025-09-13",
+   "On 2025-09-13, the focal account sent INR 2,330.96 to ACC21136123 at Gangetic Union Bank in the state of Uttar Pradesh via IMPS (TX0129574), and INR 13,280.44 to ACC44933785 at Sunrise National Bank in the state of Maharashtra via IMPS (TX0129588)."
+  ],
+  [
+   "case_052",
+   "TX0161136",
+   "2025-08-29",
+   "2025-08-28",
+   "On August 28, 2025, the focal account sent INR 53,478.0 to ACC42453807 at Thar Exchange Bank (TX0161141) and INR 51,601.0 to ACC87003748 at Thar Exchange Bank (TX0161136)."
+  ],
+  [
+   "case_052",
+   "TX0161145",
+   "2025-08-30",
+   "2025-08-29",
+   "On August 29, 2025, the focal account sent INR 68,171.0 to ACC23161293 at Vindhya Capital Bank (TX0161146) and INR 42,866.0 to ACC75745233 at Harbour Commercial Bank (TX0161145)."
+  ],
+  [
+   "case_057",
+   "TX0068577",
+   "2025-09-07",
+   "2025-09-06",
+   "On September 6, 2025, the focal account sent INR 42456.0 to ACC17056578 at Harbour Commercial Bank (TX0161192), INR 94864.0 to ACC51852730 at Peninsular Mercantile Bank (TX0161197), INR 94125.0 to ACC31639836 at Sagarmala Trade Bank (TX0161195), and INR 1715.5 to ACC31782797 at Deccan Trust Bank (TX0068577)."
+  ],
+  [
+   "case_057",
+   "TX0066877",
+   "2025-09-08",
+   "2025-09-07",
+   "On September 7, 2025, the focal account sent INR 93894.0 to ACC82187542 at Aravalli Finance Bank (TX0161200), INR 84630.0 to ACC61775712 at Peninsular Mercantile Bank (TX0161202), INR 1925.74 to ACC83010727 at Sunrise National Bank (TX0068549), and INR 15980.89 to ACC21547685 at Thar Exchange Bank (TX0066877)."
+  ],
+  [
+   "case_057",
+   "TX0120792",
+   "2025-09-09",
+   "2025-09-08",
+   "On September 8, 2025, the focal account sent INR 69139.0 to ACC15298135 at Sagarmala Trade Bank (TX0161196), INR 91698.0 to ACC40052998 at Gangetic Union Bank (TX0161198), and INR 1157.98 to ACC70956299 at Gangetic Union Bank (TX0120792)."
+  ],
+  [
+   "case_049",
+   "TX0161101",
+   "2025-09-06",
+   "2025-09-05",
+   "On 2025-09-05, the focal account sent INR 47,793.0 to ACC78282511 at Lotus Federal Bank (TX0161108), INR 80,294.0 to ACC51524615 at Harbour Commercial Bank (TX0161106), INR 55,305.0 to ACC68610003 at Sagarmala Trade Bank (TX0161103), and INR 38,923.0 to ACC94086622 at Harbour Commercial Bank (TX0161101)."
+  ],
+  [
+   "case_040",
+   "TX0161010",
+   "2025-08-14",
+   "2025-08-13",
+   "On August 13, 2025, the focal account made several large transactions, including sending INR 66,734.0 to ACC73548087 at Aravalli Finance Bank (TX0161000), INR 47,916.0 to ACC24453712 at Thar Exchange Bank (TX0160999), and INR 36,337.0 to ACC54712652 at Sunrise National Bank (TX0161010)."
+  ],
+  [
+   "case_076",
+   "TX0024545",
+   "2025-08-13",
+   "2025-08-11",
+   "On 2025-08-11, the focal account also received INR 7,293.37 from ACC17640658 at Kaveri Cooperative Bank (TX0024536) and INR 1,558.79 from ACC15618636 at Kaveri Cooperative Bank (TX0024545)."
+  ],
+  [
+   "case_073",
+   "TX0037273",
+   "2025-07-31",
+   "2025-07-30",
+   "On 2025-07-30, the focal account sent INR 479973.0 to ACC63443693 at Vindhya Capital Bank (TX0161309), INR 3691.42 to ACC84550146 at Gangetic Union Bank (TX0037296), and INR 2863.53 to ACC73119577 at Gangetic Union Bank (TX0037273)."
+  ],
+  [
+   "case_073",
+   "TX0037271",
+   "2025-08-07",
+   "2025-08-04",
+   "On 2025-08-04, the focal account sent INR 191883.34 to ACC40390225 at Lotus Federal Bank (TX0037271) and INR 2137.37 to ACC55335368 at Kaveri Cooperative Bank (TX0037277)."
+  ],
+  [
+   "case_144",
+   "TX0071823",
+   "2025-07-24",
+   "2025-07-25",
+   "The next day, on 2025-07-25, a transaction of INR 1717.15 (TX0071823) was received by the focal account from ACC63052662 at Kaveri Cooperative Bank in Karnataka."
+  ],
+  [
+   "case_147",
+   "TX0154866",
+   "2025-07-28",
+   "2025-07-27",
+   "On 2025-07-27, the focal account sent INR 21747.51 to ACC66524765 at Sunrise National Bank in Maharashtra (TX0154832) and INR 28947.6 to ACC77589148 at Gangetic Union Bank in Uttar Pradesh (TX0154866)."
+  ],
+  [
+   "case_068",
+   "TX0161279",
+   "2025-07-28",
+   "2025-07-31",
+   "On July 31, 2025, ACC95433834 sent INR 765870.0 to ACC43287747 (TX0161279)."
+  ],
+  [
+   "case_086",
+   "TX0073016",
+   "2025-09-06",
+   "2025-09-05",
+   "On 2025-09-05, the focal account sent INR 30,003.05 to ACC72017737 at Sagarmala Trade Bank in the state of West Bengal, India (TX0073031), and INR 38,025.01 to ACC33876198 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0073016)."
+  ],
+  [
+   "case_090",
+   "TX0115249",
+   "2025-09-02",
+   "2025-09-01",
+   "On 2025-09-01, a transaction of INR 2996.56 (TX0115249) was sent by ACC20461174 to ACC97790805 at Sunrise National Bank in Maharashtra."
+  ],
+  [
+   "case_127",
+   "TX0125375",
+   "2025-08-10",
+   "2025-08-09",
+   "On 2025-08-09, the focal account sent INR 16,450.65 to ACC14578378 at Coromandel Savings Bank via UPI (TX0125385), INR 11,262.90 to ACC68796468 at Harbour Commercial Bank via INTRA (TX0125419), and INR 66,950.45 to ACC23664246 at Kaveri Cooperative Bank via NEFT (TX0125375)."
+  ],
+  [
+   "case_067",
+   "TX0070142",
+   "2025-09-09",
+   "2025-09-08",
+   "On 2025-09-08, the focal account received TX0070142 for 3,270.45 INR from ACC69731052 at Kaveri Cooperative Bank, and sent TX0161272 for 478,437.00 INR to ACC85250194 at Kaveri Cooperative Bank."
+  ],
+  [
+   "case_067",
+   "TX0004015",
+   "2025-09-12",
+   "2025-09-11",
+   "On 2025-09-11, the focal account received TX0101354 for 183.28 INR from ACC78970050 at Sagarmala Trade Bank, and sent TX0004015 for 51,595.90 INR to ACC94641177 from ACC29938108 at Sagarmala Trade Bank."
+  ],
+  [
+   "case_061",
+   "TX0134951",
+   "2025-09-05",
+   "2025-09-04",
+   "On 2025-09-04, a transaction of INR 174,484.16 (TX0134951) was received by the focal account from ACC64142923 at Harbour Commercial Bank."
+  ],
+  [
+   "case_061",
+   "TX0056682",
+   "2025-09-06",
+   "2025-09-05",
+   "On 2025-09-05, a transaction of INR 458,561.0 (TX0056682) was received by the focal account from ACC40525559 at Deccan Trust Bank."
+  ],
+  [
+   "case_104",
+   "TX0049311",
+   "2025-08-11",
+   "2025-08-12",
+   "On the same day, it sent INR 11,695.4 to ACC42088772 at Sunrise National Bank in Maharashtra (TX0049311) is not present in the evidence, however, on August 12, 2025, the focal account sent INR 48,701.0 to ACC50693209 at Lotus Federal Bank in Kerala (TX0161598)."
+  ],
+  [
+   "case_104",
+   "TX0049379",
+   "2025-08-13",
+   "2025-08-14",
+   "On August 14, 2025, the focal account sent INR 612.33 to ACC45331886 at Sunrise National Bank in Maharashtra (TX0049379), INR 47,117.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161599), INR 68,380.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161597), INR 98,341.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161595), and INR 94,113.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161601)."
+  ],
+  [
+   "case_096",
+   "TX0161487",
+   "2025-09-07",
+   "2025-09-06",
+   "On September 6, 2025, the focal account received INR 30,020.06 from ACC11542972 at Aravalli Finance Bank (TX0032460), and sent INR 113,183.00 from ACC55604375 at Sunrise National Bank to ACC46645224 at Vindhya Capital Bank (TX0161495), INR 40,419.00 from ACC60024878 to ACC42800611 at Sagarmala Trade Bank (TX0161484), INR 110,821.00 from ACC59318305 at Gangetic Union Bank to ACC46645224 at Vindhya Capital Bank (TX0161489), and INR 79,686.00 from ACC33993287 at Aravalli Finance Bank to ACC46645224 at Vindhya Capital Bank (TX0161487)."
+  ],
+  [
+   "case_091",
+   "TX0065146",
+   "2025-08-12",
+   "2025-08-15",
+   "On August 15, 2025, the focal account sent INR 9,620 to ACC16070132 at Thar Exchange Bank in Rajasthan (TX0065146), INR 14,747 to ACC63366917 at Gangetic Union Bank in Uttar Pradesh (TX0065152), and INR 96,274 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161423)."
+  ],
+  [
+   "case_117",
+   "TX0153651",
+   "2025-07-23",
+   "2025-07-22",
+   "On 2025-07-22, the focal account sent a series of large transactions, including INR 927,130 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161773), INR 64,769 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161769), and INR 6,658 to ACC21406348 at Kaveri Cooperative Bank in Karnataka, India (TX0153651)."
+  ],
+  [
+   "case_108",
+   "TX0161663",
+   "2025-08-25",
+   "2025-08-26",
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_107",
+   "TX0161642",
+   "2025-08-03",
+   "2025-08-04",
+   "On August 4, 2025, the focal account made transactions TX0161642 (INR 83,249) to ACC56868761 at Vindhya Capital Bank in Madhya Pradesh, and TX0161640 (INR 56,641) to ACC96879810 at Sunrise National Bank in Maharashtra."
+  ],
+  [
+   "case_107",
+   "TX0130383",
+   "2025-08-04",
+   "2025-08-05",
+   "On August 5, 2025, the focal account made transactions TX0130383 (INR 1,657.58) to ACC85947324 at Coromandel Savings Bank in Andhra Pradesh, and TX0161643 (INR 80,324) to ACC58913231 at Harbour Commercial Bank in Tamil Nadu."
+  ],
+  [
+   "case_107",
+   "TX0130382",
+   "2025-08-07",
+   "2025-08-06",
+   "On August 6, 2025, the focal account made transactions TX0161645 (INR 84,477) to ACC58913231 at Harbour Commercial Bank in Tamil Nadu, and TX0130382 (INR 1,901.35) to ACC73312369 at Vindhya Capital Bank in Madhya Pradesh."
+  ],
+  [
+   "case_093",
+   "TX0161453",
+   "2025-08-11",
+   "2025-08-10",
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_114",
+   "TX0161723",
+   "2025-07-30",
+   "2025-07-31",
+   "On 2025-07-31, the focal account received transactions of INR 49,820.0 from ACC93208009 (TX0161723), INR 49,926.0 from ACC67153725 (TX0161731), INR 73,591.0 from ACC15723892 (TX0161727), and INR 52,425.0 from ACC99038205 (TX0161729)."
+  ],
+  [
+   "case_115",
+   "TX0161742",
+   "2025-08-18",
+   "2025-08-17",
+   "On August 17, 2025, the focal account sent INR 50,928 to ACC72442453 at Peninsular Mercantile Bank (TX0161736), INR 51,526 to ACC37466822 at Vindhya Capital Bank (TX0161738), INR 60,556 to ACC53092670 at Sunrise National Bank (TX0161740), and INR 119,136 to ACC75544334 at Deccan Trust Bank (TX0161742)."
+  ]
+ ],
+ "party_mismatches": [
+  [
+   "case_027",
+   "TX0110667",
+   "reversed",
+   [
+    "ACC76836490",
+    "ACC26603844"
+   ],
+   [
+    "ACC26603844",
+    null
+   ],
+   "This was followed by a transaction of INR 2391.44 from ACC26603844 at Coromandel Savings Bank (TX0110667), and a transaction of INR 49171.0 from ACC50262166 at Sagarmala Trade Bank (TX0160856)."
+  ],
+  [
+   "case_027",
+   "TX0110634",
+   "reversed",
+   [
+    "ACC76836490",
+    "ACC65878391"
+   ],
+   [
+    "ACC65878391",
+    "ACC76836490"
+   ],
+   "On the same day, the focal account received a transaction of INR 37210.0 from ACC25365010 at Thar Exchange Bank (TX0160853), and a transaction of INR 6306.34 from ACC65878391 at Gangetic Union Bank (TX0110634)."
+  ],
+  [
+   "case_027",
+   "TX0110662",
+   "reversed",
+   [
+    "ACC76836490",
+    "ACC33173823"
+   ],
+   [
+    "ACC33173823",
+    "ACC76836490"
+   ],
+   "On 2025-08-15, the focal account received a transaction of INR 8064.62 from ACC33173823 at Sunrise National Bank (TX0110662), and a transaction of INR 75497.0 from ACC60817437 at Sunrise National Bank (TX0160852)."
+  ],
+  [
+   "case_021",
+   "TX0012999",
+   "reversed",
+   [
+    "ACC53773065",
+    "ACC12444531"
+   ],
+   [
+    "ACC12444531",
+    "ACC53773065"
+   ],
+   "- TX0012999: On 2025-08-07, ACC53773065 received INR 4560.14 from ACC12444531 at Sunrise National Bank in Maharashtra."
+  ],
+  [
+   "case_016",
+   "TX0153110",
+   "reversed",
+   [
+    "ACC50770823",
+    "ACC27986761"
+   ],
+   [
+    "ACC27986761",
+    "ACC50770823"
+   ],
+   "On 2025-08-24, the account received INR 8157.22 from ACC27986761 (TX0153110), INR 55028.0 from ACC50710220 (TX0160726), INR 87779.0 from ACC53742909 (TX0160729), INR 84738.0 from ACC71379721 (TX0160730), and INR 36712.0 from ACC21446078 (TX0160731)."
+  ],
+  [
+   "case_022",
+   "TX0046085",
+   "reversed",
+   [
+    "ACC34800258",
+    "ACC31852974"
+   ],
+   [
+    "ACC31852974",
+    "ACC34800258"
+   ],
+   "On 2025-08-10, the focal account received a transaction of INR 7059.48 from ACC31852974 at Kaveri Cooperative Bank in Karnataka, India (TX0046085)."
+  ],
+  [
+   "case_015",
+   "TX0028985",
+   "reversed",
+   [
+    "ACC93023765",
+    "ACC26395181"
+   ],
+   [
+    null,
+    "ACC93023765"
+   ],
+   "Between 2025-07-15 and 2025-07-18, the focal account received a total of INR 2,51,111.49 from various sources, including ACC55478761 at Deccan Trust Bank in Telangana (TX0160710), ACC40725649 at Sagarmala Trade Bank in West Bengal (TX0160711), ACC17747326 at Aravalli Finance Bank in Rajasthan (TX0160719), ACC91727425 at Thar Exchange Bank in Rajasthan (TX0160714), ACC26395181 at Aravalli Finance Bank in Rajasthan (TX0028985), ACC73966320 at Coromandel Savings Bank in Andhra Pradesh (TX0029035), ACC80338909 at Lotus Federal Bank in Kerala (TX0015241), ACC83010727 at Sunrise National Bank in Maharashtra (TX0113640), ACC66582357 at Harbour Commercial Bank in Tamil Nadu (TX0160713), ACC28393308 at Vindhya Capital Bank in Madhya Pradesh (TX0054475), ACC17279643 at Aravalli Finance Bank in Rajasthan (TX0160716), ACC73308056 at Deccan Trust Bank in Telangana (TX0122265), ACC26673938 at Aravalli Finance Bank in Rajasthan (TX0160720), and ACC20460227 at Deccan Trust Bank in Telangana (TX0160718)."
+  ],
+  [
+   "case_015",
+   "TX0029035",
+   "reversed",
+   [
+    "ACC93023765",
+    "ACC73966320"
+   ],
+   [
+    null,
+    "ACC93023765"
+   ],
+   "Between 2025-07-15 and 2025-07-18, the focal account received a total of INR 2,51,111.49 from various sources, including ACC55478761 at Deccan Trust Bank in Telangana (TX0160710), ACC40725649 at Sagarmala Trade Bank in West Bengal (TX0160711), ACC17747326 at Aravalli Finance Bank in Rajasthan (TX0160719), ACC91727425 at Thar Exchange Bank in Rajasthan (TX0160714), ACC26395181 at Aravalli Finance Bank in Rajasthan (TX0028985), ACC73966320 at Coromandel Savings Bank in Andhra Pradesh (TX0029035), ACC80338909 at Lotus Federal Bank in Kerala (TX0015241), ACC83010727 at Sunrise National Bank in Maharashtra (TX0113640), ACC66582357 at Harbour Commercial Bank in Tamil Nadu (TX0160713), ACC28393308 at Vindhya Capital Bank in Madhya Pradesh (TX0054475), ACC17279643 at Aravalli Finance Bank in Rajasthan (TX0160716), ACC73308056 at Deccan Trust Bank in Telangana (TX0122265), ACC26673938 at Aravalli Finance Bank in Rajasthan (TX0160720), and ACC20460227 at Deccan Trust Bank in Telangana (TX0160718)."
+  ],
+  [
+   "case_015",
+   "TX0134640",
+   "reversed",
+   [
+    "ACC73494111",
+    "ACC93023765"
+   ],
+   [
+    "ACC93023765",
+    null
+   ],
+   "The focal account also sent transactions to various recipients during this period, including ACC25700873 at Coromandel Savings Bank in Andhra Pradesh (TX0029014), ACC66092809 at Vindhya Capital Bank in Madhya Pradesh (TX0029000), ACC89496340 at Coromandel Savings Bank in Andhra Pradesh (TX0029007), and ACC73494111 at Lotus Federal Bank in Kerala (TX0134640)."
+  ],
+  [
+   "case_012",
+   "TX0077248",
+   "reversed",
+   [
+    "ACC75386891",
+    "ACC53871936"
+   ],
+   [
+    "ACC53871936",
+    "ACC75386891"
+   ],
+   "Additionally, the focal account received a transaction of INR 13501.94 from ACC53871936 (TX0077248), INR 57112.0 from ACC57601865 (TX0160679), and INR 45340.0 from ACC96886889 (TX0160675)."
+  ],
+  [
+   "case_020",
+   "TX0080699",
+   "reversed",
+   [
+    "ACC70118635",
+    "ACC59071599"
+   ],
+   [
+    "ACC59071599",
+    "ACC70118635"
+   ],
+   "On August 17, 2025, the focal account received INR 6307.87 from ACC59071599 at Peninsular Mercantile Bank (TX0080699)."
+  ],
+  [
+   "case_020",
+   "TX0080704",
+   "reversed",
+   [
+    "ACC70118635",
+    "ACC57722796"
+   ],
+   [
+    "ACC57722796",
+    "ACC70118635"
+   ],
+   "On August 18, 2025, the focal account received INR 5025.79 from ACC57722796 at Thar Exchange Bank (TX0080704), INR 51740.0 from ACC35387474 at Deccan Trust Bank (TX0160777), INR 61610.0 from ACC50328427 at Gangetic Union Bank (TX0160773), INR 77676.0 from ACC85977983 at Thar Exchange Bank (TX0160770), and INR 79641.0 from ACC42762079 at Harbour Commercial Bank (TX0160772)."
+  ],
+  [
+   "case_042",
+   "TX0110275",
+   "reversed",
+   [
+    "ACC86780207",
+    "ACC84027500"
+   ],
+   [
+    null,
+    "ACC86780207"
+   ],
+   "Over the next few days, the focal account continued to send funds to multiple recipients, including INR 9830.72 to ACC86780207 at Vindhya Capital Bank (TX0110275), INR 45161.74 to ACC44030791 at Peninsular Mercantile Bank (TX0027246), INR 45359.0 to ACC82903368 at Aravalli Finance Bank (TX0161023), INR 43858.0 to ACC13432413 at Deccan Trust Bank (TX0161025), INR 30482.95 to ACC85567571 at Sagarmala Trade Bank (TX0027220), INR 3193.68 to ACC73395297 at Aravalli Finance Bank (TX0027263), INR 55990.0 to ACC76808897 at Vindhya Capital Bank (TX0161031), INR 50327.0 to ACC71469832 at Deccan Trust Bank (TX0161027), INR 92629.0 to ACC13075456 at Thar Exchange Bank (TX0161024), INR 59893.0 to ACC61952679 at Peninsular Mercantile Bank (TX0161032), INR 58859.0 to ACC57466681 at Vindhya Capital Bank (TX0161030), INR 3805.86 to ACC19008782 at Kaveri Cooperative Bank (TX0027249), and INR 55926.0 to ACC86299280 at Thar Exchange Bank (TX0161026)."
+  ],
+  [
+   "case_053",
+   "TX0161148",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC75102676"
+   ],
+   [
+    "ACC75102676",
+    "ACC45014973"
+   ],
+   "On September 10, 2025, the focal account received a transaction of INR 48,420 from ACC75102676 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0161148)."
+  ],
+  [
+   "case_053",
+   "TX0019936",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC91847639"
+   ],
+   [
+    "ACC91847639",
+    "ACC45014973"
+   ],
+   "On the same day, the focal account received a transaction of INR 49,651.25 from ACC91847639 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0019936)."
+  ],
+  [
+   "case_053",
+   "TX0161157",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC19250395"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161150",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC38581541"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161155",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC11573248"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161156",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC60190325"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161154",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC22395985"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161149",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC23374164"
+   ],
+   [
+    null,
+    "ACC45014973"
+   ],
+   "Between September 11 and 13, 2025, the focal account received multiple transactions from various sources, including ACC21150803 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0118356), ACC19250395 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161157), ACC38581541 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161150), ACC11573248 at Thar Exchange Bank in the state of Rajasthan, India (TX0161155), ACC60190325 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161156), ACC22395985 at Aravalli Finance Bank in the state of Rajasthan, India (TX0161154), and ACC23374164 at Sunrise National Bank in the state of Maharashtra, India (TX0161149)."
+  ],
+  [
+   "case_053",
+   "TX0161152",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC27221842"
+   ],
+   [
+    "ACC27221842",
+    "ACC45014973"
+   ],
+   "On September 14, 2025, the focal account received a transaction of INR 49,446 from ACC27221842 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161152)."
+  ],
+  [
+   "case_053",
+   "TX0161158",
+   "reversed",
+   [
+    "ACC45014973",
+    "ACC23644044"
+   ],
+   [
+    "ACC23644044",
+    "ACC45014973"
+   ],
+   "On September 15, 2025, the focal account received transactions of INR 7,376.7 from ACC75680359 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0160441), INR 9,406.02 from ACC48149407 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0142822), and INR 93,524 from ACC23644044 at Deccan Trust Bank in the state of Telangana, India (TX0161158)."
+  ],
+  [
+   "case_043",
+   "TX0055627",
+   "reversed",
+   [
+    "ACC78895848",
+    "ACC51405687"
+   ],
+   [
+    "ACC51405687",
+    "ACC78895848"
+   ],
+   "The next day, the focal account sent INR 28068.27 to ACC84708244 (TX0079864), INR 4102.59 to ACC95096652 (TX0079881), and INR 170402.79 to ACC78895848 (TX0055627)."
+  ],
+  [
+   "case_043",
+   "TX0017042",
+   "reversed",
+   [
+    "ACC65682459",
+    "ACC51405687"
+   ],
+   [
+    null,
+    "ACC65682459"
+   ],
+   "The focal account continued to send funds to multiple recipients during this period, including INR 20372.78 to ACC65682459 (TX0017042), INR 92566.0 to ACC11011913 (TX0161035), INR 62723.0 to ACC65106045 (TX0161039), INR 68039.0 to ACC34928893 (TX0161042), INR 66824.0 to ACC15307809 (TX0161036), INR 86713.0 to ACC18127013 (TX0161040), INR 29406.26 to ACC36230445 (TX0038426), INR 68375.0 to ACC60324054 (TX0161034), INR 56850.0 to ACC64310997 (TX0161037), and INR 71478.07 to ACC95413285 (TX0110309)."
+  ],
+  [
+   "case_043",
+   "TX0038426",
+   "reversed",
+   [
+    "ACC36230445",
+    "ACC51405687"
+   ],
+   [
+    null,
+    "ACC36230445"
+   ],
+   "The focal account continued to send funds to multiple recipients during this period, including INR 20372.78 to ACC65682459 (TX0017042), INR 92566.0 to ACC11011913 (TX0161035), INR 62723.0 to ACC65106045 (TX0161039), INR 68039.0 to ACC34928893 (TX0161042), INR 66824.0 to ACC15307809 (TX0161036), INR 86713.0 to ACC18127013 (TX0161040), INR 29406.26 to ACC36230445 (TX0038426), INR 68375.0 to ACC60324054 (TX0161034), INR 56850.0 to ACC64310997 (TX0161037), and INR 71478.07 to ACC95413285 (TX0110309)."
+  ],
+  [
+   "case_043",
+   "TX0110309",
+   "reversed",
+   [
+    "ACC95413285",
+    "ACC51405687"
+   ],
+   [
+    null,
+    "ACC95413285"
+   ],
+   "The focal account continued to send funds to multiple recipients during this period, including INR 20372.78 to ACC65682459 (TX0017042), INR 92566.0 to ACC11011913 (TX0161035), INR 62723.0 to ACC65106045 (TX0161039), INR 68039.0 to ACC34928893 (TX0161042), INR 66824.0 to ACC15307809 (TX0161036), INR 86713.0 to ACC18127013 (TX0161040), INR 29406.26 to ACC36230445 (TX0038426), INR 68375.0 to ACC60324054 (TX0161034), INR 56850.0 to ACC64310997 (TX0161037), and INR 71478.07 to ACC95413285 (TX0110309)."
+  ],
+  [
+   "case_055",
+   "TX0065163",
+   "reversed",
+   [
+    "ACC57143648",
+    "ACC68005893"
+   ],
+   [
+    "ACC68005893",
+    "ACC57143648"
+   ],
+   "On August 22, 2025, the focal account sent INR 28,354.95 to ACC57143648 at Coromandel Savings Bank in Andhra Pradesh, India, via UPI (TX0065163)."
+  ],
+  [
+   "case_048",
+   "TX0126369",
+   "reversed",
+   [
+    "ACC52339662",
+    "ACC63751205"
+   ],
+   [
+    "ACC63751205",
+    "ACC52339662"
+   ],
+   "On 2025-08-23, the focal account sent INR 48,039.75 to ACC52339662 at Coromandel Savings Bank in the state of Andhra Pradesh, India (TX0126369), INR 420.4 to ACC58350710 at Thar Exchange Bank in the state of Rajasthan, India (TX0041334), INR 51,211 to ACC62198161 at Deccan Trust Bank in the state of Telangana, India (TX0161095), INR 41,457 to ACC39394757 at Sunrise National Bank in the state of Maharashtra, India (TX0161088), INR 89,205 to ACC72024233 at Deccan Trust Bank in the state of Telangana, India (TX0161092), and INR 46,485 to ACC91844187 at Sagarmala Trade Bank in the state of West Bengal, India (TX0161100)."
+  ],
+  [
+   "case_048",
+   "TX0158445",
+   "reversed",
+   [
+    "ACC47836011",
+    "ACC63751205"
+   ],
+   [
+    "ACC63751205",
+    "ACC47836011"
+   ],
+   "On 2025-08-25, the focal account sent INR 7,801.09 to ACC47836011 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0158445), INR 92,292 to ACC84255925 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161093), and INR 64,462 to ACC64964723 at Sunrise National Bank in the state of Maharashtra, India (TX0161096)."
+  ],
+  [
+   "case_035",
+   "TX0053969",
+   "reversed",
+   [
+    "ACC10258104",
+    "ACC86097847"
+   ],
+   [
+    "ACC86097847",
+    "ACC10258104"
+   ],
+   "On 2025-09-09, the focal account sent INR 37,593.72 to ACC10258104 at Coromandel Savings Bank in the state of Andhra Pradesh via IMPS (TX0053969), INR 78,962.0 to ACC96918958 at Sagarmala Trade Bank in the state of West Bengal via UPI (TX0160944), and INR 55,287.0 to ACC75557693 at Lotus Federal Bank in the state of Kerala via NEFT (TX0160939)."
+  ],
+  [
+   "case_052",
+   "TX0062403",
+   "reversed",
+   [
+    "ACC59211964",
+    "ACC18340090"
+   ],
+   [
+    "ACC18340090",
+    "ACC59211964"
+   ],
+   "The focal account then sent INR 82,443.0 to ACC75805838 at Thar Exchange Bank (TX0161142), INR 71,819.0 to ACC16586789 at Sunrise National Bank (TX0161144), and INR 19,034.0 to ACC59211964 at Coromandel Savings Bank (TX0062403)."
+  ],
+  [
+   "case_052",
+   "TX0145441",
+   "reversed",
+   [
+    "ACC42468932",
+    "ACC18340090"
+   ],
+   [
+    "ACC18340090",
+    "ACC42468932"
+   ],
+   "On August 30, 2025, the focal account sent INR 38,228.0 to ACC44785794 at Deccan Trust Bank (TX0161147), INR 60,288.0 to ACC82818838 at Peninsular Mercantile Bank (TX0161138), INR 62,364.0 to ACC88629383 at Thar Exchange Bank (TX0161140), and INR 23,129.9 to ACC42468932 at Sunrise National Bank (TX0145441)."
+  ],
+  [
+   "case_052",
+   "TX0156389",
+   "reversed",
+   [
+    "ACC40839089",
+    "ACC18340090"
+   ],
+   [
+    "ACC18340090",
+    "ACC40839089"
+   ],
+   "On August 31, 2025, the focal account sent INR 36,172.0 to ACC45203932 at Vindhya Capital Bank (TX0161139), INR 25,350.05 to ACC40839089 at Gangetic Union Bank (TX0156389), and INR 36,941.0 to ACC42329709 at Sagarmala Trade Bank (TX0161143)."
+  ],
+  [
+   "case_039",
+   "TX0114309",
+   "reversed",
+   [
+    "ACC64694206",
+    "ACC83130706"
+   ],
+   [
+    "ACC83130706",
+    "ACC64694206"
+   ],
+   "Between August 6 and August 12, 2025, the focal account ACC64694206 received several transactions, including TX0027811 (INR 7920.44) from ACC61504006 at Harbour Commercial Bank, and TX0114309 (INR 87488.85) from ACC83130706 at Kaveri Cooperative Bank."
+  ],
+  [
+   "case_039",
+   "TX0001223",
+   "reversed",
+   [
+    "ACC81366283",
+    "ACC64694206"
+   ],
+   [
+    "ACC64694206",
+    "ACC81366283"
+   ],
+   "The focal account then sent funds to multiple recipients, including TX0160986 (INR 49127.0) to ACC86739931 at Thar Exchange Bank, TX0001223 (INR 9235.66) to ACC81366283 at Peninsular Mercantile Bank, and TX0113219 (INR 418.32) to ACC50337209 at Sunrise National Bank."
+  ],
+  [
+   "case_039",
+   "TX0113219",
+   "reversed",
+   [
+    "ACC50337209",
+    "ACC64694206"
+   ],
+   [
+    "ACC64694206",
+    "ACC50337209"
+   ],
+   "The focal account then sent funds to multiple recipients, including TX0160986 (INR 49127.0) to ACC86739931 at Thar Exchange Bank, TX0001223 (INR 9235.66) to ACC81366283 at Peninsular Mercantile Bank, and TX0113219 (INR 418.32) to ACC50337209 at Sunrise National Bank."
+  ],
+  [
+   "case_057",
+   "TX0104498",
+   "reversed",
+   [
+    "ACC83624445",
+    "ACC87212139"
+   ],
+   [
+    "ACC87212139",
+    "ACC83624445"
+   ],
+   "The same day, the focal account sent INR 52121.0 to ACC97563100 at Sagarmala Trade Bank (TX0161194), INR 87110.0 to ACC58952845 at Gangetic Union Bank (TX0161201), and INR 1205.54 to ACC83624445 at Harbour Commercial Bank (TX0104498)."
+  ],
+  [
+   "case_057",
+   "TX0066877",
+   "reversed",
+   [
+    "ACC21547685",
+    "ACC87212139"
+   ],
+   [
+    "ACC87212139",
+    "ACC21547685"
+   ],
+   "On September 7, 2025, the focal account sent INR 93894.0 to ACC82187542 at Aravalli Finance Bank (TX0161200), INR 84630.0 to ACC61775712 at Peninsular Mercantile Bank (TX0161202), INR 1925.74 to ACC83010727 at Sunrise National Bank (TX0068549), and INR 15980.89 to ACC21547685 at Thar Exchange Bank (TX0066877)."
+  ],
+  [
+   "case_057",
+   "TX0120792",
+   "reversed",
+   [
+    "ACC70956299",
+    "ACC87212139"
+   ],
+   [
+    "ACC87212139",
+    "ACC70956299"
+   ],
+   "On September 8, 2025, the focal account sent INR 69139.0 to ACC15298135 at Sagarmala Trade Bank (TX0161196), INR 91698.0 to ACC40052998 at Gangetic Union Bank (TX0161198), and INR 1157.98 to ACC70956299 at Gangetic Union Bank (TX0120792)."
+  ],
+  [
+   "case_054",
+   "TX0149984",
+   "reversed",
+   [
+    "ACC43415188",
+    "ACC97540539"
+   ],
+   [
+    "ACC97540539",
+    "ACC43415188"
+   ],
+   "On August 10, 2025, the focal account sent transactions to multiple recipients, including INR 40,045.78 to ACC43415188 at Thar Exchange Bank in Rajasthan (TX0149984), INR 90,522 to ACC48563325 at Aravalli Finance Bank in Rajasthan (TX0161162), and INR 16,838.87 to ACC92903585 at Gangetic Union Bank in Uttar Pradesh (TX0107763)."
+  ],
+  [
+   "case_054",
+   "TX0107763",
+   "reversed",
+   [
+    "ACC92903585",
+    "ACC97540539"
+   ],
+   [
+    "ACC97540539",
+    "ACC92903585"
+   ],
+   "On August 10, 2025, the focal account sent transactions to multiple recipients, including INR 40,045.78 to ACC43415188 at Thar Exchange Bank in Rajasthan (TX0149984), INR 90,522 to ACC48563325 at Aravalli Finance Bank in Rajasthan (TX0161162), and INR 16,838.87 to ACC92903585 at Gangetic Union Bank in Uttar Pradesh (TX0107763)."
+  ],
+  [
+   "case_059",
+   "TX0012256",
+   "reversed",
+   [
+    "ACC55007604",
+    "ACC36994394"
+   ],
+   [
+    "ACC36994394",
+    "ACC55007604"
+   ],
+   "On 2025-07-21, the focal account sent TX0012256 of 30017.59 INR to ACC55007604 at Peninsular Mercantile Bank in Gujarat."
+  ],
+  [
+   "case_040",
+   "TX0113416",
+   "reversed",
+   [
+    "ACC31868753",
+    "ACC83744576"
+   ],
+   [
+    "ACC83744576",
+    "ACC31868753"
+   ],
+   "On August 12, 2025, the focal account received INR 2,668.28 from ACC83744576 at Lotus Federal Bank (TX0113416)."
+  ],
+  [
+   "case_040",
+   "TX0090219",
+   "reversed",
+   [
+    "ACC67843421",
+    "ACC31868753"
+   ],
+   [
+    null,
+    "ACC67843421"
+   ],
+   "Over the next few days, the focal account continued to make multiple transactions to various recipient accounts, including sending INR 19,295.47 to ACC67843421 at Sagarmala Trade Bank (TX0090219), INR 66,649.0 to ACC84396090 at Peninsular Mercantile Bank (TX0160998), and INR 80,370.0 to ACC23286558 at Sunrise National Bank (TX0161009)."
+  ],
+  [
+   "case_050",
+   "TX0161119",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC27986761"
+   ],
+   [
+    "ACC27986761",
+    "ACC67042649"
+   ],
+   "On 2025-07-25, the focal account received INR 68722.0 from ACC27986761 at Aravalli Finance Bank (TX0161119)."
+  ],
+  [
+   "case_050",
+   "TX0161118",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC36569121"
+   ],
+   [
+    "ACC36569121",
+    "ACC67042649"
+   ],
+   "On 2025-07-27, the focal account received INR 67252.0 from ACC36569121 at Gangetic Union Bank (TX0161118), INR 83192.0 from ACC44496287 at Gangetic Union Bank (TX0161115), INR 81150.0 from ACC86117714 at Sunrise National Bank (TX0161113), and INR 89681.0 from ACC27683211 at Aravalli Finance Bank (TX0161116)."
+  ],
+  [
+   "case_050",
+   "TX0161115",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC44496287"
+   ],
+   [
+    "ACC44496287",
+    "ACC67042649"
+   ],
+   "On 2025-07-27, the focal account received INR 67252.0 from ACC36569121 at Gangetic Union Bank (TX0161118), INR 83192.0 from ACC44496287 at Gangetic Union Bank (TX0161115), INR 81150.0 from ACC86117714 at Sunrise National Bank (TX0161113), and INR 89681.0 from ACC27683211 at Aravalli Finance Bank (TX0161116)."
+  ],
+  [
+   "case_050",
+   "TX0161113",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC86117714"
+   ],
+   [
+    "ACC86117714",
+    "ACC67042649"
+   ],
+   "On 2025-07-27, the focal account received INR 67252.0 from ACC36569121 at Gangetic Union Bank (TX0161118), INR 83192.0 from ACC44496287 at Gangetic Union Bank (TX0161115), INR 81150.0 from ACC86117714 at Sunrise National Bank (TX0161113), and INR 89681.0 from ACC27683211 at Aravalli Finance Bank (TX0161116)."
+  ],
+  [
+   "case_050",
+   "TX0161116",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC27683211"
+   ],
+   [
+    "ACC27683211",
+    "ACC67042649"
+   ],
+   "On 2025-07-27, the focal account received INR 67252.0 from ACC36569121 at Gangetic Union Bank (TX0161118), INR 83192.0 from ACC44496287 at Gangetic Union Bank (TX0161115), INR 81150.0 from ACC86117714 at Sunrise National Bank (TX0161113), and INR 89681.0 from ACC27683211 at Aravalli Finance Bank (TX0161116)."
+  ],
+  [
+   "case_050",
+   "TX0161120",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC30261520"
+   ],
+   [
+    "ACC30261520",
+    "ACC67042649"
+   ],
+   "On 2025-07-28, the focal account received INR 36504.0 from ACC30261520 at Kaveri Cooperative Bank (TX0161120), INR 76365.0 from ACC96110425 at Thar Exchange Bank (TX0161114), and INR 44081.0 from ACC58885732 at Sagarmala Trade Bank (TX0161117)."
+  ],
+  [
+   "case_050",
+   "TX0161114",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC96110425"
+   ],
+   [
+    "ACC96110425",
+    "ACC67042649"
+   ],
+   "On 2025-07-28, the focal account received INR 36504.0 from ACC30261520 at Kaveri Cooperative Bank (TX0161120), INR 76365.0 from ACC96110425 at Thar Exchange Bank (TX0161114), and INR 44081.0 from ACC58885732 at Sagarmala Trade Bank (TX0161117)."
+  ],
+  [
+   "case_050",
+   "TX0161117",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC58885732"
+   ],
+   [
+    "ACC58885732",
+    "ACC67042649"
+   ],
+   "On 2025-07-28, the focal account received INR 36504.0 from ACC30261520 at Kaveri Cooperative Bank (TX0161120), INR 76365.0 from ACC96110425 at Thar Exchange Bank (TX0161114), and INR 44081.0 from ACC58885732 at Sagarmala Trade Bank (TX0161117)."
+  ],
+  [
+   "case_050",
+   "TX0161123",
+   "reversed",
+   [
+    "ACC67042649",
+    "ACC99294283"
+   ],
+   [
+    "ACC99294283",
+    "ACC67042649"
+   ],
+   "On 2025-07-29, the focal account received INR 90352.0 from ACC99294283 at Aravalli Finance Bank (TX0161123)."
+  ],
+  [
+   "case_069",
+   "TX0161288",
+   "wrong_party",
+   [
+    "ACC90526064",
+    "ACC56185394"
+   ],
+   [
+    "ACC90526064",
+    "ACC19186283"
+   ],
+   "On 2025-07-18, the focal account received TX0161288 from ACC90526064 in the amount of 324170.0 INR via IMPS."
+  ],
+  [
+   "case_069",
+   "TX0161289",
+   "wrong_party",
+   [
+    "ACC56185394",
+    "ACC90035139"
+   ],
+   [
+    "ACC56185394",
+    "ACC19186283"
+   ],
+   "On 2025-07-19, the focal account received TX0161289 from ACC56185394 in the amount of 320008.0 INR via NEFT."
+  ],
+  [
+   "case_069",
+   "TX0131160",
+   "reversed",
+   [
+    "ACC19186283",
+    "ACC68589803"
+   ],
+   [
+    "ACC68589803",
+    "ACC19186283"
+   ],
+   "On 2025-07-20, the focal account received TX0131160 from ACC68589803 in the amount of 10163.87 INR via NEFT, and TX0161290 from ACC90035139 in the amount of 316732.0 INR via IMPS."
+  ],
+  [
+   "case_139",
+   "TX0161907",
+   "wrong_party",
+   [
+    "ACC13375485",
+    "ACC58280250"
+   ],
+   [
+    "ACC16927985",
+    "ACC58280250"
+   ],
+   "On 2025-07-14, the focal account sent INR 9,819.84 to ACC53580614 at Kaveri Cooperative Bank (TX0016387), INR 609,383.00 to ACC13375485 at Thar Exchange Bank (TX0161906), and INR 595,547.00 to ACC58280250 at Aravalli Finance Bank (TX0161907)."
+  ],
+  [
+   "case_139",
+   "TX0161909",
+   "wrong_party",
+   [
+    "ACC29934448",
+    "ACC90905134"
+   ],
+   [
+    "ACC29934448",
+    "ACC16927985"
+   ],
+   "On 2025-07-16, the focal account received INR 7,600.76 from ACC76966245 at Deccan Trust Bank (TX0083250), INR 1482.25 from ACC43234300 at Peninsular Mercantile Bank (TX0002501), INR 57,281.90 from ACC29934448 at Vindhya Capital Bank (TX0161909), and INR 13,450.05 from ACC11024376 at Coromandel Savings Bank (TX0111966)."
+  ],
+  [
+   "case_077",
+   "TX0084113",
+   "reversed",
+   [
+    "ACC74071678",
+    "ACC99294283"
+   ],
+   [
+    "ACC99294283",
+    "ACC74071678"
+   ],
+   "On 2025-08-07, the focal account, ACC74071678, received INR 14484.75 from ACC99294283 (TX0084113) via UPI."
+  ],
+  [
+   "case_077",
+   "TX0161334",
+   "reversed",
+   [
+    "ACC74071678",
+    "ACC47654525"
+   ],
+   [
+    "ACC47654525",
+    null
+   ],
+   "Later the same day, it received INR 733572.0 from ACC47654525 (TX0161334) via NEFT."
+  ],
+  [
+   "case_076",
+   "TX0161328",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC83678586"
+   ],
+   [
+    "ACC83678586",
+    "ACC35266505"
+   ],
+   "On 2025-08-05, the focal account received INR 304,745 from ACC83678586 at Sagarmala Trade Bank (TX0161328)."
+  ],
+  [
+   "case_076",
+   "TX0024543",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC42878944"
+   ],
+   [
+    "ACC42878944",
+    null
+   ],
+   "On 2025-08-07, it received INR 12,203.57 from ACC42878944 at Sagarmala Trade Bank (TX0024543)."
+  ],
+  [
+   "case_076",
+   "TX0024553",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC30051053"
+   ],
+   [
+    "ACC30051053",
+    "ACC35266505"
+   ],
+   "On 2025-08-10, the focal account received INR 12,282.47 from ACC30051053 at Lotus Federal Bank (TX0024553)."
+  ],
+  [
+   "case_076",
+   "TX0024540",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC69052732"
+   ],
+   [
+    "ACC69052732",
+    null
+   ],
+   "On 2025-08-11, it received INR 54,303.57 from ACC41036952 at Vindhya Capital Bank (TX0125322), INR 4,656.24 from ACC69052732 at Harbour Commercial Bank (TX0024540), and INR 2,651.99 from ACC13898081 at Aravalli Finance Bank (TX0083168)."
+  ],
+  [
+   "case_076",
+   "TX0024536",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC17640658"
+   ],
+   [
+    "ACC17640658",
+    "ACC35266505"
+   ],
+   "On 2025-08-11, the focal account also received INR 7,293.37 from ACC17640658 at Kaveri Cooperative Bank (TX0024536) and INR 1,558.79 from ACC15618636 at Kaveri Cooperative Bank (TX0024545)."
+  ],
+  [
+   "case_076",
+   "TX0024545",
+   "reversed",
+   [
+    "ACC35266505",
+    "ACC15618636"
+   ],
+   [
+    "ACC15618636",
+    "ACC35266505"
+   ],
+   "On 2025-08-11, the focal account also received INR 7,293.37 from ACC17640658 at Kaveri Cooperative Bank (TX0024536) and INR 1,558.79 from ACC15618636 at Kaveri Cooperative Bank (TX0024545)."
+  ],
+  [
+   "case_071",
+   "TX0094499",
+   "reversed",
+   [
+    "ACC14421446",
+    "ACC44756944"
+   ],
+   [
+    "ACC44756944",
+    "ACC14421446"
+   ],
+   "On July 17, 2025, the focal account received INR 22073.67 from ACC44756944 at Thar Exchange Bank (TX0094499)."
+  ],
+  [
+   "case_071",
+   "TX0094523",
+   "reversed",
+   [
+    "ACC14421446",
+    "ACC73974656"
+   ],
+   [
+    "ACC73974656",
+    null
+   ],
+   "The same day, it received INR 3708.99 from ACC73974656 at Peninsular Mercantile Bank (TX0094523)."
+  ],
+  [
+   "case_146",
+   "TX0002082",
+   "reversed",
+   [
+    "ACC51554798",
+    "ACC22627843"
+   ],
+   [
+    "ACC22627843",
+    "ACC51554798"
+   ],
+   "The focal account also received transactions from other accounts, including TX0002082 (INR 74,018.61) from ACC22627843 at Aravalli Finance Bank, TX0002077 (INR 353.09) from ACC43852498 at Kaveri Cooperative Bank (IN-KA), and TX0114314 (INR 2,668.61) from ACC64694206 at Coromandel Savings Bank (IN-AP)."
+  ],
+  [
+   "case_146",
+   "TX0002077",
+   "reversed",
+   [
+    "ACC51554798",
+    "ACC43852498"
+   ],
+   [
+    "ACC43852498",
+    "ACC51554798"
+   ],
+   "The focal account also received transactions from other accounts, including TX0002082 (INR 74,018.61) from ACC22627843 at Aravalli Finance Bank, TX0002077 (INR 353.09) from ACC43852498 at Kaveri Cooperative Bank (IN-KA), and TX0114314 (INR 2,668.61) from ACC64694206 at Coromandel Savings Bank (IN-AP)."
+  ],
+  [
+   "case_070",
+   "TX0037468",
+   "reversed",
+   [
+    "ACC27029615",
+    "ACC13829167"
+   ],
+   [
+    "ACC13829167",
+    "ACC27029615"
+   ],
+   "On 2025-08-05, the focal account received INR 3720.99 from ACC48585622 at Kaveri Cooperative Bank (TX0105881) and INR 4633.29 from ACC13829167 at Aravalli Finance Bank (TX0037468)."
+  ],
+  [
+   "case_088",
+   "TX0161400",
+   "wrong_party",
+   [
+    "ACC94469086",
+    "ACC75325521"
+   ],
+   [
+    "ACC99601084",
+    null
+   ],
+   "Over the next few days, multiple transactions were made from the focal account to various other accounts, including ACC75325521 at Peninsular Mercantile Bank (TX0161400), ACC59217612 at Kaveri Cooperative Bank (TX0143573), ACC71482613 at Coromandel Savings Bank (TX0143589), and ACC12373955 at Vindhya Capital Bank (TX0143572)."
+  ],
+  [
+   "case_128",
+   "TX0131224",
+   "reversed",
+   [
+    "ACC69879383",
+    "ACC42002360"
+   ],
+   [
+    "ACC42002360",
+    "ACC69879383"
+   ],
+   "On 2025-07-24, the account received INR 1028.39 from ACC42002360 (TX0131224)."
+  ],
+  [
+   "case_128",
+   "TX0161851",
+   "reversed",
+   [
+    "ACC69879383",
+    "ACC16815618"
+   ],
+   [
+    "ACC16815618",
+    "ACC69879383"
+   ],
+   "On 2025-07-25, the account received INR 840864.0 from ACC16815618 (TX0161851), and sent INR 9957.08 to ACC69879383 (TX0125563), INR 353.62 to ACC81751584 (TX0131218), and INR 14831.91 to ACC17246803 (TX0131221)."
+  ],
+  [
+   "case_068",
+   "TX0013347",
+   "reversed",
+   [
+    "ACC96287208",
+    "ACC64702192"
+   ],
+   [
+    "ACC64702192",
+    "ACC96287208"
+   ],
+   "On July 26, 2025, the focal account received INR 26907.42 from ACC64702192 (TX0013347) and INR 13633.44 from ACC57367942 (TX0013324)."
+  ],
+  [
+   "case_068",
+   "TX0013324",
+   "reversed",
+   [
+    "ACC96287208",
+    "ACC57367942"
+   ],
+   [
+    "ACC57367942",
+    "ACC96287208"
+   ],
+   "On July 26, 2025, the focal account received INR 26907.42 from ACC64702192 (TX0013347) and INR 13633.44 from ACC57367942 (TX0013324)."
+  ],
+  [
+   "case_068",
+   "TX0013355",
+   "reversed",
+   [
+    "ACC96287208",
+    "ACC13945084"
+   ],
+   [
+    "ACC13945084",
+    "ACC96287208"
+   ],
+   "On July 30, 2025, the focal account received INR 34887.96 from ACC13945084 (TX0013355) and INR 40908.05 from ACC70802569 (TX0118579)."
+  ],
+  [
+   "case_068",
+   "TX0161279",
+   "wrong_party",
+   [
+    "ACC22285206",
+    "ACC95433834"
+   ],
+   [
+    "ACC95433834",
+    "ACC43287747"
+   ],
+   "On July 31, 2025, ACC95433834 sent INR 765870.0 to ACC43287747 (TX0161279)."
+  ],
+  [
+   "case_068",
+   "TX0013346",
+   "reversed",
+   [
+    "ACC96287208",
+    "ACC58364756"
+   ],
+   [
+    "ACC58364756",
+    "ACC96287208"
+   ],
+   "On August 2, 2025, the focal account received INR 7800.33 from ACC58364756 (TX0013346) and INR 1053.58 from ACC25663934 (TX0047895)."
+  ],
+  [
+   "case_068",
+   "TX0013340",
+   "reversed",
+   [
+    "ACC96287208",
+    "ACC26178289"
+   ],
+   [
+    "ACC26178289",
+    null
+   ],
+   "On August 3, 2025, it received INR 3550.85 from ACC89670946 (TX0099385) and INR 23203.05 from ACC26178289 (TX0013340)."
+  ],
+  [
+   "case_086",
+   "TX0161387",
+   "reversed",
+   [
+    "ACC78624205",
+    "ACC66728844"
+   ],
+   [
+    "ACC66728844",
+    "ACC78624205"
+   ],
+   "On 2025-09-01, the focal account received INR 732,687 from ACC66728844 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161387)."
+  ],
+  [
+   "case_086",
+   "TX0161388",
+   "wrong_party",
+   [
+    "ACC66728844",
+    "ACC25482486"
+   ],
+   [
+    "ACC66728844",
+    "ACC78624205"
+   ],
+   "On the same day, the focal account received INR 71,955,000 from ACC66728844 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161388), which was then sent to ACC25482486 at Gangetic Union Bank in the state of Uttar Pradesh, India (TX0161389)."
+  ],
+  [
+   "case_086",
+   "TX0161390",
+   "wrong_party",
+   [
+    "ACC64623840",
+    "ACC23604527"
+   ],
+   [
+    "ACC78624205",
+    "ACC23604527"
+   ],
+   "On 2025-09-06, the focal account sent INR 70,115,100 to ACC23604527 at Sagarmala Trade Bank in the state of West Bengal, India (TX0161390), which was then sent to ACC64623840 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161390)."
+  ],
+  [
+   "case_087",
+   "TX0161394",
+   "wrong_party",
+   [
+    "ACC70500023",
+    "ACC14859658"
+   ],
+   [
+    "ACC75169606",
+    "ACC14859658"
+   ],
+   "On 2025-08-04, the account sent INR 680061.0 to ACC14859658 at Peninsular Mercantile Bank (TX0161394)."
+  ],
+  [
+   "case_087",
+   "TX0161395",
+   "wrong_party",
+   [
+    "ACC14859658",
+    "ACC81456308"
+   ],
+   [
+    "ACC75169606",
+    "ACC81456308"
+   ],
+   "On 2025-08-06, the account sent INR 1754.03 to ACC66985738 at Kaveri Cooperative Bank (TX0084304), INR 675395.0 to ACC81456308 at Sunrise National Bank (TX0161395), and INR 76995.62 to ACC82284915 at Sagarmala Trade Bank (TX0084288)."
+  ],
+  [
+   "case_087",
+   "TX0161396",
+   "wrong_party",
+   [
+    "ACC81456308",
+    "ACC13635241"
+   ],
+   [
+    "ACC75169606",
+    "ACC13635241"
+   ],
+   "On 2025-08-07, the account received INR 6221.57 from ACC12693149 at Deccan Trust Bank (TX0080588), sent INR 659222.0 to ACC13635241 at Sagarmala Trade Bank (TX0161396), and sent INR 2708.48 to ACC44217283 at Lotus Federal Bank (TX0084291)."
+  ],
+  [
+   "case_087",
+   "TX0109317",
+   "reversed",
+   [
+    "ACC68619243",
+    "ACC75169606"
+   ],
+   [
+    "ACC75169606",
+    "ACC68619243"
+   ],
+   "On 2025-08-10, the account sent INR 1916.24 to ACC78487885 at Thar Exchange Bank (TX0084293), INR 2973.55 to ACC87038027 at Vindhya Capital Bank (TX0084279), and INR 5410.47 to ACC68619243 at Thar Exchange Bank (TX0109317)."
+  ],
+  [
+   "case_087",
+   "TX0161397",
+   "wrong_party",
+   [
+    "ACC13635241",
+    "ACC95573037"
+   ],
+   [
+    "ACC13635241",
+    "ACC75169606"
+   ],
+   "On 2025-08-10, the account also received INR 653976.0 from ACC13635241 at Sagarmala Trade Bank (TX0161397)."
+  ],
+  [
+   "case_087",
+   "TX0161398",
+   "reversed",
+   [
+    "ACC95573037",
+    "ACC75169606"
+   ],
+   [
+    "ACC75169606",
+    "ACC95573037"
+   ],
+   "On 2025-08-11, the account sent INR 639331.0 to ACC95573037 at Aravalli Finance Bank (TX0161398), INR 76713.27 to ACC18406222 at Deccan Trust Bank (TX0084289), and INR 3617.2 to ACC47793505 at Deccan Trust Bank (TX0084285)."
+  ],
+  [
+   "case_084",
+   "TX0083734",
+   "reversed",
+   [
+    "ACC14121374",
+    "ACC88869793"
+   ],
+   [
+    "ACC88869793",
+    "ACC14121374"
+   ],
+   "ACC88869793 also sent INR 9317.77 to ACC72802519 at Aravalli Finance Bank (TX0099540), INR 457.27 to ACC15209315 at Sunrise National Bank (TX0099527), and INR 13655.37 to ACC14121374 at Lotus Federal Bank (TX0083734)."
+  ],
+  [
+   "case_072",
+   "TX0161303",
+   "wrong_party",
+   [
+    "ACC63498909",
+    "ACC92306098"
+   ],
+   [
+    "ACC63498909",
+    "ACC64894365"
+   ],
+   "On August 22, 2025, the focal account received INR 346983.0 from ACC63498909 at Thar Exchange Bank (IN-RJ) (TX0161303)."
+  ],
+  [
+   "case_072",
+   "TX0161304",
+   "wrong_party",
+   [
+    "ACC92306098",
+    "ACC15442247"
+   ],
+   [
+    "ACC92306098",
+    "ACC64894365"
+   ],
+   "On August 24, 2025, the focal account received INR 341440.0 from ACC92306098 at Deccan Trust Bank (IN-TG) (TX0161304)."
+  ],
+  [
+   "case_072",
+   "TX0161305",
+   "wrong_party",
+   [
+    "ACC15442247",
+    "ACC40648220"
+   ],
+   [
+    "ACC15442247",
+    "ACC64894365"
+   ],
+   "On August 25, 2025, the focal account received INR 333724.0 from ACC15442247 at Peninsular Mercantile Bank (IN-GJ) (TX0161305)."
+  ],
+  [
+   "case_072",
+   "TX0161306",
+   "wrong_party",
+   [
+    "ACC40648220",
+    "ACC59211964"
+   ],
+   [
+    "ACC40648220",
+    "ACC64894365"
+   ],
+   "On August 26, 2025, the focal account received INR 329735.0 from ACC40648220 at Sagarmala Trade Bank (IN-WB) (TX0161306)."
+  ],
+  [
+   "case_090",
+   "TX0161412",
+   "reversed",
+   [
+    "ACC20461174",
+    "ACC37058197"
+   ],
+   [
+    "ACC37058197",
+    null
+   ],
+   "On 2025-08-23, a transaction of INR 561244.0 (TX0161412) was received by ACC20461174 from ACC37058197 at Thar Exchange Bank in Rajasthan."
+  ],
+  [
+   "case_078",
+   "TX0031361",
+   "reversed",
+   [
+    "ACC51963013",
+    "ACC74146043"
+   ],
+   [
+    null,
+    "ACC51963013"
+   ],
+   "During this period, the focal account received a total of 12 transactions, with amounts ranging from 210.22 INR (TX0043376) to 88008.22 INR (TX0031361)."
+  ],
+  [
+   "case_067",
+   "TX0161272",
+   "wrong_party",
+   [
+    "ACC65396212",
+    "ACC85250194"
+   ],
+   [
+    "ACC94641177",
+    "ACC85250194"
+   ],
+   "On 2025-09-08, the focal account received TX0070142 for 3,270.45 INR from ACC69731052 at Kaveri Cooperative Bank, and sent TX0161272 for 478,437.00 INR to ACC85250194 at Kaveri Cooperative Bank."
+  ],
+  [
+   "case_067",
+   "TX0161274",
+   "wrong_party",
+   [
+    "ACC19442473",
+    "ACC58653766"
+   ],
+   [
+    "ACC19442473",
+    "ACC94641177"
+   ],
+   "On 2025-09-13, the focal account received TX0161274 for 460,898.00 INR from ACC19442473 at Lotus Federal Bank."
+  ],
+  [
+   "case_067",
+   "TX0161275",
+   "wrong_party",
+   [
+    "ACC58653766",
+    "ACC12013904"
+   ],
+   [
+    "ACC58653766",
+    "ACC94641177"
+   ],
+   "On 2025-09-16, the focal account received TX0161275 for 454,247.00 INR from ACC58653766 at Kaveri Cooperative Bank."
+  ],
+  [
+   "case_067",
+   "TX0161276",
+   "wrong_party",
+   [
+    "ACC12013904",
+    "ACC93443625"
+   ],
+   [
+    "ACC12013904",
+    "ACC94641177"
+   ],
+   "On 2025-09-17, the focal account received TX0161276 for 441,909.00 INR from ACC12013904 at Vindhya Capital Bank."
+  ],
+  [
+   "case_136",
+   "TX0055857",
+   "reversed",
+   [
+    "ACC40024369",
+    "ACC80287170"
+   ],
+   [
+    "ACC80287170",
+    "ACC40024369"
+   ],
+   "The final transactions of interest occurred on August 29, 2025, when the focal account received TX0055857, an amount of 3971.28 INR, from ACC80287170 at Lotus Federal Bank via UPI."
+  ],
+  [
+   "case_136",
+   "TX0161895",
+   "wrong_party",
+   [
+    "ACC24615023",
+    "ACC82617841"
+   ],
+   [
+    "ACC40024369",
+    "ACC82617841"
+   ],
+   "The focal account also sent TX0161895, an amount of 570956.0 INR, to ACC82617841 at Harbour Commercial Bank via RTGS."
+  ],
+  [
+   "case_126",
+   "TX0032305",
+   "wrong_party",
+   [
+    "ACC30040462",
+    "ACC80140273"
+   ],
+   [
+    "ACC80140273",
+    "ACC68974969"
+   ],
+   "On 2025-09-06, the focal account sent two transactions: TX0032305 (INR 2,872.10) to ACC68974969 at Deccan Trust Bank in Telangana, and TX0161843 (INR 426,938) to ACC68974969 at Deccan Trust Bank in Telangana."
+  ],
+  [
+   "case_126",
+   "TX0161843",
+   "wrong_party",
+   [
+    "ACC17169544",
+    "ACC68974969"
+   ],
+   [
+    "ACC80140273",
+    "ACC68974969"
+   ],
+   "On 2025-09-06, the focal account sent two transactions: TX0032305 (INR 2,872.10) to ACC68974969 at Deccan Trust Bank in Telangana, and TX0161843 (INR 426,938) to ACC68974969 at Deccan Trust Bank in Telangana."
+  ],
+  [
+   "case_126",
+   "TX0161844",
+   "wrong_party",
+   [
+    "ACC68974969",
+    "ACC58818014"
+   ],
+   [
+    "ACC80140273",
+    "ACC58818014"
+   ],
+   "On 2025-09-08, the focal account sent two transactions: TX0161844 (INR 420,539) to ACC58818014 at Thar Exchange Bank in Rajasthan, and TX0161845 (INR 411,604) to ACC11563234 at Lotus Federal Bank in Kerala."
+  ],
+  [
+   "case_126",
+   "TX0161845",
+   "wrong_party",
+   [
+    "ACC58818014",
+    "ACC11563234"
+   ],
+   [
+    "ACC80140273",
+    "ACC11563234"
+   ],
+   "On 2025-09-08, the focal account sent two transactions: TX0161844 (INR 420,539) to ACC58818014 at Thar Exchange Bank in Rajasthan, and TX0161845 (INR 411,604) to ACC11563234 at Lotus Federal Bank in Kerala."
+  ],
+  [
+   "case_089",
+   "TX0161406",
+   "reversed",
+   [
+    "ACC74885917",
+    "ACC94505455"
+   ],
+   [
+    "ACC94505455",
+    "ACC74885917"
+   ],
+   "- TX0161406: On 2025-09-04, the focal account received INR 678434.0 from ACC94505455 at Sagarmala Trade Bank."
+  ],
+  [
+   "case_089",
+   "TX0078114",
+   "reversed",
+   [
+    "ACC74885917",
+    "ACC95179325"
+   ],
+   [
+    "ACC95179325",
+    "ACC74885917"
+   ],
+   "- TX0078114: On 2025-09-06, the focal account received INR 34614.78 from ACC95179325 at Gangetic Union Bank."
+  ],
+  [
+   "case_104",
+   "TX0012334",
+   "reversed",
+   [
+    "ACC98049228",
+    "ACC61670345"
+   ],
+   [
+    "ACC61670345",
+    "ACC98049228"
+   ],
+   "On August 13, 2025, the focal account sent INR 100,216.0 to ACC21829855 at Deccan Trust Bank in Telangana (TX0161594), INR 73,621.0 to ACC99068297 at Thar Exchange Bank in Rajasthan (TX0161606), and INR 12,574.69 to ACC98049228 at Deccan Trust Bank in Telangana (TX0012334)."
+  ],
+  [
+   "case_104",
+   "TX0161599",
+   "wrong_party",
+   [
+    "ACC50693209",
+    "ACC51367463"
+   ],
+   [
+    "ACC61670345",
+    "ACC51367463"
+   ],
+   "On August 14, 2025, the focal account sent INR 612.33 to ACC45331886 at Sunrise National Bank in Maharashtra (TX0049379), INR 47,117.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161599), INR 68,380.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161597), INR 98,341.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161595), and INR 94,113.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161601)."
+  ],
+  [
+   "case_104",
+   "TX0161597",
+   "wrong_party",
+   [
+    "ACC94378806",
+    "ACC51367463"
+   ],
+   [
+    "ACC61670345",
+    "ACC51367463"
+   ],
+   "On August 14, 2025, the focal account sent INR 612.33 to ACC45331886 at Sunrise National Bank in Maharashtra (TX0049379), INR 47,117.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161599), INR 68,380.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161597), INR 98,341.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161595), and INR 94,113.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161601)."
+  ],
+  [
+   "case_104",
+   "TX0161595",
+   "wrong_party",
+   [
+    "ACC21829855",
+    "ACC51367463"
+   ],
+   [
+    "ACC61670345",
+    "ACC51367463"
+   ],
+   "On August 14, 2025, the focal account sent INR 612.33 to ACC45331886 at Sunrise National Bank in Maharashtra (TX0049379), INR 47,117.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161599), INR 68,380.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161597), INR 98,341.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161595), and INR 94,113.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161601)."
+  ],
+  [
+   "case_104",
+   "TX0161601",
+   "wrong_party",
+   [
+    "ACC34473646",
+    "ACC51367463"
+   ],
+   [
+    "ACC61670345",
+    "ACC51367463"
+   ],
+   "On August 14, 2025, the focal account sent INR 612.33 to ACC45331886 at Sunrise National Bank in Maharashtra (TX0049379), INR 47,117.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161599), INR 68,380.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161597), INR 98,341.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161595), and INR 94,113.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161601)."
+  ],
+  [
+   "case_104",
+   "TX0161605",
+   "wrong_party",
+   [
+    "ACC45608398",
+    "ACC51367463"
+   ],
+   [
+    "ACC61670345",
+    "ACC51367463"
+   ],
+   "On August 15, 2025, the focal account sent INR 757.93 to ACC35256682 at Lotus Federal Bank in Kerala (TX0049371), and INR 54,793.0 to ACC51367463 at Vindhya Capital Bank in Madhya Pradesh (TX0161605)."
+  ],
+  [
+   "case_104",
+   "TX0049296",
+   "reversed",
+   [
+    "ACC61670345",
+    "ACC41796471"
+   ],
+   [
+    "ACC41796471",
+    "ACC61670345"
+   ],
+   "On August 16, 2025, the focal account received INR 19,218.53 from ACC79197553 at Sunrise National Bank in Maharashtra (TX0144240), INR 4,297.9 from ACC37960685 at Vindhya Capital Bank in Madhya Pradesh (TX0030126), and INR 24,197.64 from ACC41796471 at Aravalli Finance Bank in Rajasthan (TX0049296)."
+  ],
+  [
+   "case_098",
+   "TX0161515",
+   "wrong_party",
+   [
+    "ACC14297821",
+    "ACC21317131"
+   ],
+   [
+    "ACC21565931",
+    null
+   ],
+   "On 2025-07-17, the focal account received a transaction from ACC64493025 (TX0093239, INR 60,925.13) and sent transactions to ACC14297821 (TX0161514, INR 79,267.00), ACC90256458 (TX0161522, INR 45,360.00), and ACC21317131 (TX0161515, INR 77,442.00)."
+  ],
+  [
+   "case_098",
+   "TX0161511",
+   "wrong_party",
+   [
+    "ACC64378593",
+    "ACC21317131"
+   ],
+   [
+    "ACC21565931",
+    "ACC21317131"
+   ],
+   "On 2025-07-18, the focal account sent transactions to ACC21317131 (TX0161511, INR 47,150.00) and received a transaction from ACC66993575 (TX0070461, INR 15,249.05) on 2025-07-20."
+  ],
+  [
+   "case_098",
+   "TX0037110",
+   "reversed",
+   [
+    "ACC21565931",
+    "ACC57474712"
+   ],
+   [
+    null,
+    "ACC21565931"
+   ],
+   "The focal account also received transactions from ACC73093067 (TX0005454, INR 2,58,176.65) and ACC57474712 (TX0037110, INR 1,084.98) on 2025-07-20."
+  ],
+  [
+   "case_120",
+   "TX0108785",
+   "reversed",
+   [
+    "ACC71076608",
+    "ACC60955232"
+   ],
+   [
+    "ACC60955232",
+    "ACC71076608"
+   ],
+   "On 2025-07-14, the focal account received INR 3318.25 from ACC39893640 at Aravalli Finance Bank (TX0146939), INR 6866.62 from ACC60955232 at Kaveri Cooperative Bank (TX0108785), and INR 9305.67 from ACC42778092 at Thar Exchange Bank (TX0143202)."
+  ],
+  [
+   "case_120",
+   "TX0133795",
+   "reversed",
+   [
+    "ACC39051120",
+    "ACC71076608"
+   ],
+   [
+    "ACC71076608",
+    "ACC39051120"
+   ],
+   "On 2025-07-15, the focal account sent INR 2678.71 to ACC47347798 at Sunrise National Bank (TX0108776), INR 50132.0 to ACC59508801 at Kaveri Cooperative Bank (TX0161802), and INR 53706.88 to ACC39051120 at Coromandel Savings Bank (TX0133795)."
+  ],
+  [
+   "case_091",
+   "TX0161424",
+   "reversed",
+   [
+    "ACC57143648",
+    "ACC20804804"
+   ],
+   [
+    "ACC20804804",
+    "ACC57143648"
+   ],
+   "On the same day, the focal account received INR 6,685.71 from ACC69241669 at Deccan Trust Bank in Telangana (TX0052198) and INR 104,290 from ACC20804804 at Thar Exchange Bank in Rajasthan (TX0161424)."
+  ],
+  [
+   "case_091",
+   "TX0161425",
+   "wrong_party",
+   [
+    "ACC20804804",
+    "ACC59897619"
+   ],
+   [
+    "ACC57143648",
+    "ACC59897619"
+   ],
+   "On August 13, 2025, the focal account sent INR 101,496 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161425) and INR 69,749 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161427)."
+  ],
+  [
+   "case_091",
+   "TX0161427",
+   "wrong_party",
+   [
+    "ACC59034073",
+    "ACC59897619"
+   ],
+   [
+    "ACC57143648",
+    "ACC59897619"
+   ],
+   "On August 13, 2025, the focal account sent INR 101,496 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161425) and INR 69,749 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161427)."
+  ],
+  [
+   "case_091",
+   "TX0161421",
+   "wrong_party",
+   [
+    "ACC55661624",
+    "ACC59897619"
+   ],
+   [
+    "ACC57143648",
+    "ACC59897619"
+   ],
+   "On August 14, 2025, the focal account sent INR 19,817.95 to ACC22836129 at Sagarmala Trade Bank in West Bengal (TX0065148), INR 86,135 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161421), and INR 53,898 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161419)."
+  ],
+  [
+   "case_091",
+   "TX0161419",
+   "wrong_party",
+   [
+    "ACC53464935",
+    "ACC59897619"
+   ],
+   [
+    "ACC57143648",
+    "ACC59897619"
+   ],
+   "On August 14, 2025, the focal account sent INR 19,817.95 to ACC22836129 at Sagarmala Trade Bank in West Bengal (TX0065148), INR 86,135 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161421), and INR 53,898 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161419)."
+  ],
+  [
+   "case_091",
+   "TX0161423",
+   "wrong_party",
+   [
+    "ACC33660159",
+    "ACC59897619"
+   ],
+   [
+    "ACC57143648",
+    "ACC59897619"
+   ],
+   "On August 15, 2025, the focal account sent INR 9,620 to ACC16070132 at Thar Exchange Bank in Rajasthan (TX0065146), INR 14,747 to ACC63366917 at Gangetic Union Bank in Uttar Pradesh (TX0065152), and INR 96,274 to ACC59897619 at Harbour Commercial Bank in Tamil Nadu (TX0161423)."
+  ],
+  [
+   "case_117",
+   "TX0161767",
+   "wrong_party",
+   [
+    "ACC82066791",
+    "ACC77249984"
+   ],
+   [
+    "ACC22549979",
+    "ACC77249984"
+   ],
+   "On 2025-07-21, the focal account sent a series of large transactions, including INR 883,930 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161767), INR 113,974 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161763), and INR 123,320 to ACC81900607 at Sagarmala Trade Bank in West Bengal, India (TX0153678)."
+  ],
+  [
+   "case_117",
+   "TX0161763",
+   "wrong_party",
+   [
+    "ACC18075382",
+    "ACC77249984"
+   ],
+   [
+    "ACC22549979",
+    "ACC77249984"
+   ],
+   "On 2025-07-21, the focal account sent a series of large transactions, including INR 883,930 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161767), INR 113,974 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161763), and INR 123,320 to ACC81900607 at Sagarmala Trade Bank in West Bengal, India (TX0153678)."
+  ],
+  [
+   "case_117",
+   "TX0161773",
+   "wrong_party",
+   [
+    "ACC50465232",
+    "ACC77249984"
+   ],
+   [
+    "ACC22549979",
+    "ACC77249984"
+   ],
+   "On 2025-07-22, the focal account sent a series of large transactions, including INR 927,130 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161773), INR 64,769 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161769), and INR 6,658 to ACC21406348 at Kaveri Cooperative Bank in Karnataka, India (TX0153651)."
+  ],
+  [
+   "case_117",
+   "TX0161769",
+   "wrong_party",
+   [
+    "ACC54643653",
+    "ACC77249984"
+   ],
+   [
+    "ACC22549979",
+    "ACC77249984"
+   ],
+   "On 2025-07-22, the focal account sent a series of large transactions, including INR 927,130 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161773), INR 64,769 to ACC77249984 at Lotus Federal Bank in Kerala, India (TX0161769), and INR 6,658 to ACC21406348 at Kaveri Cooperative Bank in Karnataka, India (TX0153651)."
+  ],
+  [
+   "case_110",
+   "TX0161679",
+   "wrong_party",
+   [
+    "ACC37307709",
+    "ACC22399900"
+   ],
+   [
+    "ACC34465903",
+    "ACC22399900"
+   ],
+   "On 2025-07-22, the focal account sent INR 63,284.0 to ACC22399900 at Sagarmala Trade Bank (TX0161679)."
+  ],
+  [
+   "case_094",
+   "TX0161471",
+   "wrong_party",
+   [
+    "ACC35992365",
+    "ACC18520535"
+   ],
+   [
+    "ACC51176315",
+    "ACC18520535"
+   ],
+   "On September 3, 2025, the focal account sent INR 1940.95 to ACC54498784 at Vindhya Capital Bank (TX0129746), INR 104767.0 to ACC18520535 at Coromandel Savings Bank (TX0161471), INR 105363.0 to ACC18520535 at Coromandel Savings Bank (TX0161465), INR 79311.0 to ACC18520535 at Coromandel Savings Bank (TX0161463), INR 12687.92 to ACC57291954 at Deccan Trust Bank (TX0129753), and INR 47192.0 to ACC18520535 at Coromandel Savings Bank (TX0161461)."
+  ],
+  [
+   "case_094",
+   "TX0161465",
+   "wrong_party",
+   [
+    "ACC86780207",
+    "ACC18520535"
+   ],
+   [
+    "ACC51176315",
+    "ACC18520535"
+   ],
+   "On September 3, 2025, the focal account sent INR 1940.95 to ACC54498784 at Vindhya Capital Bank (TX0129746), INR 104767.0 to ACC18520535 at Coromandel Savings Bank (TX0161471), INR 105363.0 to ACC18520535 at Coromandel Savings Bank (TX0161465), INR 79311.0 to ACC18520535 at Coromandel Savings Bank (TX0161463), INR 12687.92 to ACC57291954 at Deccan Trust Bank (TX0129753), and INR 47192.0 to ACC18520535 at Coromandel Savings Bank (TX0161461)."
+  ],
+  [
+   "case_094",
+   "TX0161463",
+   "wrong_party",
+   [
+    "ACC51872157",
+    "ACC18520535"
+   ],
+   [
+    "ACC51176315",
+    "ACC18520535"
+   ],
+   "On September 3, 2025, the focal account sent INR 1940.95 to ACC54498784 at Vindhya Capital Bank (TX0129746), INR 104767.0 to ACC18520535 at Coromandel Savings Bank (TX0161471), INR 105363.0 to ACC18520535 at Coromandel Savings Bank (TX0161465), INR 79311.0 to ACC18520535 at Coromandel Savings Bank (TX0161463), INR 12687.92 to ACC57291954 at Deccan Trust Bank (TX0129753), and INR 47192.0 to ACC18520535 at Coromandel Savings Bank (TX0161461)."
+  ],
+  [
+   "case_094",
+   "TX0161461",
+   "wrong_party",
+   [
+    "ACC62336166",
+    "ACC18520535"
+   ],
+   [
+    "ACC51176315",
+    "ACC18520535"
+   ],
+   "On September 3, 2025, the focal account sent INR 1940.95 to ACC54498784 at Vindhya Capital Bank (TX0129746), INR 104767.0 to ACC18520535 at Coromandel Savings Bank (TX0161471), INR 105363.0 to ACC18520535 at Coromandel Savings Bank (TX0161465), INR 79311.0 to ACC18520535 at Coromandel Savings Bank (TX0161463), INR 12687.92 to ACC57291954 at Deccan Trust Bank (TX0129753), and INR 47192.0 to ACC18520535 at Coromandel Savings Bank (TX0161461)."
+  ],
+  [
+   "case_108",
+   "TX0066543",
+   "reversed",
+   [
+    "ACC26480445",
+    "ACC99295127"
+   ],
+   [
+    "ACC99295127",
+    "ACC26480445"
+   ],
+   "On the same day, the focal account sent TX0066543 to ACC26480445 at Sagarmala Trade Bank in the state of West Bengal, India, in the amount of 4,672.71 INR."
+  ],
+  [
+   "case_108",
+   "TX0161663",
+   "wrong_party",
+   [
+    "ACC22084400",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_108",
+   "TX0161661",
+   "wrong_party",
+   [
+    "ACC70257105",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_108",
+   "TX0161653",
+   "wrong_party",
+   [
+    "ACC79809995",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_108",
+   "TX0161651",
+   "wrong_party",
+   [
+    "ACC61559957",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_108",
+   "TX0161657",
+   "wrong_party",
+   [
+    "ACC11542972",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 26, 2025, the focal account sent TX0161663 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 44,737.0 INR; TX0161661 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 49,472.0 INR; TX0043827 to ACC41358823 at Kaveri Cooperative Bank in the state of Karnataka, India, in the amount of 925.9 INR; TX0161653 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 97,367.0 INR; TX0161651 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 106,943.0 INR; and TX0161657 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 94,526.0 INR."
+  ],
+  [
+   "case_108",
+   "TX0161655",
+   "wrong_party",
+   [
+    "ACC30387379",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 27, 2025, the focal account sent TX0043856 to ACC35811953 at Harbour Commercial Bank in the state of Tamil Nadu, India, in the amount of 5,944.12 INR; TX0043857 to ACC75627516 at Peninsular Mercantile Bank in the state of Gujarat, India, in the amount of 7,660.04 INR; TX0161655 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 112,088.0 INR; and TX0161659 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh,"
+  ],
+  [
+   "case_108",
+   "TX0161659",
+   "wrong_party",
+   [
+    "ACC81341886",
+    "ACC75602438"
+   ],
+   [
+    "ACC99295127",
+    "ACC75602438"
+   ],
+   "On August 27, 2025, the focal account sent TX0043856 to ACC35811953 at Harbour Commercial Bank in the state of Tamil Nadu, India, in the amount of 5,944.12 INR; TX0043857 to ACC75627516 at Peninsular Mercantile Bank in the state of Gujarat, India, in the amount of 7,660.04 INR; TX0161655 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh, India, in the amount of 112,088.0 INR; and TX0161659 to ACC75602438 at Coromandel Savings Bank in the state of Andhra Pradesh,"
+  ],
+  [
+   "case_100",
+   "TX0161541",
+   "wrong_party",
+   [
+    "ACC28278537",
+    "ACC40558305"
+   ],
+   [
+    "ACC61678764",
+    "ACC40558305"
+   ],
+   "On August 29, 2025, the focal account received INR 228,028.23 from ACC73494111 at Lotus Federal Bank (TX0134622), and sent INR 98,628 to ACC83684276 at Coromandel Savings Bank (TX0161544), INR 89,754 to ACC40558305 at Kaveri Cooperative Bank (TX0161541), and INR 103,586 to ACC78516661 at Deccan Trust Bank (TX0161546)."
+  ],
+  [
+   "case_100",
+   "TX0161545",
+   "wrong_party",
+   [
+    "ACC83684276",
+    "ACC40558305"
+   ],
+   [
+    "ACC61678764",
+    "ACC40558305"
+   ],
+   "On August 30, 2025, the focal account sent INR 7,487.29 to ACC65661726 at Gangetic Union Bank (TX0142610), and INR 96,954 to ACC40558305 at Kaveri Cooperative Bank (TX0161545)."
+  ],
+  [
+   "case_100",
+   "TX0161543",
+   "wrong_party",
+   [
+    "ACC59159678",
+    "ACC40558305"
+   ],
+   [
+    "ACC61678764",
+    "ACC40558305"
+   ],
+   "On August 30 and 31, 2025, the focal account sent INR 100,074 and INR 103,662 to ACC40558305 at Kaveri Cooperative Bank (TX0161543 and TX0161549, respectively), and INR 93,534 to ACC40558305 at Kaveri Cooperative Bank (TX0161539)."
+  ],
+  [
+   "case_100",
+   "TX0161549",
+   "wrong_party",
+   [
+    "ACC73119577",
+    "ACC40558305"
+   ],
+   [
+    "ACC61678764",
+    null
+   ],
+   "On August 30 and 31, 2025, the focal account sent INR 100,074 and INR 103,662 to ACC40558305 at Kaveri Cooperative Bank (TX0161543 and TX0161549, respectively), and INR 93,534 to ACC40558305 at Kaveri Cooperative Bank (TX0161539)."
+  ],
+  [
+   "case_112",
+   "TX0161698",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC51730566"
+   ],
+   [
+    "ACC51730566",
+    "ACC63468588"
+   ],
+   "On 2025-07-18, the focal account received INR 97738.0 from ACC51730566 at Sagarmala Trade Bank (TX0161698), INR 73684.0 from ACC63278912 at Sagarmala Trade Bank (TX0161702), and INR 107087.0 from ACC32888925 at Coromandel Savings Bank (TX0161706)."
+  ],
+  [
+   "case_112",
+   "TX0161702",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC63278912"
+   ],
+   [
+    "ACC63278912",
+    "ACC63468588"
+   ],
+   "On 2025-07-18, the focal account received INR 97738.0 from ACC51730566 at Sagarmala Trade Bank (TX0161698), INR 73684.0 from ACC63278912 at Sagarmala Trade Bank (TX0161702), and INR 107087.0 from ACC32888925 at Coromandel Savings Bank (TX0161706)."
+  ],
+  [
+   "case_112",
+   "TX0161706",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC32888925"
+   ],
+   [
+    "ACC32888925",
+    "ACC63468588"
+   ],
+   "On 2025-07-18, the focal account received INR 97738.0 from ACC51730566 at Sagarmala Trade Bank (TX0161698), INR 73684.0 from ACC63278912 at Sagarmala Trade Bank (TX0161702), and INR 107087.0 from ACC32888925 at Coromandel Savings Bank (TX0161706)."
+  ],
+  [
+   "case_112",
+   "TX0161704",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC86525611"
+   ],
+   [
+    "ACC86525611",
+    "ACC63468588"
+   ],
+   "The focal account also received INR 108946.0 from ACC86525611 at Thar Exchange Bank (TX0161704) and INR 103903.0 from ACC84810310 at Sunrise National Bank (TX0161700)."
+  ],
+  [
+   "case_112",
+   "TX0161700",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC84810310"
+   ],
+   [
+    "ACC84810310",
+    "ACC63468588"
+   ],
+   "The focal account also received INR 108946.0 from ACC86525611 at Thar Exchange Bank (TX0161704) and INR 103903.0 from ACC84810310 at Sunrise National Bank (TX0161700)."
+  ],
+  [
+   "case_112",
+   "TX0161703",
+   "wrong_party",
+   [
+    "ACC63278912",
+    "ACC89096603"
+   ],
+   [
+    "ACC89096603",
+    "ACC63468588"
+   ],
+   "On 2025-07-19, the focal account received INR 70122.0 from ACC89096603 at Gangetic Union Bank (TX0161703) and INR 105129.0 from ACC89096603 at Gangetic Union Bank (TX0161707)."
+  ],
+  [
+   "case_112",
+   "TX0161707",
+   "wrong_party",
+   [
+    "ACC32888925",
+    "ACC89096603"
+   ],
+   [
+    "ACC89096603",
+    "ACC63468588"
+   ],
+   "On 2025-07-19, the focal account received INR 70122.0 from ACC89096603 at Gangetic Union Bank (TX0161703) and INR 105129.0 from ACC89096603 at Gangetic Union Bank (TX0161707)."
+  ],
+  [
+   "case_112",
+   "TX0161699",
+   "wrong_party",
+   [
+    "ACC51730566",
+    "ACC89096603"
+   ],
+   [
+    "ACC89096603",
+    "ACC63468588"
+   ],
+   "The focal account also received INR 95475.0 from ACC89096603 at Gangetic Union Bank (TX0161699) and INR 102132.0 from ACC89096603 at Gangetic Union Bank (TX0161701)."
+  ],
+  [
+   "case_112",
+   "TX0161701",
+   "wrong_party",
+   [
+    "ACC84810310",
+    "ACC89096603"
+   ],
+   [
+    "ACC89096603",
+    "ACC63468588"
+   ],
+   "The focal account also received INR 95475.0 from ACC89096603 at Gangetic Union Bank (TX0161699) and INR 102132.0 from ACC89096603 at Gangetic Union Bank (TX0161701)."
+  ],
+  [
+   "case_112",
+   "TX0146983",
+   "reversed",
+   [
+    "ACC63468588",
+    "ACC30681427"
+   ],
+   [
+    "ACC30681427",
+    "ACC63468588"
+   ],
+   "On 2025-07-21, the focal account received INR 9316.33 from ACC30681427 at Peninsular Mercantile Bank (TX0146983)."
+  ],
+  [
+   "case_112",
+   "TX0161705",
+   "wrong_party",
+   [
+    "ACC86525611",
+    "ACC89096603"
+   ],
+   [
+    "ACC89096603",
+    "ACC63468588"
+   ],
+   "On 2025-07-22, the focal account received INR 2076.67 from ACC98313595 at Peninsular Mercantile Bank (TX0158106) and INR 103566.0 from ACC89096603 at Gangetic Union Bank (TX0161705)."
+  ],
+  [
+   "case_106",
+   "TX0161629",
+   "wrong_party",
+   [
+    "ACC91039940",
+    "ACC61945904"
+   ],
+   [
+    "ACC62472380",
+    "ACC61945904"
+   ],
+   "Between September 5 and 6, 2025, the focal account sent a total of INR 112670.0 to ACC35428420 at Coromandel Savings Bank (TX0161620), INR 16616.46 to ACC69395372 at Peninsular Mercantile Bank (TX0002529), and INR 42803.0 to ACC61945904 at Peninsular Mercantile Bank (TX0161629), among other transactions."
+  ],
+  [
+   "case_106",
+   "TX0161633",
+   "wrong_party",
+   [
+    "ACC31014049",
+    "ACC61945904"
+   ],
+   [
+    "ACC62472380",
+    "ACC61945904"
+   ],
+   "On September 7, 2025, the focal account sent a total of INR 68884.0 to ACC61945904 at Peninsular Mercantile Bank (TX0161633)."
+  ],
+  [
+   "case_106",
+   "TX0161621",
+   "wrong_party",
+   [
+    "ACC35428420",
+    "ACC61945904"
+   ],
+   [
+    "ACC62472380",
+    "ACC61945904"
+   ],
+   "On September 8, 2025, the focal account sent a total of INR 12726.63 to ACC46549455 at Sunrise National Bank (TX0002598) and INR 111232.0 to ACC61945904 at Peninsular Mercantile Bank (TX0161621)."
+  ],
+  [
+   "case_107",
+   "TX0161643",
+   "wrong_party",
+   [
+    "ACC56868761",
+    "ACC58913231"
+   ],
+   [
+    "ACC55692955",
+    "ACC58913231"
+   ],
+   "On August 5, 2025, the focal account made transactions TX0130383 (INR 1,657.58) to ACC85947324 at Coromandel Savings Bank in Andhra Pradesh, and TX0161643 (INR 80,324) to ACC58913231 at Harbour Commercial Bank in Tamil Nadu."
+  ],
+  [
+   "case_107",
+   "TX0161645",
+   "wrong_party",
+   [
+    "ACC42196737",
+    "ACC58913231"
+   ],
+   [
+    "ACC55692955",
+    "ACC58913231"
+   ],
+   "On August 6, 2025, the focal account made transactions TX0161645 (INR 84,477) to ACC58913231 at Harbour Commercial Bank in Tamil Nadu, and TX0130382 (INR 1,901.35) to ACC73312369 at Vindhya Capital Bank in Madhya Pradesh."
+  ],
+  [
+   "case_111",
+   "TX0161687",
+   "wrong_party",
+   [
+    "ACC13610799",
+    "ACC36488020"
+   ],
+   [
+    "ACC59255543",
+    "ACC36488020"
+   ],
+   "The next day, ACC59255543 sent INR 42,998.0 to ACC36488020 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161687), INR 104,750.0 to ACC36488020 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161693), INR 40,329.0 to ACC36488020 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0161697), and INR 90,276.0 to ACC36488020 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161695)."
+  ],
+  [
+   "case_111",
+   "TX0161693",
+   "wrong_party",
+   [
+    "ACC99840815",
+    "ACC36488020"
+   ],
+   [
+    "ACC59255543",
+    "ACC36488020"
+   ],
+   "The next day, ACC59255543 sent INR 42,998.0 to ACC36488020 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161687), INR 104,750.0 to ACC36488020 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161693), INR 40,329.0 to ACC36488020 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0161697), and INR 90,276.0 to ACC36488020 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161695)."
+  ],
+  [
+   "case_111",
+   "TX0161697",
+   "wrong_party",
+   [
+    "ACC58550136",
+    "ACC36488020"
+   ],
+   [
+    "ACC59255543",
+    "ACC36488020"
+   ],
+   "The next day, ACC59255543 sent INR 42,998.0 to ACC36488020 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161687), INR 104,750.0 to ACC36488020 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161693), INR 40,329.0 to ACC36488020 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0161697), and INR 90,276.0 to ACC36488020 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161695)."
+  ],
+  [
+   "case_111",
+   "TX0161695",
+   "wrong_party",
+   [
+    "ACC76329160",
+    "ACC36488020"
+   ],
+   [
+    "ACC59255543",
+    "ACC36488020"
+   ],
+   "The next day, ACC59255543 sent INR 42,998.0 to ACC36488020 at Vindhya Capital Bank in the state of Madhya Pradesh, India (TX0161687), INR 104,750.0 to ACC36488020 at Harbour Commercial Bank in the state of Tamil Nadu, India (TX0161693), INR 40,329.0 to ACC36488020 at Peninsular Mercantile Bank in the state of Gujarat, India (TX0161697), and INR 90,276.0 to ACC36488020 at Kaveri Cooperative Bank in the state of Karnataka, India (TX0161695)."
+  ],
+  [
+   "case_092",
+   "TX0161435",
+   "wrong_party",
+   [
+    "ACC17075996",
+    "ACC61106476"
+   ],
+   [
+    "ACC48335695",
+    "ACC61106476"
+   ],
+   "The focal account also sent INR 106,873 to ACC61106476 at Aravalli Finance Bank (TX0161435), INR 110,385 to ACC61106476 at Coromandel Savings Bank (TX0161437), and INR 89,861 to ACC61106476 at Thar Exchange Bank (TX0161441)."
+  ],
+  [
+   "case_092",
+   "TX0161437",
+   "wrong_party",
+   [
+    "ACC62782427",
+    "ACC61106476"
+   ],
+   [
+    "ACC48335695",
+    "ACC61106476"
+   ],
+   "The focal account also sent INR 106,873 to ACC61106476 at Aravalli Finance Bank (TX0161435), INR 110,385 to ACC61106476 at Coromandel Savings Bank (TX0161437), and INR 89,861 to ACC61106476 at Thar Exchange Bank (TX0161441)."
+  ],
+  [
+   "case_092",
+   "TX0161441",
+   "wrong_party",
+   [
+    "ACC68710931",
+    "ACC61106476"
+   ],
+   [
+    "ACC48335695",
+    "ACC61106476"
+   ],
+   "The focal account also sent INR 106,873 to ACC61106476 at Aravalli Finance Bank (TX0161435), INR 110,385 to ACC61106476 at Coromandel Savings Bank (TX0161437), and INR 89,861 to ACC61106476 at Thar Exchange Bank (TX0161441)."
+  ],
+  [
+   "case_092",
+   "TX0016398",
+   "reversed",
+   [
+    "ACC48335695",
+    "ACC17068021"
+   ],
+   [
+    "ACC17068021",
+    "ACC48335695"
+   ],
+   "On 2025-07-25, the focal account received INR 998.84 from ACC78953226 at Deccan Trust Bank (TX0126607), INR 2,056.65 from ACC17068021 at Thar Exchange Bank (TX0016398), and INR 47,771.1 from ACC48025131 at Thar Exchange Bank (TX0048654)."
+  ],
+  [
+   "case_092",
+   "TX0161443",
+   "wrong_party",
+   [
+    "ACC35915469",
+    "ACC61106476"
+   ],
+   [
+    "ACC48335695",
+    "ACC61106476"
+   ],
+   "The focal account also sent INR 50,997 to ACC61106476 at Thar Exchange Bank (TX0161443)."
+  ],
+  [
+   "case_099",
+   "TX0161532",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC70802569"
+   ],
+   [
+    "ACC70802569",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161528",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC19499911"
+   ],
+   [
+    "ACC19499911",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161534",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC64728187"
+   ],
+   [
+    "ACC64728187",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161530",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC12735148"
+   ],
+   [
+    "ACC12735148",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161536",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC58636969"
+   ],
+   [
+    "ACC58636969",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161526",
+   "reversed",
+   [
+    "ACC91488501",
+    "ACC17423410"
+   ],
+   [
+    "ACC17423410",
+    "ACC91488501"
+   ],
+   "On August 19, 2025, the focal account received a series of transactions from various accounts, including TX0062410 from ACC59211964 (Harbour Commercial Bank, Tamil Nadu) for INR 3593.15, TX0161532 from ACC70802569 (Sagarmala Trade Bank, West Bengal) for INR 83966.0, TX0161528 from ACC19499911 (Harbour Commercial Bank, Tamil Nadu) for INR 55068.0, TX0161534 from ACC64728187 (Harbour Commercial Bank, Tamil Nadu) for INR 61092.0, TX0161530 from ACC12735148 (Vindhya Capital Bank, Madhya Pradesh) for INR 89166.0, TX0161536 from ACC58636969 (Kaveri Cooperative Bank, Karnataka) for INR 46689.0, and TX0161526 from ACC17423410 (Aravalli Finance Bank, Rajasthan) for INR 113220.0."
+  ],
+  [
+   "case_099",
+   "TX0161533",
+   "wrong_party",
+   [
+    "ACC70802569",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161527",
+   "wrong_party",
+   [
+    "ACC17423410",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161529",
+   "wrong_party",
+   [
+    "ACC19499911",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161531",
+   "wrong_party",
+   [
+    "ACC12735148",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161535",
+   "wrong_party",
+   [
+    "ACC64728187",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161537",
+   "wrong_party",
+   [
+    "ACC58636969",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_099",
+   "TX0161525",
+   "wrong_party",
+   [
+    "ACC59439495",
+    "ACC81242545"
+   ],
+   [
+    "ACC91488501",
+    "ACC81242545"
+   ],
+   "The focal account then sent a series of transactions to various accounts, including TX0161524 to ACC59439495 (Harbour Commercial Bank, Tamil Nadu) for INR 68291.0, TX0161533 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 80402.0, TX0050222 to ACC55073429 (Harbour Commercial Bank, Tamil Nadu) for INR 646.55, TX0161527 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 108305.0, TX0050243 to ACC55868184 (Peninsular Mercantile Bank, Gujarat) for INR 422.33, TX0161529 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 53280.0, TX0161531 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 88087.0, TX0050212 to ACC68619243 (Thar Exchange Bank, Rajasthan) for INR 7236.28, TX0161535 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 60150.0, TX0161537 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 45696.0, and TX0161525 to ACC81242545 (Kaveri Cooperative Bank, Karnataka) for INR 66562.0."
+  ],
+  [
+   "case_093",
+   "TX0161458",
+   "reversed",
+   [
+    "ACC71371726",
+    "ACC96908676"
+   ],
+   [
+    "ACC96908676",
+    "ACC71371726"
+   ],
+   "On 2025-08-07, the focal account received INR 47,206 from ACC96908676 (TX0161458) and INR 102,540 from ACC96943314 (TX0161454)."
+  ],
+  [
+   "case_093",
+   "TX0161454",
+   "reversed",
+   [
+    "ACC71371726",
+    "ACC96943314"
+   ],
+   [
+    "ACC96943314",
+    "ACC71371726"
+   ],
+   "On 2025-08-07, the focal account received INR 47,206 from ACC96908676 (TX0161458) and INR 102,540 from ACC96943314 (TX0161454)."
+  ],
+  [
+   "case_093",
+   "TX0077785",
+   "reversed",
+   [
+    "ACC89084215",
+    "ACC71371726"
+   ],
+   [
+    "ACC71371726",
+    "ACC89084215"
+   ],
+   "The focal account then sent INR 74,498.46 to ACC89084215 (TX0077785), INR 95,843 to ACC11834385 (TX0161444), INR 68,915 to ACC16480894 (TX0161450), and INR 75,591 to ACC10287458 (TX0161448)."
+  ],
+  [
+   "case_093",
+   "TX0136945",
+   "reversed",
+   [
+    "ACC26374478",
+    "ACC71371726"
+   ],
+   [
+    "ACC71371726",
+    "ACC26374478"
+   ],
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_093",
+   "TX0161447",
+   "wrong_party",
+   [
+    "ACC96638318",
+    "ACC19836652"
+   ],
+   [
+    "ACC71371726",
+    "ACC96638318"
+   ],
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_093",
+   "TX0161457",
+   "wrong_party",
+   [
+    "ACC11527375",
+    "ACC19836652"
+   ],
+   [
+    "ACC71371726",
+    "ACC11527375"
+   ],
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_093",
+   "TX0161445",
+   "wrong_party",
+   [
+    "ACC11834385",
+    "ACC19836652"
+   ],
+   [
+    "ACC71371726",
+    "ACC11834385"
+   ],
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_093",
+   "TX0161453",
+   "wrong_party",
+   [
+    "ACC98648413",
+    "ACC19836652"
+   ],
+   [
+    "ACC71371726",
+    "ACC98648413"
+   ],
+   "On 2025-08-10, the focal account sent INR 72,246.72 to ACC26374478 (TX0136945), INR 51,025 to ACC96638318 (TX0161447), INR 73,742 to ACC11527375 (TX0161457), INR 94,780 to ACC11834385 (TX0161445), and INR 115,729 to ACC98648413 (TX0161453)."
+  ],
+  [
+   "case_119",
+   "TX0161790",
+   "reversed",
+   [
+    "ACC11913291",
+    "ACC90241650"
+   ],
+   [
+    "ACC90241650",
+    "ACC11913291"
+   ],
+   "On 2025-07-09, the account received INR 56644.0 from ACC90241650 (TX0161790), INR 98664.0 from ACC95537118 (TX0161796), and INR 74261.0 from ACC63536544 (TX0161794)."
+  ],
+  [
+   "case_119",
+   "TX0161796",
+   "reversed",
+   [
+    "ACC11913291",
+    "ACC95537118"
+   ],
+   [
+    "ACC95537118",
+    "ACC11913291"
+   ],
+   "On 2025-07-09, the account received INR 56644.0 from ACC90241650 (TX0161790), INR 98664.0 from ACC95537118 (TX0161796), and INR 74261.0 from ACC63536544 (TX0161794)."
+  ],
+  [
+   "case_119",
+   "TX0161794",
+   "reversed",
+   [
+    "ACC11913291",
+    "ACC63536544"
+   ],
+   [
+    "ACC63536544",
+    "ACC11913291"
+   ],
+   "On 2025-07-09, the account received INR 56644.0 from ACC90241650 (TX0161790), INR 98664.0 from ACC95537118 (TX0161796), and INR 74261.0 from ACC63536544 (TX0161794)."
+  ],
+  [
+   "case_119",
+   "TX0161795",
+   "wrong_party",
+   [
+    "ACC63536544",
+    "ACC62176436"
+   ],
+   [
+    "ACC11913291",
+    "ACC62176436"
+   ],
+   "The account then sent INR 71163.0 to ACC62176436 (TX0161795), INR 59574.0 to ACC63140976 (TX0161800), and INR 53821.0 to ACC94083747 (TX0161798)."
+  ],
+  [
+   "case_119",
+   "TX0161792",
+   "reversed",
+   [
+    "ACC11913291",
+    "ACC71666730"
+   ],
+   [
+    "ACC71666730",
+    "ACC11913291"
+   ],
+   "On 2025-07-10, the account received INR 1156.36 from ACC88353068 (TX0092630), INR 56869.99 from ACC36958014 (TX0089585), and INR 52696.0 from ACC71666730 (TX0161792)."
+  ],
+  [
+   "case_119",
+   "TX0011585",
+   "reversed",
+   [
+    "ACC11913291",
+    "ACC16852253"
+   ],
+   [
+    "ACC16852253",
+    "ACC11913291"
+   ],
+   "On 2025-07-12, the account received INR 12813.55 from ACC16852253 (TX0011585) and INR 1217.53 from ACC75700928 (TX0069671)."
+  ],
+  [
+   "case_118",
+   "TX0065109",
+   "reversed",
+   [
+    "ACC97413563",
+    "ACC49430772"
+   ],
+   [
+    "ACC49430772",
+    "ACC97413563"
+   ],
+   "On August 24, 2025, the focal account sent a total of INR 1,044,111.0 to multiple accounts, including INR 454,860.22 to ACC97413563 via NEFT (TX0065109), INR 398,700.0 to ACC70169425 via IMPS (TX0161781), and INR 101,343.0 to ACC70169425 via IMPS (TX0161777)."
+  ],
+  [
+   "case_118",
+   "TX0161781",
+   "wrong_party",
+   [
+    "ACC73881448",
+    "ACC70169425"
+   ],
+   [
+    "ACC49430772",
+    "ACC70169425"
+   ],
+   "On August 24, 2025, the focal account sent a total of INR 1,044,111.0 to multiple accounts, including INR 454,860.22 to ACC97413563 via NEFT (TX0065109), INR 398,700.0 to ACC70169425 via IMPS (TX0161781), and INR 101,343.0 to ACC70169425 via IMPS (TX0161777)."
+  ],
+  [
+   "case_118",
+   "TX0161777",
+   "wrong_party",
+   [
+    "ACC98921448",
+    "ACC70169425"
+   ],
+   [
+    "ACC49430772",
+    "ACC70169425"
+   ],
+   "On August 24, 2025, the focal account sent a total of INR 1,044,111.0 to multiple accounts, including INR 454,860.22 to ACC97413563 via NEFT (TX0065109), INR 398,700.0 to ACC70169425 via IMPS (TX0161781), and INR 101,343.0 to ACC70169425 via IMPS (TX0161777)."
+  ],
+  [
+   "case_118",
+   "TX0161779",
+   "wrong_party",
+   [
+    "ACC91767082",
+    "ACC70169425"
+   ],
+   [
+    "ACC49430772",
+    "ACC70169425"
+   ],
+   "On August 25, 2025, the focal account sent a total of INR 2,444,111.0 to multiple accounts, including INR 207,300.47 to ACC26093192 via NEFT (TX0024233), INR 77,786.0 to ACC70169425 via NEFT (TX0161779), and INR 974,620.0 to ACC70169425 via IMPS (TX0161787)."
+  ],
+  [
+   "case_118",
+   "TX0161787",
+   "wrong_party",
+   [
+    "ACC78580291",
+    "ACC70169425"
+   ],
+   [
+    "ACC49430772",
+    "ACC70169425"
+   ],
+   "On August 25, 2025, the focal account sent a total of INR 2,444,111.0 to multiple accounts, including INR 207,300.47 to ACC26093192 via NEFT (TX0024233), INR 77,786.0 to ACC70169425 via NEFT (TX0161779), and INR 974,620.0 to ACC70169425 via IMPS (TX0161787)."
+  ],
+  [
+   "case_109",
+   "TX0161671",
+   "wrong_party",
+   [
+    "ACC47354277",
+    "ACC23702986"
+   ],
+   [
+    "ACC36164598",
+    "ACC23702986"
+   ],
+   "On August 9, 2025, the focal account made three transactions: TX0161664 (INR 111,769) to ACC78022712, TX0161671 (INR 67,250) to ACC23702986, and TX0161673 (INR 86,308) to ACC23702986."
+  ],
+  [
+   "case_109",
+   "TX0161673",
+   "wrong_party",
+   [
+    "ACC99318208",
+    "ACC23702986"
+   ],
+   [
+    "ACC36164598",
+    "ACC23702986"
+   ],
+   "On August 9, 2025, the focal account made three transactions: TX0161664 (INR 111,769) to ACC78022712, TX0161671 (INR 67,250) to ACC23702986, and TX0161673 (INR 86,308) to ACC23702986."
+  ],
+  [
+   "case_109",
+   "TX0161675",
+   "wrong_party",
+   [
+    "ACC92923682",
+    "ACC23702986"
+   ],
+   [
+    "ACC36164598",
+    "ACC23702986"
+   ],
+   "On August 10, 2025, the focal account made two transactions: TX0022676 (INR 8,660.41) to ACC81558466 and TX0161675 (INR 63,172) to ACC23702986."
+  ],
+  [
+   "case_109",
+   "TX0161669",
+   "wrong_party",
+   [
+    "ACC39850672",
+    "ACC23702986"
+   ],
+   [
+    "ACC36164598",
+    "ACC23702986"
+   ],
+   "On August 11, 2025, the focal account made two transactions: TX0103004 (INR 3,315.80) from ACC28775038 and TX0161669 (INR 66,309) to ACC23702986."
+  ],
+  [
+   "case_109",
+   "TX0161665",
+   "wrong_party",
+   [
+    "ACC78022712",
+    "ACC23702986"
+   ],
+   [
+    "ACC36164598",
+    "ACC23702986"
+   ],
+   "On August 12, 2025, the focal account made one transaction: TX0161665 (INR 108,954) to ACC23702986."
+  ],
+  [
+   "case_114",
+   "TX0161728",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC99038205"
+   ],
+   [
+    "ACC99038205",
+    "ACC72365992"
+   ],
+   "On 2025-07-28, the focal account received a large transaction of INR 54,264.0 from ACC99038205 (TX0161728), followed by another large transaction of INR 71,919.0 from ACC41899367 (TX0161734)."
+  ],
+  [
+   "case_114",
+   "TX0161734",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC41899367"
+   ],
+   [
+    "ACC41899367",
+    "ACC72365992"
+   ],
+   "On 2025-07-28, the focal account received a large transaction of INR 54,264.0 from ACC99038205 (TX0161728), followed by another large transaction of INR 71,919.0 from ACC41899367 (TX0161734)."
+  ],
+  [
+   "case_114",
+   "TX0161730",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC67153725"
+   ],
+   [
+    "ACC67153725",
+    "ACC72365992"
+   ],
+   "On the same day, the focal account also received transactions of INR 90,336.4 from ACC66658153 (TX0057611), INR 51,091.0 from ACC67153725 (TX0161730), INR 51,143.0 from ACC93208009 (TX0161722), and INR 76,001.0 from ACC15723892 (TX0161726)."
+  ],
+  [
+   "case_114",
+   "TX0161722",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC93208009"
+   ],
+   [
+    "ACC93208009",
+    "ACC72365992"
+   ],
+   "On the same day, the focal account also received transactions of INR 90,336.4 from ACC66658153 (TX0057611), INR 51,091.0 from ACC67153725 (TX0161730), INR 51,143.0 from ACC93208009 (TX0161722), and INR 76,001.0 from ACC15723892 (TX0161726)."
+  ],
+  [
+   "case_114",
+   "TX0161726",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC15723892"
+   ],
+   [
+    "ACC15723892",
+    "ACC72365992"
+   ],
+   "On the same day, the focal account also received transactions of INR 90,336.4 from ACC66658153 (TX0057611), INR 51,091.0 from ACC67153725 (TX0161730), INR 51,143.0 from ACC93208009 (TX0161722), and INR 76,001.0 from ACC15723892 (TX0161726)."
+  ],
+  [
+   "case_114",
+   "TX0161732",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC54696501"
+   ],
+   [
+    "ACC54696501",
+    "ACC72365992"
+   ],
+   "On 2025-07-29, the focal account received transactions of INR 90,028.0 from ACC54696501 (TX0161732), INR 42,315.0 from ACC95442367 (TX0161724), and INR 63,942.0 from ACC21406348 (TX0161720)."
+  ],
+  [
+   "case_114",
+   "TX0161724",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC95442367"
+   ],
+   [
+    "ACC95442367",
+    "ACC72365992"
+   ],
+   "On 2025-07-29, the focal account received transactions of INR 90,028.0 from ACC54696501 (TX0161732), INR 42,315.0 from ACC95442367 (TX0161724), and INR 63,942.0 from ACC21406348 (TX0161720)."
+  ],
+  [
+   "case_114",
+   "TX0161720",
+   "reversed",
+   [
+    "ACC72365992",
+    "ACC21406348"
+   ],
+   [
+    "ACC21406348",
+    "ACC72365992"
+   ],
+   "On 2025-07-29, the focal account received transactions of INR 90,028.0 from ACC54696501 (TX0161732), INR 42,315.0 from ACC95442367 (TX0161724), and INR 63,942.0 from ACC21406348 (TX0161720)."
+  ],
+  [
+   "case_114",
+   "TX0161723",
+   "wrong_party",
+   [
+    "ACC93208009",
+    "ACC98358257"
+   ],
+   [
+    "ACC93208009",
+    "ACC72365992"
+   ],
+   "On 2025-07-31, the focal account received transactions of INR 49,820.0 from ACC93208009 (TX0161723), INR 49,926.0 from ACC67153725 (TX0161731), INR 73,591.0 from ACC15723892 (TX0161727), and INR 52,425.0 from ACC99038205 (TX0161729)."
+  ],
+  [
+   "case_114",
+   "TX0161731",
+   "wrong_party",
+   [
+    "ACC67153725",
+    "ACC98358257"
+   ],
+   [
+    "ACC67153725",
+    "ACC72365992"
+   ],
+   "On 2025-07-31, the focal account received transactions of INR 49,820.0 from ACC93208009 (TX0161723), INR 49,926.0 from ACC67153725 (TX0161731), INR 73,591.0 from ACC15723892 (TX0161727), and INR 52,425.0 from ACC99038205 (TX0161729)."
+  ],
+  [
+   "case_114",
+   "TX0161727",
+   "wrong_party",
+   [
+    "ACC15723892",
+    "ACC98358257"
+   ],
+   [
+    "ACC15723892",
+    "ACC72365992"
+   ],
+   "On 2025-07-31, the focal account received transactions of INR 49,820.0 from ACC93208009 (TX0161723), INR 49,926.0 from ACC67153725 (TX0161731), INR 73,591.0 from ACC15723892 (TX0161727), and INR 52,425.0 from ACC99038205 (TX0161729)."
+  ],
+  [
+   "case_114",
+   "TX0161729",
+   "wrong_party",
+   [
+    "ACC99038205",
+    "ACC98358257"
+   ],
+   [
+    "ACC99038205",
+    "ACC72365992"
+   ],
+   "On 2025-07-31, the focal account received transactions of INR 49,820.0 from ACC93208009 (TX0161723), INR 49,926.0 from ACC67153725 (TX0161731), INR 73,591.0 from ACC15723892 (TX0161727), and INR 52,425.0 from ACC99038205 (TX0161729)."
+  ],
+  [
+   "case_114",
+   "TX0161733",
+   "wrong_party",
+   [
+    "ACC54696501",
+    "ACC98358257"
+   ],
+   [
+    "ACC54696501",
+    "ACC72365992"
+   ],
+   "On 2025-08-01, the focal account received transactions of INR 86,993.0 from ACC54696501 (TX0161733) and INR 40,283.0 from ACC95442367 (TX0161725)."
+  ],
+  [
+   "case_114",
+   "TX0161725",
+   "wrong_party",
+   [
+    "ACC95442367",
+    "ACC98358257"
+   ],
+   [
+    "ACC95442367",
+    "ACC72365992"
+   ],
+   "On 2025-08-01, the focal account received transactions of INR 86,993.0 from ACC54696501 (TX0161733) and INR 40,283.0 from ACC95442367 (TX0161725)."
+  ],
+  [
+   "case_097",
+   "TX0161502",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC71402466"
+   ],
+   [
+    "ACC71402466",
+    "ACC46770920"
+   ],
+   "On September 6, 2025, the focal account received INR 107,092 from ACC71402466 at Kaveri Cooperative Bank (TX0161502)."
+  ],
+  [
+   "case_097",
+   "TX0161496",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC46702411"
+   ],
+   [
+    "ACC46702411",
+    null
+   ],
+   "The same day, it received INR 58,363 from ACC46702411 at Gangetic Union Bank (TX0161496), INR 85,234 from ACC52970559 at Deccan Trust Bank (TX0161498), and INR 45,384 from ACC63908064 at Peninsular Mercantile Bank (TX0161500)."
+  ],
+  [
+   "case_097",
+   "TX0161498",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC52970559"
+   ],
+   [
+    "ACC52970559",
+    null
+   ],
+   "The same day, it received INR 58,363 from ACC46702411 at Gangetic Union Bank (TX0161496), INR 85,234 from ACC52970559 at Deccan Trust Bank (TX0161498), and INR 45,384 from ACC63908064 at Peninsular Mercantile Bank (TX0161500)."
+  ],
+  [
+   "case_097",
+   "TX0161500",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC63908064"
+   ],
+   [
+    "ACC63908064",
+    null
+   ],
+   "The same day, it received INR 58,363 from ACC46702411 at Gangetic Union Bank (TX0161496), INR 85,234 from ACC52970559 at Deccan Trust Bank (TX0161498), and INR 45,384 from ACC63908064 at Peninsular Mercantile Bank (TX0161500)."
+  ],
+  [
+   "case_097",
+   "TX0161497",
+   "wrong_party",
+   [
+    "ACC46702411",
+    "ACC77609935"
+   ],
+   [
+    "ACC46770920",
+    "ACC77609935"
+   ],
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0154283",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC47925359"
+   ],
+   [
+    "ACC47925359",
+    "ACC46770920"
+   ],
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0161504",
+   "reversed",
+   [
+    "ACC46770920",
+    "ACC26547593"
+   ],
+   [
+    "ACC26547593",
+    "ACC46770920"
+   ],
+   "On September 7, 2025, the focal account sent INR 57,998 to ACC77609935 at Sunrise National Bank (TX0161497), and received INR 48,124 from ACC40771019 at Harbour Commercial Bank (TX0097345), INR 22,752 from ACC47925359 at Harbour Commercial Bank (TX0154283), and INR 90,750 from ACC26547593 at Peninsular Mercantile Bank (TX0161504)."
+  ],
+  [
+   "case_097",
+   "TX0161499",
+   "wrong_party",
+   [
+    "ACC52970559",
+    "ACC77609935"
+   ],
+   [
+    "ACC52970559",
+    "ACC46770920"
+   ],
+   "On September 8, 2025, the focal account received INR 26,862 from ACC68427783 at Peninsular Mercantile Bank (TX0099210), and INR 83,400 from ACC52970559 at Deccan Trust Bank (TX0161499)."
+  ],
+  [
+   "case_097",
+   "TX0161503",
+   "wrong_party",
+   [
+    "ACC71402466",
+    "ACC77609935"
+   ],
+   [
+    "ACC71402466",
+    "ACC46770920"
+   ],
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0161501",
+   "wrong_party",
+   [
+    "ACC63908064",
+    "ACC77609935"
+   ],
+   [
+    "ACC63908064",
+    "ACC46770920"
+   ],
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0161507",
+   "wrong_party",
+   [
+    "ACC82889867",
+    "ACC77609935"
+   ],
+   [
+    "ACC82889867",
+    "ACC46770920"
+   ],
+   "On September 9, 2025, the focal account received INR 4,331 from ACC92979880 at Thar Exchange Bank (TX0097883), INR 105,004 from ACC71402466 at Kaveri Cooperative Bank (TX0161503), INR 4,656 from ACC31717938 at Sunrise National Bank (TX0035037), INR 1,095 from ACC83010727 at Sunrise National Bank (TX0113690), INR 43,226 from ACC63908064 at Peninsular Mercantile Bank (TX0161501), and INR 49,664 from ACC82889867 at Sunrise National Bank (TX0161507)."
+  ],
+  [
+   "case_097",
+   "TX0161505",
+   "wrong_party",
+   [
+    "ACC26547593",
+    "ACC77609935"
+   ],
+   [
+    "ACC26547593",
+    "ACC46770920"
+   ],
+   "On September 10, 2025, the focal account received INR 12,674 from ACC34283220 at Deccan Trust Bank (TX0137666), and INR 86,531 from ACC26547593 at Peninsular Mercantile Bank (TX0161505)."
+  ],
+  [
+   "case_116",
+   "TX0161748",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC63800388"
+   ],
+   [
+    "ACC63800388",
+    "ACC18336964"
+   ],
+   "On 2025-09-02, the focal account received INR 65,606 from ACC63800388 at Harbour Commercial Bank (TX0161748)."
+  ],
+  [
+   "case_116",
+   "TX0161752",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC90243203"
+   ],
+   [
+    "ACC90243203",
+    null
+   ],
+   "On the same day, it received INR 43,262 from ACC90243203 at Harbour Commercial Bank (TX0161752)."
+  ],
+  [
+   "case_116",
+   "TX0161754",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC85306979"
+   ],
+   [
+    "ACC85306979",
+    "ACC18336964"
+   ],
+   "On 2025-09-03, the focal account received INR 41,546.33 from ACC52723271 at Peninsular Mercantile Bank (TX0148853), INR 74,151 from ACC85306979 at Aravalli Finance Bank (TX0161754), INR 55,913 from ACC61081710 at Harbour Commercial Bank (TX0161760), INR 48,682 from ACC80085646 at Sunrise National Bank (TX0161758), and INR 108,954 from ACC58275209 at Peninsular Mercantile Bank (TX0161756)."
+  ],
+  [
+   "case_116",
+   "TX0161760",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC61081710"
+   ],
+   [
+    "ACC61081710",
+    "ACC18336964"
+   ],
+   "On 2025-09-03, the focal account received INR 41,546.33 from ACC52723271 at Peninsular Mercantile Bank (TX0148853), INR 74,151 from ACC85306979 at Aravalli Finance Bank (TX0161754), INR 55,913 from ACC61081710 at Harbour Commercial Bank (TX0161760), INR 48,682 from ACC80085646 at Sunrise National Bank (TX0161758), and INR 108,954 from ACC58275209 at Peninsular Mercantile Bank (TX0161756)."
+  ],
+  [
+   "case_116",
+   "TX0161758",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC80085646"
+   ],
+   [
+    "ACC80085646",
+    "ACC18336964"
+   ],
+   "On 2025-09-03, the focal account received INR 41,546.33 from ACC52723271 at Peninsular Mercantile Bank (TX0148853), INR 74,151 from ACC85306979 at Aravalli Finance Bank (TX0161754), INR 55,913 from ACC61081710 at Harbour Commercial Bank (TX0161760), INR 48,682 from ACC80085646 at Sunrise National Bank (TX0161758), and INR 108,954 from ACC58275209 at Peninsular Mercantile Bank (TX0161756)."
+  ],
+  [
+   "case_116",
+   "TX0161756",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC58275209"
+   ],
+   [
+    "ACC58275209",
+    "ACC18336964"
+   ],
+   "On 2025-09-03, the focal account received INR 41,546.33 from ACC52723271 at Peninsular Mercantile Bank (TX0148853), INR 74,151 from ACC85306979 at Aravalli Finance Bank (TX0161754), INR 55,913 from ACC61081710 at Harbour Commercial Bank (TX0161760), INR 48,682 from ACC80085646 at Sunrise National Bank (TX0161758), and INR 108,954 from ACC58275209 at Peninsular Mercantile Bank (TX0161756)."
+  ],
+  [
+   "case_116",
+   "TX0161753",
+   "wrong_party",
+   [
+    "ACC90243203",
+    "ACC69394356"
+   ],
+   [
+    "ACC90243203",
+    "ACC18336964"
+   ],
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0161755",
+   "wrong_party",
+   [
+    "ACC85306979",
+    "ACC69394356"
+   ],
+   [
+    "ACC85306979",
+    "ACC18336964"
+   ],
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0161759",
+   "wrong_party",
+   [
+    "ACC80085646",
+    "ACC69394356"
+   ],
+   [
+    "ACC80085646",
+    "ACC18336964"
+   ],
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0161761",
+   "wrong_party",
+   [
+    "ACC61081710",
+    "ACC69394356"
+   ],
+   [
+    "ACC61081710",
+    "ACC18336964"
+   ],
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0161757",
+   "wrong_party",
+   [
+    "ACC58275209",
+    "ACC69394356"
+   ],
+   [
+    "ACC58275209",
+    "ACC18336964"
+   ],
+   "On 2025-09-04, the focal account received INR 31,167.41 from ACC82903368 at Aravalli Finance Bank (TX0004636), INR 41,208 from ACC90243203 at Harbour Commercial Bank (TX0161753), INR 72,488 from ACC85306979 at Aravalli Finance Bank (TX0161755), INR 48,122 from ACC80085646 at Sunrise National Bank (TX0161759), INR 53,261 from ACC61081710 at Harbour Commercial Bank (TX0161761), and INR 104,464 from ACC58275209 at Peninsular Mercantile Bank (TX0161757)."
+  ],
+  [
+   "case_116",
+   "TX0161749",
+   "wrong_party",
+   [
+    "ACC63800388",
+    "ACC69394356"
+   ],
+   [
+    "ACC63800388",
+    "ACC18336964"
+   ],
+   "On 2025-09-05, the focal account received INR 65,344 from ACC63800388 at Harbour Commercial Bank (TX0161749)."
+  ],
+  [
+   "case_116",
+   "TX0063716",
+   "reversed",
+   [
+    "ACC18336964",
+    "ACC98118217"
+   ],
+   [
+    "ACC98118217",
+    null
+   ],
+   "On 2025-09-06, it received INR 9,732.23 from ACC98118217 at Lotus Federal Bank (TX0063716)."
+  ],
+  [
+   "case_115",
+   "TX0161741",
+   "wrong_party",
+   [
+    "ACC53092670",
+    "ACC28758643"
+   ],
+   [
+    "ACC15316574",
+    "ACC28758643"
+   ],
+   "On August 20, 2025, the focal account sent INR 59,596 to ACC28758643 at Gangetic Union Bank (TX0161741) and INR 117,775 to ACC28758643 at Deccan Trust Bank (TX0161743)."
+  ],
+  [
+   "case_115",
+   "TX0161743",
+   "wrong_party",
+   [
+    "ACC75544334",
+    "ACC28758643"
+   ],
+   [
+    "ACC15316574",
+    "ACC28758643"
+   ],
+   "On August 20, 2025, the focal account sent INR 59,596 to ACC28758643 at Gangetic Union Bank (TX0161741) and INR 117,775 to ACC28758643 at Deccan Trust Bank (TX0161743)."
+  ],
+  [
+   "case_115",
+   "TX0161739",
+   "wrong_party",
+   [
+    "ACC37466822",
+    "ACC28758643"
+   ],
+   [
+    "ACC15316574",
+    "ACC28758643"
+   ],
+   "On August 20, 2025, the focal account also sent INR 49,742 to ACC28758643 at Gangetic Union Bank (TX0161739)."
+  ],
+  [
+   "case_115",
+   "TX0161745",
+   "wrong_party",
+   [
+    "ACC25716331",
+    "ACC28758643"
+   ],
+   [
+    "ACC15316574",
+    "ACC28758643"
+   ],
+   "On August 21, 2025, the focal account sent INR 110,318 to ACC28758643 at Gangetic Union Bank (TX0161745) and INR 78,316 to ACC28758643 at Gangetic Union Bank (TX0161747)."
+  ],
+  [
+   "case_115",
+   "TX0161747",
+   "wrong_party",
+   [
+    "ACC14503813",
+    "ACC28758643"
+   ],
+   [
+    "ACC15316574",
+    "ACC28758643"
+   ],
+   "On August 21, 2025, the focal account sent INR 110,318 to ACC28758643 at Gangetic Union Bank (TX0161745) and INR 78,316 to ACC28758643 at Gangetic Union Bank (TX0161747)."
+  ],
+  [
+   "case_095",
+   "TX0161474",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC95379331"
+   ],
+   [
+    "ACC95379331",
+    "ACC18141783"
+   ],
+   "On 2025-08-07, ACC18141783 received 49324.0 INR from ACC95379331 at Sunrise National Bank (TX0161474), 42331.0 INR from ACC14578378 at Coromandel Savings Bank (TX0161478), 96127.0 INR from ACC75615868 at Peninsular Mercantile Bank (TX0161476), and 119942.0 INR from ACC96882907 at Gangetic Union Bank (TX0161472)."
+  ],
+  [
+   "case_095",
+   "TX0161478",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC14578378"
+   ],
+   [
+    "ACC14578378",
+    "ACC18141783"
+   ],
+   "On 2025-08-07, ACC18141783 received 49324.0 INR from ACC95379331 at Sunrise National Bank (TX0161474), 42331.0 INR from ACC14578378 at Coromandel Savings Bank (TX0161478), 96127.0 INR from ACC75615868 at Peninsular Mercantile Bank (TX0161476), and 119942.0 INR from ACC96882907 at Gangetic Union Bank (TX0161472)."
+  ],
+  [
+   "case_095",
+   "TX0161476",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC75615868"
+   ],
+   [
+    "ACC75615868",
+    "ACC18141783"
+   ],
+   "On 2025-08-07, ACC18141783 received 49324.0 INR from ACC95379331 at Sunrise National Bank (TX0161474), 42331.0 INR from ACC14578378 at Coromandel Savings Bank (TX0161478), 96127.0 INR from ACC75615868 at Peninsular Mercantile Bank (TX0161476), and 119942.0 INR from ACC96882907 at Gangetic Union Bank (TX0161472)."
+  ],
+  [
+   "case_095",
+   "TX0161472",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC96882907"
+   ],
+   [
+    "ACC96882907",
+    "ACC18141783"
+   ],
+   "On 2025-08-07, ACC18141783 received 49324.0 INR from ACC95379331 at Sunrise National Bank (TX0161474), 42331.0 INR from ACC14578378 at Coromandel Savings Bank (TX0161478), 96127.0 INR from ACC75615868 at Peninsular Mercantile Bank (TX0161476), and 119942.0 INR from ACC96882907 at Gangetic Union Bank (TX0161472)."
+  ],
+  [
+   "case_095",
+   "TX0161482",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC35607353"
+   ],
+   [
+    "ACC35607353",
+    "ACC18141783"
+   ],
+   "On 2025-08-08, ACC18141783 received 98806.0 INR from ACC35607353 at Harbour Commercial Bank (TX0161482) and 75023.0 INR from ACC59087202 at Sunrise National Bank (TX0161480)."
+  ],
+  [
+   "case_095",
+   "TX0161480",
+   "reversed",
+   [
+    "ACC18141783",
+    "ACC59087202"
+   ],
+   [
+    "ACC59087202",
+    "ACC18141783"
+   ],
+   "On 2025-08-08, ACC18141783 received 98806.0 INR from ACC35607353 at Harbour Commercial Bank (TX0161482) and 75023.0 INR from ACC59087202 at Sunrise National Bank (TX0161480)."
+  ],
+  [
+   "case_095",
+   "TX0161479",
+   "wrong_party",
+   [
+    "ACC14578378",
+    "ACC21378775"
+   ],
+   [
+    "ACC14578378",
+    "ACC18141783"
+   ],
+   "On 2025-08-09, ACC18141783 received 41549.0 INR from ACC14578378 (TX0161479) and 15386.69 INR from ACC54511388 at Harbour Commercial Bank (TX0145868)."
+  ],
+  [
+   "case_095",
+   "TX0161483",
+   "wrong_party",
+   [
+    "ACC35607353",
+    "ACC21378775"
+   ],
+   [
+    "ACC35607353",
+    "ACC18141783"
+   ],
+   "On 2025-08-10, ACC18141783 received 97424.0 INR from ACC35607353 (TX0161483)."
+  ]
+ ],
+ "identifier_mismatches": [
+  [
+   "case_002",
+   "Peninsula Mercantile Bank"
+  ],
+  [
+   "case_117",
+   "TX0153655"
+  ]
+ ],
+ "narrative_words": {
+  "mean": 262.76666666666665,
+  "min": 107,
+  "max": 510,
+  "below_150": 1,
+  "above_400": 5
+ }
+}

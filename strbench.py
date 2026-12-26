@@ -640,6 +640,20 @@ def extract_rule(narrative):
 # Deterministic matcher + metrics
 # ----------------------------------------------------------------------------
 
+# The arm-G scores of July 2026 were produced by a matcher with two defects:
+#   1. a supported REL claim was not credited to its transaction (the source account
+#      was read as the transaction id), which lowered evidence recall;
+#   2. a total of zero over zero transactions counted as supported.
+# Both are corrected below. Set AS_RUN = True to reproduce those scores exactly.
+# System T and the error-injection results are identical under both settings.
+AS_RUN = False
+
+
+def _tx_of(c):
+    """Transaction id carried by a claim tuple; REL is (REL, src, dst, tx)."""
+    return c[3] if c[0] == "REL" and not AS_RUN else c[1]
+
+
 CODE_OF = {"ENTITY": "H1", "INST": "H1", "VALUE": "H2", "AGG_TXAMT": "H2",
            "AGG_TOTAL_IN": "H2", "AGG_TOTAL_OUT": "H2", "CHANNEL": "H2",
            "TEMPORAL": "H3", "WINDOW": "H3", "ORDER": "H3", "REL": "H4"}
@@ -649,8 +663,8 @@ def match_case(claims, sercase, mode="BASE"):
     nodes = {n["account_id"] for n in sercase["nodes"]}
     insts = {n["institution"] for n in sercase["nodes"]}
     txm = {t["tx_id"]: t for t in sercase["transactions"]}
-    cited = [c[1] for c in claims if c[0] in
-             ("VALUE", "TEMPORAL", "REL", "CHANNEL") and c[1] in txm]
+    cited = [_tx_of(c) for c in claims if c[0] in
+             ("VALUE", "TEMPORAL", "REL", "CHANNEL") and _tx_of(c) in txm]
     cited_set = set(cited)
     checkable, verdicts = [], []
     for c in claims:
@@ -706,6 +720,8 @@ def _check(c, nodes, insts, txm, cited_set, sercase, mode):
         _, acct, amt_minor, cnt = c
         key = "dst" if typ == "AGG_TOTAL_IN" else "src"
         sel = [txm[i] for i in cited_set if txm[i][key] == acct]
+        if cnt < 1 and not AS_RUN:
+            return False
         return len(sel) == cnt and sum(minor(t["amount"]) for t in sel) == amt_minor
     if typ == "WINDOW":
         w = sercase["window"]
@@ -718,7 +734,7 @@ def evidence_recall(case, matchres):
     sup_tx = set()
     for c in sup:
         if c[0] in ("VALUE", "TEMPORAL", "REL", "CHANNEL", "AGG_TXAMT"):
-            sup_tx.add(c[1])
+            sup_tx.add(_tx_of(c))
     sup_ent = {c[1] for c in sup if c[0] == "ENTITY"}
     covered = 0
     misses = []
