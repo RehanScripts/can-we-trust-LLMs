@@ -52,6 +52,7 @@ def main():
         "coupling_O1_H2": st.coupling_by_typology(primary, mode="BASE"),
         "paraphrase": st.paraphrase_study(primary),
         "blind_spots": st.blind_spot_study(primary),
+        "unscored_statements": st.unscored_study(primary),
         "power_wilcoxon": st.power_wilcoxon_gp(),
         "power_timing_n15": st.power_timing(15),
     }
@@ -220,6 +221,8 @@ def write_report(R):
     A(f"| Same-day order swap (chains) | {od['BASE']['k']}/{od['BASE']['n']} | "
       f"{od['EXT']['k']}/{od['EXT']['n']} |")
     A(f"\nEXT false positives on clean narratives: {bs['ext_fp_clean']}/{bs['n_clean']}.\n")
+    A("\nFalse statements for which no claim type exists, passed by both matcher settings without a flag: " + ", ".join(
+        f"{k.replace('_', ' ')} {v['unseen']}/{v['n']}" for k, v in R["deep"]["unscored_statements"].items()) + ".\n")
 
     A("\n### Single-error detection under EXT matcher (seed {})\n".format(seeds[0]))
     se = R["deep"]["single_error_EXT"]["per_code"]

@@ -1,6 +1,6 @@
 # strbench-repro: executed results
 
-Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the earlier prototype harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 98.2s.
+Independent reimplementation of the Grounded Narratives pipeline, built from the paper's specification and executed end to end. **These numbers characterize this reimplementation, not the earlier prototype harness.** Seeds: [7, 11, 23, 42, 101]. Runtime: 93.1s.
 
 
 ## 1. Streams and detector behavior across seeds
@@ -145,6 +145,9 @@ Independent reimplementation of the Grounded Narratives pipeline, built from the
 | Same-day order swap (chains) | 0/21 | 21/21 |
 
 EXT false positives on clean narratives: 0/150.
+
+
+False statements for which no claim type exists, passed by both matcher settings without a flag: institution 150/150, jurisdiction 150/150, number of accounts 150/150, number of transfers 60/60.
 
 
 ### Single-error detection under EXT matcher (seed 7)

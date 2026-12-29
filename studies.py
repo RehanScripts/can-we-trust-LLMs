@@ -380,6 +380,28 @@ def blind_spot_study(built, seed=555):
             "ext_fp_clean": fp_ext, "n_clean": len(built["cases"])}
 
 
+def unscored_study(built):
+    """False statements for which there is no claim type: the bank and the state of the focal account, and numbers of accounts
+    or transfers given without a total. In how many narratives do they pass both settings unseen (GP = ER = 1, no flag)?"""
+    out = defaultdict(lambda: {"unseen": 0, "n": 0})
+    for c in built["cases"]:
+        text, nodes = c["narrative"], {n["account_id"]: n for n in c["ser"]["nodes"]}
+        focal, edits = nodes[c["ser"]["focal_account"]], {}
+        for k in ("institution", "jurisdiction"):
+            other = next((x for x in sorted({n[k] for n in nodes.values()}) if x != focal[k]), None)
+            edits[k] = text.replace(focal[k], other, 1) if other else text
+        for k, rx in (("number_of_accounts", r"\b(\d+) (?:distinct counterparty|intermediary|downstream) accounts"),
+                      ("number_of_transfers", r"full sequence of (\d+) transfers")):
+            m = re.search(rx, text)
+            edits[k] = f"{text[:m.start(1)]}{int(m.group(1)) + 3}{text[m.end(1):]}" if m else text
+        for k, new in edits.items():
+            if new != text:
+                R = [sb.score_narrative(new, c["case"], c["ser"], mode=m) for m in ("BASE", "EXT")]
+                out[k]["n"] += 1
+                out[k]["unseen"] += all(r["GP"] == r["ER"] == 1 and not r["errors"] for r in R)
+    return dict(out)
+
+
 # ----------------------------------------------------------------------------
 # V6/V7: multi-seed robustness + background base rates
 # ----------------------------------------------------------------------------

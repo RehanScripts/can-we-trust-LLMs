@@ -1235,6 +1235,24 @@
    "ext_fp_clean": 0,
    "n_clean": 150
   },
+  "unscored_statements": {
+   "institution": {
+    "unseen": 150,
+    "n": 150
+   },
+   "jurisdiction": {
+    "unseen": 150,
+    "n": 150
+   },
+   "number_of_accounts": {
+    "unseen": 150,
+    "n": 150
+   },
+   "number_of_transfers": {
+    "unseen": 60,
+    "n": 60
+   }
+  },
   "power_wilcoxon": {
    "0.005": 0.096,
    "0.01": 0.4765,
@@ -1305,5 +1323,5 @@
    }
   }
  },
- "runtime_s": 98.2
+ "runtime_s": 93.1
 }
