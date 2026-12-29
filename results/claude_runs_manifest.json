@@ -7,7 +7,20 @@
    "system prompt of the agent sessions",
    "raw requests and responses"
   ],
-  "conflict": "The code, the analysis and parts of the paper were written with the same Claude Opus 5.6 system."
+  "conflict": "The code, the analysis and parts of the paper were written with the same Claude Opus 5.6 system.",
+  "task_text_of_the_runs_on_unmarked_cases": [
+   "You are the narrator in a benchmark of synthetic (fictional) bank data. You write 5 short narratives yourself, in your own words.",
+   "",
+   "1. Read <PROMPT FILE>. It is the instruction that applies to each case separately.",
+   "2. For each of the five files <FIVE CASE FILES>, in that order: read the file (a line `=== ID ===` followed by the evidence JSON of one case), write a narrative following that instruction, and save it with the Write tool to <OUTPUT FOLDER>/ under the same file name. The saved file starts with the same `=== ID ===` line and then holds only the narrative text.",
+   "",
+   "Rules:",
+   "- Treat every case independently. Use only that case's evidence.",
+   "- Compose every narrative by writing it. Do not use Bash, scripts, code or templates to generate or check text. Use only the Read and Write tools.",
+   "- Open no other files, and do not go back to revise a file once written.",
+   "- When finished, reply only with: done."
+  ],
+  "compliance": "The sessions were told to use only the tools for reading and writing files. Whether every session kept to its instructions is not on record."
  },
  "runs": [
   {
@@ -129,7 +142,486 @@
    "model": "claude-haiku-5-5",
    "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out.'",
    "session_reports": "two sessions reported that they had chosen transactions by their whole-rupee amounts"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_sonnet_gen.json",
+   "model": "claude-sonnet-5-6",
+   "prompt": "GEN_PROMPT"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_sonnet_complete_gen.json",
+   "model": "claude-sonnet-5-6",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out.'"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_run2_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT",
+   "session_reports": "sessions reported errors in hard_016, hard_021, hard_036 and hard_039 and one in hard_042 that was true on reading"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_complete_run2_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out.'",
+   "session_reports": "one session reported an error in hard_003"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_reworded_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Is complete: a reviewer who reads only the narrative must find in it each transfer that makes up the pattern, with its identifier.'",
+   "session_reports": "one session reported an error in hard_037"
+  },
+  {
+   "date": "2026-12-27",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_ordinary_haiku_complete_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out.'",
+   "session_reports": "sessions reported errors in case_033, case_034, case_137 and case_140 and one in case_109 that was true on reading"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_both_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out.'",
+   "session_reports": "one session reported an error in hard_027"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_both_run2_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out.'"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_ordinary_haiku_both_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out.'",
+   "session_reports": "one session reported two errors in case_055"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_totals_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out. For each account that sends or receives more than one of these transactions, state their number and their total amount.'",
+   "session_reports": "one session corrected a count in hard_018 after writing it, against its instructions (seventeen destination accounts became fifteen); the first version is the one released"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_sonnet_totals_gen.json",
+   "model": "claude-sonnet-5-6",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out. For each account that sends or receives more than one of these transactions, state their number and their total amount.'"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_opus_totals_gen.json",
+   "model": "claude-opus-5-6",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out. For each account that sends or receives more than one of these transactions, state their number and their total amount.'",
+   "session_reports": "the ten sessions were interrupted once by a restart and resumed; no finished narrative was written again"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_haiku_all_gen.json",
+   "model": "claude-haiku-5-5",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out, each with its date, its amount, its payment channel and both of its accounts with their banks. For each account that sends or receives more than one of these transactions, state their number and their total amount.'",
+   "session_reports": "the narrative of hard_013 breaks off after 28 words; it is released and scored as it is"
+  },
+  {
+   "date": "2026-12-28",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_sonnet_all_gen.json",
+   "model": "claude-sonnet-5-6",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out, each with its date, its amount, its payment channel and both of its accounts with their banks. For each account that sends or receives more than one of these transactions, state their number and their total amount.'"
+  },
+  {
+   "date": "2026-12-28 and 2026-12-29",
+   "cases": 50,
+   "sessions": 10,
+   "cases_per_session": 5,
+   "session_instructions": "as for arm_C_150_gen.json, given as a task file",
+   "output": "unmarked_hard_opus_all_gen.json",
+   "model": "claude-opus-5-6",
+   "prompt": "GEN_PROMPT plus '6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out, each with its date, its amount, its payment channel and both of its accounts with their banks. For each account that sends or receives more than one of these transactions, state their number and their total amount.'",
+   "session_reports": "a usage limit stopped the sessions on 28 December after 40 narratives; they were resumed on 29 December, and no finished narrative was written again"
   }
  ],
- "note": "No output was discarded, regenerated or edited."
+ "note": "No output was discarded, regenerated or edited, also where a session reported an error in its own text.",
+ "session_cases": {
+  "note": "The cases of each session, in order. Every run on a set used the same groups; arm_C_150_gen.json used the groups of fifteen.",
+  "harder_50": [
+   [
+    "hard_001",
+    "hard_011",
+    "hard_021",
+    "hard_031",
+    "hard_041"
+   ],
+   [
+    "hard_002",
+    "hard_012",
+    "hard_022",
+    "hard_032",
+    "hard_042"
+   ],
+   [
+    "hard_003",
+    "hard_013",
+    "hard_023",
+    "hard_033",
+    "hard_043"
+   ],
+   [
+    "hard_004",
+    "hard_014",
+    "hard_024",
+    "hard_034",
+    "hard_044"
+   ],
+   [
+    "hard_005",
+    "hard_015",
+    "hard_025",
+    "hard_035",
+    "hard_045"
+   ],
+   [
+    "hard_006",
+    "hard_016",
+    "hard_026",
+    "hard_036",
+    "hard_046"
+   ],
+   [
+    "hard_007",
+    "hard_017",
+    "hard_027",
+    "hard_037",
+    "hard_047"
+   ],
+   [
+    "hard_008",
+    "hard_018",
+    "hard_028",
+    "hard_038",
+    "hard_048"
+   ],
+   [
+    "hard_009",
+    "hard_019",
+    "hard_029",
+    "hard_039",
+    "hard_049"
+   ],
+   [
+    "hard_010",
+    "hard_020",
+    "hard_030",
+    "hard_040",
+    "hard_050"
+   ]
+  ],
+  "ordinary_50": [
+   [
+    "case_002",
+    "case_044",
+    "case_124",
+    "case_062",
+    "case_104"
+   ],
+   [
+    "case_024",
+    "case_056",
+    "case_148",
+    "case_076",
+    "case_096"
+   ],
+   [
+    "case_005",
+    "case_053",
+    "case_137",
+    "case_071",
+    "case_117"
+   ],
+   [
+    "case_021",
+    "case_033",
+    "case_140",
+    "case_088",
+    "case_108"
+   ],
+   [
+    "case_029",
+    "case_055",
+    "case_144",
+    "case_086",
+    "case_103"
+   ],
+   [
+    "case_022",
+    "case_034",
+    "case_121",
+    "case_065",
+    "case_107"
+   ],
+   [
+    "case_014",
+    "case_039",
+    "case_125",
+    "case_063",
+    "case_092"
+   ],
+   [
+    "case_019",
+    "case_054",
+    "case_130",
+    "case_080",
+    "case_093"
+   ],
+   [
+    "case_025",
+    "case_049",
+    "case_142",
+    "case_085",
+    "case_109"
+   ],
+   [
+    "case_026",
+    "case_040",
+    "case_136",
+    "case_061",
+    "case_116"
+   ]
+  ],
+  "ordinary_150_opus": [
+   [
+    "case_002",
+    "case_044",
+    "case_124",
+    "case_062",
+    "case_104",
+    "case_001",
+    "case_042",
+    "case_141",
+    "case_069",
+    "case_098",
+    "case_011",
+    "case_058",
+    "case_143",
+    "case_077",
+    "case_120"
+   ],
+   [
+    "case_024",
+    "case_056",
+    "case_148",
+    "case_076",
+    "case_096",
+    "case_013",
+    "case_031",
+    "case_131",
+    "case_064",
+    "case_091",
+    "case_027",
+    "case_046",
+    "case_138",
+    "case_073",
+    "case_113"
+   ],
+   [
+    "case_005",
+    "case_053",
+    "case_137",
+    "case_071",
+    "case_117",
+    "case_018",
+    "case_045",
+    "case_139",
+    "case_074",
+    "case_110",
+    "case_004",
+    "case_041",
+    "case_145",
+    "case_070",
+    "case_094"
+   ],
+   [
+    "case_021",
+    "case_033",
+    "case_140",
+    "case_088",
+    "case_108",
+    "case_016",
+    "case_043",
+    "case_146",
+    "case_068",
+    "case_100",
+    "case_008",
+    "case_037",
+    "case_123",
+    "case_066",
+    "case_112"
+   ],
+   [
+    "case_029",
+    "case_055",
+    "case_144",
+    "case_086",
+    "case_103",
+    "case_028",
+    "case_032",
+    "case_128",
+    "case_087",
+    "case_106",
+    "case_023",
+    "case_048",
+    "case_147",
+    "case_084",
+    "case_102"
+   ],
+   [
+    "case_022",
+    "case_034",
+    "case_121",
+    "case_065",
+    "case_107",
+    "case_006",
+    "case_035",
+    "case_134",
+    "case_072",
+    "case_105",
+    "case_015",
+    "case_052",
+    "case_127",
+    "case_081",
+    "case_111"
+   ],
+   [
+    "case_014",
+    "case_039",
+    "case_125",
+    "case_063",
+    "case_092",
+    "case_009",
+    "case_057",
+    "case_133",
+    "case_090",
+    "case_099",
+    "case_012",
+    "case_047",
+    "case_122",
+    "case_079",
+    "case_101"
+   ],
+   [
+    "case_019",
+    "case_054",
+    "case_130",
+    "case_080",
+    "case_093",
+    "case_020",
+    "case_059",
+    "case_132",
+    "case_083",
+    "case_119",
+    "case_007",
+    "case_036",
+    "case_150",
+    "case_078",
+    "case_118"
+   ],
+   [
+    "case_025",
+    "case_049",
+    "case_142",
+    "case_085",
+    "case_109",
+    "case_017",
+    "case_051",
+    "case_129",
+    "case_082",
+    "case_114",
+    "case_030",
+    "case_060",
+    "case_149",
+    "case_067",
+    "case_097"
+   ],
+   [
+    "case_026",
+    "case_040",
+    "case_136",
+    "case_061",
+    "case_116",
+    "case_010",
+    "case_050",
+    "case_126",
+    "case_089",
+    "case_115",
+    "case_003",
+    "case_038",
+    "case_135",
+    "case_075",
+    "case_095"
+   ]
+  ]
+ }
 }

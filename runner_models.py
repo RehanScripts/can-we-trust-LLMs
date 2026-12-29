@@ -42,6 +42,18 @@ sentence noting consistency with the assigned typology.
 Evidence:
 """
 
+# The same prompt with the instructions 1 to 5 tested in Section 8.7. "totals" names every kind of fact in K(G), "all" also the
+# details that K(G) does not contain: channel and banks.
+EXTRA = {"complete": "6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out.",
+         "reworded": "6. Is complete: a reviewer who reads only the narrative must find in it each transfer that makes up the pattern, with its identifier.",
+         "both": "6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out.",
+         "totals": "6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern and name both of its accounts, leaving none out. "
+                   "For each account that sends or receives more than one of these transactions, state their number and their total amount.",
+         "all": "6. Covers the whole pattern: cite every transaction that is part of the suspicious pattern, leaving none out, each with its date, "
+                "its amount, its payment channel and both of its accounts with their banks. "
+                "For each account that sends or receives more than one of these transactions, state their number and their total amount."}
+GEN_PROMPTS = {"default": GEN_PROMPT, **{k: GEN_PROMPT.replace("\n\nEvidence:\n", "\n" + v + "\n\nEvidence:\n") for k, v in EXTRA.items()}}
+
 EXTRACT_PROMPT = """You are a claim extractor for suspicious-transaction-report \
 narratives. Read the narrative excerpt and output ONLY a JSON array of claims, \
 no prose, no markdown. Each claim is an object:
