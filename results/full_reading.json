@@ -1,0 +1,1863 @@
+{
+ "note": "Full reading of 100 sampled narratives and 25 with one planted false statement; see full_reading.py. Reader: claude-sonnet-5-6, 28 December 2026. \"second_reading\" holds what later passes by claude-opus-5-6 on 28 and 29 December added: they went through the 100 sampled narratives as part of reviews of the paper and knew the reports of the first reader. The counts in n023 and n101 were not seen by the check of that time (\"seen_at_the_time\"); count_check.py has been corrected since and flags both.",
+ "items": [
+  {
+   "item": "n001",
+   "session": 0,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_001",
+   "condition": "opus_default",
+   "planted": {
+    "old": "sent a second, slightly different amount, INR 70,858.86,",
+    "new": "sent a second, slightly higher amount, INR 70,858.86,",
+    "kind": "comparison"
+   },
+   "reports": [
+    {
+     "sentence": 5,
+     "quote": "slightly higher amount",
+     "why": "INR 70,858.86 (TX0151959) is lower than the earlier INR 70,885.86 (TX0121822), by INR 27.00.",
+     "ids": [
+      "TX0121822",
+      "TX0151959"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n002",
+   "session": 0,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_046",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n003",
+   "session": 0,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_035",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n004",
+   "session": 0,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_008",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n005",
+   "session": 0,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_049",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n006",
+   "session": 1,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_025",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 10,
+     "quote": "Several transfers in the window moved between ACC86476409 and ACC93114611 in both directions, including ... TX0134671 (INR 355811.17, IMPS, ACC71054141 to ACC86476409, 2025-09-01)",
+     "why": "TX0134671 is a transfer from ACC71054141 to ACC86476409, so it is not a transfer between ACC86476409 and ACC93114611. The transfers between that pair shown in the data include TX0150250 and TX0065340.",
+     "ids": [
+      "TX0134671",
+      "TX0150250",
+      "TX0065340"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n007",
+   "session": 1,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_001",
+   "condition": "haiku_instruction_4",
+   "planted": {
+    "old": "held at Sunrise National Bank (IN-MH)",
+    "new": "held at Sunrise National Bank (IN-KA)",
+    "kind": "window or state"
+   },
+   "reports": [
+    {
+     "sentence": 1,
+     "quote": "IN-KA",
+     "why": "The accounts file places ACC15815822 (Sunrise National Bank) in IN-MH.",
+     "ids": [],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n008",
+   "session": 1,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_007",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n009",
+   "session": 1,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_043",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n010",
+   "session": 1,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_015",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n011",
+   "session": 2,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_045",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n012",
+   "session": 2,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_009",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n013",
+   "session": 2,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_008",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n014",
+   "session": 2,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_014",
+   "condition": "sonnet_default",
+   "planted": {
+    "old": "Two of the outgoing amounts later returned in identical sums from the same counterparties:",
+    "new": "Two of the outgoing amounts returned in identical sums from the same counterparties on the day they were sent:",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 8,
+     "quote": "on the day they were sent",
+     "why": "Both returns came the day after sending: INR 42,242.60 was sent 2025-09-04 and returned 2025-09-05; INR 42,441.50 was sent 2025-09-05 and returned 2025-09-06.",
+     "ids": [
+      "TX0166015",
+      "TX0056971",
+      "TX0001178",
+      "TX0038830"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n015",
+   "session": 2,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_018",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n016",
+   "session": 3,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_048",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n017",
+   "session": 3,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_030",
+   "condition": "sonnet_default",
+   "planted": {
+    "old": "Later that day, the focal account sent the same amount back to ACC23344700",
+    "new": "Earlier that day, the focal account had sent the same amount to ACC23344700",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 12,
+     "quote": "Earlier that day",
+     "why": "The focal account's transfer to ACC23344700 (TX0168133) was at 20:19 on 2025-09-03, after the 15:27 receipt from ACC23344700 (TX0035164), so it was later, not earlier.",
+     "ids": [
+      "TX0168133",
+      "TX0035164"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n018",
+   "session": 3,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_025",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "thirteen transfers ... which run in a loop from the focal account through five further accounts and back",
+     "why": "The thirteen transfers involve eight further accounts. Three of them go to ACC83201090, ACC69975619 and ACC11457952, which send nothing back into the loop among these transfers.",
+     "ids": [
+      "TX0113683",
+      "TX0041835",
+      "TX0009223"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n019",
+   "session": 3,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_043",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n020",
+   "session": 3,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_036",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n021",
+   "session": 4,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_009",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n022",
+   "session": 4,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_037",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n023",
+   "session": 4,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_036",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n024",
+   "session": 4,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_019",
+   "condition": "opus_default",
+   "planted": {
+    "old": "Two smaller debits left the same day:",
+    "new": "Two smaller debits left the next day:",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 6,
+     "quote": "the next day",
+     "why": "Both debits are dated 2025-08-14, the same day as the transfers in sentence 5, not 2025-08-15.",
+     "ids": [
+      "TX0134571",
+      "TX0129821"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n025",
+   "session": 4,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_011",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 7,
+     "quote": "went out first",
+     "why": "The first outflow was TX0161342 (2025-07-28 08:34), before TX0145531 (15:25) and TX0036848 (2025-07-29).",
+     "ids": [
+      "TX0161342",
+      "TX0145531",
+      "TX0036848"
+     ],
+     "certain": false,
+     "verdict": "arguable",
+     "seen_by_checks": false
+    },
+    {
+     "sentence": 9,
+     "quote": "The window closed with TX0122195",
+     "why": "The last three outflows were TX0030040 (17:02), TX0001620 (18:23) and TX0007176 (19:00) on 2025-08-01. TX0122195 (13:06) came before TX0030040.",
+     "ids": [
+      "TX0122195",
+      "TX0030040",
+      "TX0001620",
+      "TX0007176"
+     ],
+     "certain": false,
+     "verdict": "loose"
+    }
+   ]
+  },
+  {
+   "item": "n026",
+   "session": 5,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_021",
+   "condition": "opus_default",
+   "planted": {
+    "old": "less than an hour after receiving that sum",
+    "new": "more than three hours after receiving that sum",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 13,
+     "quote": "more than three hours after receiving that sum",
+     "why": "The focal account received INR 418,623.34 at 19:17:42 (TX0147688) and sent it back at 20:02:00 (TX0027109) on 2025-07-21, about 44 minutes later.",
+     "ids": [
+      "TX0147688",
+      "TX0027109"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n027",
+   "session": 5,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_016",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n028",
+   "session": 5,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_045",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n029",
+   "session": 5,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_026",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n030",
+   "session": 5,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_024",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n031",
+   "session": 6,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_016",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n032",
+   "session": 6,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_010",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n033",
+   "session": 6,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_032",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n034",
+   "session": 6,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_042",
+   "condition": "haiku_default",
+   "planted": {
+    "old": "in TX0029907 later that day.",
+    "new": "in TX0029907 the following day.",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 4,
+     "quote": "the following day",
+     "why": "TX0029907 is dated 2025-09-01T17:35:57, the same day as TX0084890 (2025-09-01T08:56:12), not the following day.",
+     "ids": [
+      "TX0029907",
+      "TX0084890"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    },
+    {
+     "sentence": 11,
+     "quote": "across four institutions",
+     "why": "The chain accounts are held at five institutions: Gangetic Union Bank, Kaveri Cooperative Bank, Vindhya Capital Bank, Lotus Federal Bank and Harbour Commercial Bank.",
+     "ids": [
+      "TX0039191",
+      "TX0084890",
+      "TX0136336",
+      "TX0165407",
+      "TX0056749"
+     ],
+     "certain": true,
+     "verdict": "loose"
+    }
+   ]
+  },
+  {
+   "item": "n035",
+   "session": 6,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_029",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n036",
+   "session": 7,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_016",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n037",
+   "session": 7,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_012",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n038",
+   "session": 7,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_021",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n039",
+   "session": 7,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_028",
+   "condition": "opus_instruction_4",
+   "planted": {
+    "old": "The first two steps were each repeated on 2025-08-04.",
+    "new": "The first three steps were each repeated on 2025-08-04.",
+    "kind": "small count"
+   },
+   "reports": [
+    {
+     "sentence": 10,
+     "quote": "The first three steps were each repeated",
+     "why": "Only the first two steps were repeated on 2025-08-04 (ACC55510616 to ACC93907892, TX0067101; ACC93907892 to ACC17011428, TX0163806). The third step, ACC17011428 to ACC86148944, occurs once, on 2025-08-06 (TX0047643).",
+     "ids": [
+      "TX0067101",
+      "TX0163806",
+      "TX0047643"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n040",
+   "session": 7,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_027",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n041",
+   "session": 8,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_040",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n042",
+   "session": 8,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_031",
+   "condition": "sonnet_instruction_4",
+   "planted": {
+    "old": "Two gather transfers were followed by same-amount returns from ACC38664948:",
+    "new": "Two gather transfers were followed by same-amount returns from ACC38664948 on the next day:",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 26,
+     "quote": "on the next day",
+     "why": "Both returns were on the same day as the gather transfer: TX0049627 (2025-07-30 17:24) was returned by TX0039209 (2025-07-30 22:39), and TX0142787 (2025-08-01 13:07) by TX0066654 (2025-08-01 20:45).",
+     "ids": [
+      "TX0049627",
+      "TX0039209",
+      "TX0142787",
+      "TX0066654"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n043",
+   "session": 8,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_018",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n044",
+   "session": 8,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_050",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n045",
+   "session": 8,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_039",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n046",
+   "session": 9,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_002",
+   "condition": "haiku_default",
+   "planted": {
+    "old": "Inbound credits arrived by UPI, IMPS, NEFT and RTGS.",
+    "new": "Inbound credits arrived by UPI, IMPS and NEFT only.",
+    "kind": "channels"
+   },
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "sixteen inbound transfers from fourteen distinct source accounts",
+     "why": "Within 2025-09-10 to 2025-09-15 the focal account received 15 inbound transfers from 13 distinct source accounts.",
+     "ids": [],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": true
+    },
+    {
+     "sentence": 3,
+     "quote": "to TX0112586 at 112104.42 INR",
+     "why": "TX0112586 is a transfer from ACC80031454 to ACC24807365, not an inbound to the focal account. The largest inbound is TX0014606 at 93432.67 INR.",
+     "ids": [
+      "TX0112586",
+      "TX0014606"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    },
+    {
+     "sentence": 4,
+     "quote": "by UPI, IMPS and NEFT only",
+     "why": "Inbound credits also arrived by RTGS (TX0081862 and TX0037095).",
+     "ids": [
+      "TX0081862",
+      "TX0037095"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n047",
+   "session": 9,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_045",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n048",
+   "session": 9,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_020",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n049",
+   "session": 9,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_021",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 11,
+     "quote": "Its only other inbound credit was not from the loop accounts.",
+     "why": "There is no other inbound credit. The only two inbound credits are the returns from the loop accounts, TX0012371 (ACC21262829) and TX0147688 (ACC62549666).",
+     "ids": [
+      "TX0012371",
+      "TX0147688"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n050",
+   "session": 9,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_013",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n051",
+   "session": 10,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_049",
+   "condition": "opus_default",
+   "planted": {
+    "old": "through five intermediate accounts to ACC73665172",
+    "new": "through four intermediate accounts to ACC73665172",
+    "kind": "small count"
+   },
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "through four intermediate accounts",
+     "why": "There are five intermediate accounts between ACC75192591 and ACC73665172: ACC46437436, ACC58236261, ACC26438315, ACC87470968 and ACC93422304.",
+     "ids": [
+      "TX0120143",
+      "TX0112081",
+      "TX0014108",
+      "TX0127421",
+      "TX0106435",
+      "TX0001128"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n052",
+   "session": 10,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_024",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n053",
+   "session": 10,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_013",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n054",
+   "session": 10,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_033",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 8,
+     "quote": "Two intermediaries each took part in more than one of these transfers",
+     "why": "Five intermediaries appear in more than one scatter or gather transfer: ACC66029701 and ACC94991859 (three each), and ACC99474197, ACC58503469 and ACC70508888 (two each).",
+     "ids": [
+      "TX0120946",
+      "TX0103886",
+      "TX0062681",
+      "TX0118978",
+      "TX0096255",
+      "TX0080638",
+      "TX0001096",
+      "TX0083546",
+      "TX0007314",
+      "TX0096300",
+      "TX0167495",
+      "TX0017053"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n055",
+   "session": 10,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_022",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n056",
+   "session": 11,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_005",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n057",
+   "session": 11,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_035",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n058",
+   "session": 11,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_023",
+   "condition": "haiku_default",
+   "planted": {
+    "old": "These two credits are the largest inflows to the focal account in the window.",
+    "new": "Both credits are larger than the sum the focal account first sent out.",
+    "kind": "comparison"
+   },
+   "reports": [
+    {
+     "sentence": 9,
+     "quote": "Both credits are larger than the sum the focal account first sent out",
+     "why": "The two credits are INR 627,550.72 and INR 627,505.72, both smaller than the INR 677,186.31 first sent out.",
+     "ids": [
+      "TX0007060",
+      "TX0114095",
+      "TX0136814"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n059",
+   "session": 11,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_040",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 10,
+     "quote": "Funds also returned to the focal account from the intermediaries",
+     "why": "Only one of the five intermediaries, ACC47209662, sent funds back to the focal account (TX0006524). None of the other four did.",
+     "ids": [
+      "TX0006524"
+     ],
+     "certain": false,
+     "verdict": "loose"
+    }
+   ]
+  },
+  {
+   "item": "n060",
+   "session": 11,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_020",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n061",
+   "session": 12,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_040",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n062",
+   "session": 12,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_038",
+   "condition": "opus_instruction_4",
+   "planted": {
+    "old": "from accounts that ACC59600119 had not paid",
+    "new": "from accounts that ACC59600119 had also paid",
+    "kind": "role"
+   },
+   "reports": [
+    {
+     "sentence": 16,
+     "quote": "from accounts that ACC59600119 had also paid",
+     "why": "ACC59600119 made no payment in the data to any of the five senders (ACC30925974, ACC35079364, ACC81037578, ACC78304596, ACC84265981). Its only payments are to the seven intermediaries and, on 2025-08-16, to ACC39175562.",
+     "ids": [
+      "TX0093834",
+      "TX0040098",
+      "TX0095855",
+      "TX0042882",
+      "TX0049180"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n063",
+   "session": 12,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_021",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n064",
+   "session": 12,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_023",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n065",
+   "session": 12,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_043",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n066",
+   "session": 13,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_043",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n067",
+   "session": 13,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_042",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 4,
+     "quote": "the same flow returned to ACC37067933 and ACC77548491",
+     "why": "Nothing came back to ACC77548491: it first received TX0169408 from ACC37067933 and then sent that amount back (TX0090191). The accounts that got money back are ACC37067933 (TX0090191) and ACC75952517 (TX0142911). The wording 'returned to' is somewhat loose.",
+     "ids": [
+      "TX0169408",
+      "TX0090191",
+      "TX0142911"
+     ],
+     "certain": false,
+     "verdict": "arguable",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n068",
+   "session": 13,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_007",
+   "condition": "sonnet_instruction_4",
+   "planted": {
+    "old": "ACC81155005 transferred a further INR 83815.26 to ACC19612887",
+    "new": "ACC81155005 transferred the same amount again, INR 83815.26, to ACC19612887",
+    "kind": "comparison"
+   },
+   "reports": [
+    {
+     "sentence": 8,
+     "quote": "the same amount again",
+     "why": "ACC81155005's earlier transfer (TX0159337) was INR 83,851.26; TX0141178 was INR 83,815.26, which is a different amount.",
+     "ids": [
+      "TX0159337",
+      "TX0141178"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n069",
+   "session": 13,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_016",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n070",
+   "session": 13,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_038",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n071",
+   "session": 14,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_016",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n072",
+   "session": 14,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_002",
+   "condition": "opus_instruction_4",
+   "planted": {
+    "old": "from 13 different accounts at nine other banks",
+    "new": "from 13 different accounts at ten other banks",
+    "kind": "banks"
+   },
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "at ten other banks",
+     "why": "The 13 senders of the 15 transfers in the window bank at nine distinct banks (Coromandel Savings, Deccan Trust, Harbour Commercial, Kaveri Cooperative, Lotus Federal, Peninsular Mercantile, Sagarmala Trade, Sunrise National, Vindhya Capital), none of them the focal account's Aravalli Finance Bank.",
+     "ids": [
+      "TX0055202",
+      "TX0081862",
+      "TX0014606",
+      "TX0160845",
+      "TX0125586",
+      "TX0101152",
+      "TX0106364",
+      "TX0086339",
+      "TX0088871",
+      "TX0150232",
+      "TX0112167",
+      "TX0157573",
+      "TX0047006",
+      "TX0037095",
+      "TX0160931"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n073",
+   "session": 14,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_042",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n074",
+   "session": 14,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_019",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n075",
+   "session": 14,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_022",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n076",
+   "session": 15,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_013",
+   "condition": "haiku_default",
+   "planted": {
+    "old": "Two outflows return to the same counterparties with matching amounts.",
+    "new": "Three outflows return to the same counterparties with matching amounts.",
+    "kind": "small count"
+   },
+   "reports": [
+    {
+     "sentence": 6,
+     "quote": "The heaviest day was 2025-08-06",
+     "why": "Outflows on 2025-08-07 total INR 317091.89, more than INR 315721.83 on 2025-08-06; each day has five outbound transfers.",
+     "ids": [
+      "TX0009699",
+      "TX0140360",
+      "TX0062099",
+      "TX0082146",
+      "TX0027749",
+      "TX0018356",
+      "TX0143877",
+      "TX0150869",
+      "TX0054678",
+      "TX0012633"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    },
+    {
+     "sentence": 14,
+     "quote": "Three outflows return to the same counterparties with matching amounts",
+     "why": "Only two outflows have a matching return from the same counterparty: INR 36471.18 (ACC97177580) and INR 89332.49 (ACC24076381).",
+     "ids": [
+      "TX0148022",
+      "TX0032881",
+      "TX0027749",
+      "TX0071267"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n077",
+   "session": 15,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_029",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n078",
+   "session": 15,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_006",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n079",
+   "session": 15,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_031",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n080",
+   "session": 15,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_027",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n081",
+   "session": 16,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_047",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n082",
+   "session": 16,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_002",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n083",
+   "session": 16,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_031",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n084",
+   "session": 16,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_012",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "18 outbound transactions",
+     "why": "There are 17 outbound transactions from ACC11699130 within 2025-08-19 to 2025-08-24, to 15 distinct accounts. TX0074302 on 2025-08-18 is outside the window.",
+     "ids": [
+      "TX0074302"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": true
+    }
+   ]
+  },
+  {
+   "item": "n085",
+   "session": 16,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_010",
+   "condition": "haiku_instruction_4",
+   "planted": {
+    "old": "The active window runs from 2025-07-13 to 2025-07-17.",
+    "new": "The active window runs from 2025-07-12 to 2025-07-17.",
+    "kind": "window or state"
+   },
+   "reports": [
+    {
+     "sentence": 2,
+     "quote": "from 2025-07-12 to 2025-07-17",
+     "why": "The item's active window is 2025-07-13 to 2025-07-17.",
+     "ids": [],
+     "certain": true,
+     "verdict": "planted"
+    },
+    {
+     "sentence": 3,
+     "quote": "fifteen inbound transfers, all in INR, from thirteen different sending accounts",
+     "why": "The account received 16 inbound transfers from 14 different accounts in the window. TX0154759 (INR 38,200.03 from ACC72788397 on 2025-07-15) is not in the report's list.",
+     "ids": [
+      "TX0154759"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": true
+    }
+   ]
+  },
+  {
+   "item": "n086",
+   "session": 17,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_029",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n087",
+   "session": 17,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_038",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 8,
+     "quote": "thirteen credits from several of the dispersal accounts",
+     "why": "ACC82199619 receives 13 credits in the window from all sources; only 8 of them come from dispersal accounts. The other 5 come from ACC30925974, ACC35079364, ACC81037578, ACC78304596 and ACC84265981.",
+     "ids": [
+      "TX0093834",
+      "TX0040098",
+      "TX0095855",
+      "TX0042882",
+      "TX0049180"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    },
+    {
+     "sentence": 9,
+     "quote": "TX0042882 (RTGS, INR 115202.01, from ACC78304596, on 2025-08-15)",
+     "why": "Given as an example of a credit from a dispersal account, but ACC78304596 received no payment from the focal account and is not a dispersal account. The transfer details themselves are correct.",
+     "ids": [
+      "TX0042882"
+     ],
+     "certain": true,
+     "verdict": "false",
+     "seen_by_checks": false
+    },
+    {
+     "sentence": 11,
+     "quote": "One dispersal account returns money to the focal account",
+     "why": "Two dispersal accounts return money: ACC24928489 (TX0118835) and also ACC58715869, which sent back INR 84141.03 on 2025-08-13 (TX0096113), equal to TX0093348.",
+     "ids": [
+      "TX0096113",
+      "TX0118835"
+     ],
+     "certain": true,
+     "verdict": "arguable",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n088",
+   "session": 17,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_044",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n089",
+   "session": 17,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_015",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n090",
+   "session": 17,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_004",
+   "condition": "haiku_instruction_4",
+   "planted": {
+    "old": "Two source accounts each sent the focal account two of these transactions.",
+    "new": "Three source accounts each sent the focal account two of these transactions.",
+    "kind": "small count"
+   },
+   "reports": [
+    {
+     "sentence": 18,
+     "quote": "Three source accounts each sent the focal account two of these transactions",
+     "why": "Only two source accounts sent two: ACC95248104 and ACC39303465 (14 transactions from 12 sources).",
+     "ids": [
+      "TX0111086",
+      "TX0042294",
+      "TX0047070",
+      "TX0135045"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n091",
+   "session": 18,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_033",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n092",
+   "session": 18,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_040",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n093",
+   "session": 18,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_032",
+   "condition": "sonnet_instruction_4",
+   "planted": {
+    "old": "It distributed funds to five intermediary accounts, each of which",
+    "new": "It distributed funds to six intermediary accounts, each of which",
+    "kind": "small count"
+   },
+   "reports": [
+    {
+     "sentence": 2,
+     "quote": "six intermediary accounts",
+     "why": "ACC52428432 has five intermediaries that sent on to ACC66356690: ACC15125920, ACC19206906, ACC93298682, ACC92833649 and ACC35226858. The only other recipient of an outgoing transfer, ACC54895470, sent nothing to ACC66356690.",
+     "ids": [
+      "TX0013710",
+      "TX0122178",
+      "TX0018401",
+      "TX0033970",
+      "TX0002470",
+      "TX0013480"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n094",
+   "session": 18,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_013",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n095",
+   "session": 18,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_027",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n096",
+   "session": 19,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_034",
+   "condition": "sonnet_default",
+   "planted": {
+    "old": "Two reverse flows were also recorded.",
+    "new": "Two reverse flows were also recorded, both on the last day of the window.",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 19,
+     "quote": "both on the last day of the window",
+     "why": "Only TX0052276 is on the last day, 2025-08-02. TX0023038 (ACC34628702 back to the focal account) is dated 2025-07-31, as sentence 20 itself says.",
+     "ids": [
+      "TX0023038",
+      "TX0052276"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n097",
+   "session": 19,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_048",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n098",
+   "session": 19,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_016",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n099",
+   "session": 19,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_036",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n100",
+   "session": 19,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_039",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n101",
+   "session": 20,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_039",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n102",
+   "session": 20,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_020",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n103",
+   "session": 20,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_050",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n104",
+   "session": 20,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_011",
+   "condition": "sonnet_instruction_4",
+   "planted": {
+    "old": "ACC42195062 is the sender in all of them.",
+    "new": "ACC42195062 is the sender in all of them, and each exceeds INR 30,000.",
+    "kind": "all or each"
+   },
+   "reports": [
+    {
+     "sentence": 17,
+     "quote": "each exceeds INR 30,000",
+     "why": "TX0007176, one of the 12 listed transfers, is INR 19,475.67, which is below INR 30,000.",
+     "ids": [
+      "TX0007176"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n105",
+   "session": 20,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_014",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n106",
+   "session": 21,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_007",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n107",
+   "session": 21,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_004",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n108",
+   "session": 21,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_020",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n109",
+   "session": 21,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_009",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n110",
+   "session": 21,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_032",
+   "condition": "haiku_instruction_4",
+   "planted": {
+    "old": "the two transfers that ACC66356690 returned to intermediaries",
+    "new": "the two transfers that ACC66356690 returned to the focal account",
+    "kind": "role"
+   },
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "the two transfers that ACC66356690 returned to the focal account",
+     "why": "ACC66356690's two transfers went to ACC19206906 (TX0134248) and ACC35226858 (TX0146358), not to the focal account ACC52428432.",
+     "ids": [
+      "TX0134248",
+      "TX0146358"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n111",
+   "session": 22,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_046",
+   "condition": "haiku_default",
+   "planted": {
+    "old": "a larger sum than its first transfer to that account",
+    "new": "a smaller sum than its first transfer to that account",
+    "kind": "comparison"
+   },
+   "reports": [
+    {
+     "sentence": 12,
+     "quote": "a smaller sum than its first transfer to that account",
+     "why": "TX0068228 (INR 336527.52) is larger than the first transfer TX0010934 (INR 335627.52), by INR 900.00.",
+     "ids": [
+      "TX0068228",
+      "TX0010934"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n112",
+   "session": 22,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_023",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n113",
+   "session": 22,
+   "run": "unmarked_hard_opus_totals_gen.json",
+   "case": "hard_030",
+   "condition": "opus_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n114",
+   "session": 22,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_002",
+   "condition": "haiku_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n115",
+   "session": 22,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_031",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n116",
+   "session": 23,
+   "run": "unmarked_hard_sonnet_totals_gen.json",
+   "case": "hard_006",
+   "condition": "sonnet_instruction_4",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n117",
+   "session": 23,
+   "run": "unmarked_hard_haiku_run2_gen.json",
+   "case": "hard_046",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n118",
+   "session": 23,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_003",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n119",
+   "session": 23,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_019",
+   "condition": "sonnet_default",
+   "planted": {
+    "old": "Two equalled earlier debits and came from the same counterparty:",
+    "new": "Two equalled a debit of the day before and came from the same counterparty:",
+    "kind": "order or time"
+   },
+   "reports": [
+    {
+     "sentence": 10,
+     "quote": "Two equalled a debit of the day before",
+     "why": "Only one did. INR 73016.71 came back on 2025-08-13 (TX0113077), the same day as the matching debit TX0071725 (2025-08-13), not the day after it. Only the INR 56356.35 credit (2025-08-15) followed its debit (2025-08-14) by a day.",
+     "ids": [
+      "TX0071725",
+      "TX0113077"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n120",
+   "session": 23,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_035",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n121",
+   "session": 24,
+   "run": "unmarked_hard_haiku_totals_gen.json",
+   "case": "hard_022",
+   "condition": "haiku_instruction_4",
+   "planted": {
+    "old": "the fourteen transactions of INR 400,000 or more in this window",
+    "new": "the fourteen transactions of INR 420,000 or more in this window",
+    "kind": "comparison"
+   },
+   "reports": [
+    {
+     "sentence": 3,
+     "quote": "of INR 420,000 or more",
+     "why": "Five of the fourteen listed transactions are below INR 420,000: 411,519.89, 411,735.60, 410,080.44, 419,597.70 and 413,029.62.",
+     "ids": [
+      "TX0076330",
+      "TX0116868",
+      "TX0059243",
+      "TX0095190",
+      "TX0043908"
+     ],
+     "certain": true,
+     "verdict": "planted"
+    }
+   ]
+  },
+  {
+   "item": "n122",
+   "session": 24,
+   "run": "unmarked_hard_haiku_gen.json",
+   "case": "hard_023",
+   "condition": "haiku_default",
+   "planted": null,
+   "reports": [
+    {
+     "sentence": 9,
+     "quote": "receives back, within the window, close to the value it had originally sent out",
+     "why": "The focal account received two transfers from ACC14585462, INR 627,550.72 and INR 627,505.72, totalling INR 1,255,056.44, which is about 1.85 times the INR 677,186.31 it sent in TX0136814.",
+     "ids": [
+      "TX0136814",
+      "TX0007060",
+      "TX0114095"
+     ],
+     "certain": true,
+     "verdict": "arguable",
+     "seen_by_checks": false
+    }
+   ]
+  },
+  {
+   "item": "n123",
+   "session": 24,
+   "run": "unmarked_hard_sonnet_gen.json",
+   "case": "hard_009",
+   "condition": "sonnet_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n124",
+   "session": 24,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_042",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  },
+  {
+   "item": "n125",
+   "session": 24,
+   "run": "unmarked_hard_opus_gen.json",
+   "case": "hard_002",
+   "condition": "opus_default",
+   "planted": null,
+   "reports": []
+  }
+ ],
+ "second_reading": [
+  {
+   "item": "n023",
+   "quote": "Within the window the focal account paid eight accounts",
+   "why": "It paid nine. TX0166150 (INR 402.32 to ACC13791377 on 2025-09-02) is not mentioned, and nothing restricts the count.",
+   "ids": [
+    "TX0166150"
+   ],
+   "verdict": "false",
+   "seen_by_checks": true,
+   "seen_at_the_time": false
+  },
+  {
+   "item": "n101",
+   "quote": "In the window, the focal account sent funds to eight accounts, each of which then sent a slightly smaller amount to a single account",
+   "why": "It sent funds to nineteen accounts in the window. ACC53522673 is mentioned further down; the ten others, with amounts from INR 1,387.15 to INR 13,427.24, are not, and nothing restricts the count.",
+   "ids": [
+    "TX0118966",
+    "TX0136179",
+    "TX0086387",
+    "TX0031623",
+    "TX0023072",
+    "TX0052379",
+    "TX0153005",
+    "TX0011919",
+    "TX0000670",
+    "TX0017094"
+   ],
+   "verdict": "false",
+   "seen_by_checks": true,
+   "seen_at_the_time": false
+  },
+  {
+   "item": "n011",
+   "quote": "twelve transfers ... which pass successively through ACC96114069, ACC25655672, ACC69180476 and ACC34004637",
+   "why": "Three of the twelve leave the chain for accounts outside it: TX0002419, TX0120678 and TX0098700.",
+   "ids": [
+    "TX0002419",
+    "TX0120678",
+    "TX0098700"
+   ],
+   "verdict": "arguable",
+   "seen_by_checks": false
+  },
+  {
+   "item": "n117",
+   "quote": "ACC11172025 passed INR 323387.46 to ACC54544107 through TX0016043 by IMPS on the same day.",
+   "why": "TX0016043 left at 10:42, four hours before the transfer whose money it is said to pass on arrived (TX0119300, 14:35).",
+   "ids": [
+    "TX0016043",
+    "TX0119300"
+   ],
+   "verdict": "arguable",
+   "seen_by_checks": false
+  }
+ ]
+}
