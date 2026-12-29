@@ -1,11 +1,23 @@
 {
- "note": "Every flag of the direct text check and of the count check on Claude narratives was read against the evidence with the help of Claude Opus 5.6, not by an independent annotator. Flags not listed here were misreadings by the check. Counts that the check flagged but that turned out true are not listed.",
+ "note": "Every flag of the direct text check and of the checks of counts, extremes, channels and banks on Claude narratives was read against the evidence with the help of Claude Opus 5.6, not by an independent annotator. A count is wrong if the evidence has another number for the period named and the text does not mention the transfers that make the difference, at least in general terms (\"smaller payments to other accounts\"). A sentence that restricts what it counts (by a range of amounts, by stage, by the role of the accounts, by naming the loop or chain, by pointing at a list) is judged by that restriction, and one that sums up a list just given by that list. A sum stated with the count is no restriction. An entry stands for one sentence. Counts, extremes, channels and banks that a check flagged (results/hard_audit.json) and that are not listed here were true on reading. Amount, date and party flags not listed here were misreadings by the check.",
  "real": [
   [
    "hard_unmarked_haiku",
    "parties",
    "hard_030",
    "TX0168133"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "parties",
+   "case_034",
+   "TX0112584"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "parties",
+   "hard_037",
+   "TX0140703"
   ]
  ],
  "false_counts": [
@@ -35,6 +47,46 @@
    "13 credits from 11 accounts to the collector stated, 14 from 12 in the window"
   ],
   [
+   "hard_marked_haiku_complete",
+   "hard_008",
+   "12 credits from 10 accounts stated, 14 from 12 in the window"
+  ],
+  [
+   "hard_marked_haiku_complete",
+   "hard_009",
+   "12 transfers from 10 accounts stated, 18 from 16 in the window"
+  ],
+  [
+   "hard_marked_haiku_complete",
+   "hard_010",
+   "15 credits from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_marked_haiku_complete",
+   "hard_018",
+   "15 transfers to 13 accounts stated, 17 to 15 in the window"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_014",
+   "10 beneficiaries stated, 12 in the window"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_034",
+   "7 accounts paid on the first two days stated, 9 in the evidence"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_037",
+   "8 accounts paid on the first two days stated, 10 in the evidence"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_039",
+   "8 accounts paid on the first two days stated, 10 in the evidence"
+  ],
+  [
    "hard_unmarked_haiku",
    "hard_002",
    "16 transfers from 14 accounts stated, 15 from 13 in the window"
@@ -48,6 +100,233 @@
    "hard_unmarked_haiku",
    "hard_007",
    "16 transfers from 14 accounts stated, 17 from 15 in the window"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_013",
+   "6 inbound transfers stated, 7 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_001",
+   "21 credits from 19 accounts stated, 22 from 20 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_009",
+   "17 transfers from 15 accounts stated, 18 from 16 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_012",
+   "18 transfers to 15 accounts stated, 17 to 15 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_complete",
+   "hard_009",
+   "17 transfers from 15 accounts stated, 18 from 16 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_complete_run2",
+   "hard_005",
+   "14 credits from 12 accounts stated, 15 from 13 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_reworded",
+   "hard_001",
+   "21 transfers from 19 accounts stated, 22 from 20 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_reworded",
+   "hard_044",
+   "13 transfers stated, 12 listed"
+  ],
+  [
+   "hard_unmarked_opus",
+   "hard_034",
+   "7 accounts paid on the first two days stated, 9 in the evidence"
+  ],
+  [
+   "hard_unmarked_opus",
+   "hard_037",
+   "8 accounts paid on the first two days stated, 10 in the evidence"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_034",
+   "10 recipients stated, 11 in the window"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_018",
+   "10 senders stated, 11 in the window"
+  ],
+  [
+   "hard_marked_haiku_complete",
+   "hard_035",
+   "9 intermediary accounts stated; the 9 transfers went to 7"
+  ],
+  [
+   "hard_marked_haiku_complete",
+   "hard_037",
+   "13 transfers to the collector on 7 and 8 August stated, 14 in the evidence"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_009",
+   "10 accounts with credits between INR 39,541 and INR 93,541 stated, 11 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_reworded",
+   "hard_020",
+   "8 credits within the window stated, 7 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_both",
+   "hard_008",
+   "13 transfers from 11 accounts stated, 14 from 12 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_both",
+   "hard_010",
+   "15 transfers from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "hard_001",
+   "20 inbound transfers stated, 22 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "hard_002",
+   "14 transfers from 12 accounts stated, 15 from 13 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "hard_003",
+   "17 transfers from 15 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_026",
+   "16 source accounts in the window stated, 15 in the window"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_056",
+   "15 destination accounts in the window stated, 13 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_010",
+   "15 transfers from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_012",
+   "17 transfers to 17 accounts stated, 17 to 15 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_018",
+   "17 transfers to 17 accounts stated, 17 to 15 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_019",
+   "14 transfers to 11 accounts stated, 14 to 12 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_039",
+   "10 intermediary accounts stated; the 10 transfers went to 8"
+  ],
+  [
+   "hard_unmarked_opus_totals",
+   "hard_037",
+   "8 accounts paid in the window stated, 11 in the evidence"
+  ],
+  [
+   "hard_unmarked_opus_totals",
+   "hard_037",
+   "8 transfers sent by the focal account stated, 11 in the evidence"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_036",
+   "8 accounts paid in the window stated, 9 in the evidence"
+  ],
+  [
+   "hard_unmarked_opus",
+   "hard_036",
+   "8 accounts paid in the window stated, 9 in the evidence"
+  ],
+  [
+   "hard_unmarked_opus_totals",
+   "hard_036",
+   "8 accounts paid in the window stated, 9 in the evidence"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_099",
+   "7 accounts paid on two days stated, 8 in the evidence and 10 in the window"
+  ],
+  [
+   "hard_unmarked_opus",
+   "hard_039",
+   "8 accounts paid in the window stated, 19 in the evidence, one of the others mentioned"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_091",
+   "8 accounts paid on two days stated, 9 in the evidence"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_098",
+   "8 accounts paid on two days stated, 10 in the evidence"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_120",
+   "8 accounts paid on two days stated, 9 in the evidence"
+  ],
+  [
+   "hard_unmarked_haiku_all",
+   "hard_007",
+   "16 transactions from 14 accounts stated, 17 from 15 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_all",
+   "hard_009",
+   "17 transactions from 15 accounts stated, 18 from 16 in the window"
+  ],
+  [
+   "hard_unmarked_haiku_all",
+   "hard_010",
+   "15 transactions from 13 accounts stated, 16 from 14 in the window"
+  ],
+  [
+   "hard_unmarked_opus_all",
+   "hard_037",
+   "8 transfers to 8 accounts in the window stated, 11 to 11 in the evidence"
+  ]
+ ],
+ "false_between": [
+  [
+   "hard_unmarked_sonnet_complete",
+   "hard_029",
+   "three intermediaries stated, four in the cycle"
+  ],
+  [
+   "hard_unmarked_sonnet_totals",
+   "hard_028",
+   "four intermediate accounts stated, five in the cycle"
+  ],
+  [
+   "hard_unmarked_sonnet_totals",
+   "hard_030",
+   "four other accounts stated, five in the cycle"
   ]
  ],
  "other_false_statements_known": [
@@ -60,11 +339,6 @@
    "ordinary_marked_haiku",
    "case_039",
    "one transfer described twice"
-  ],
-  [
-   "ordinary_marked_haiku",
-   "case_055",
-   "INR 78,144 called the largest outbound amount; INR 85,992 is larger"
   ],
   [
    "ordinary_marked_haiku",
@@ -92,15 +366,316 @@
    "one transfer said to precede another that it followed"
   ],
   [
-   "hard_unmarked_haiku_complete",
-   "hard_016",
-   "largest debit given as INR 82,900.77; it is INR 88,670.98"
-  ],
-  [
    "opus_ordinary_150",
    "case_021",
    "ten institutions; nine"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_016",
+   "two inbound refunds called outflows"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_021",
+   "another inbound credit mentioned; there is none"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_036",
+   "credits from thirteen accounts dated from 2025-09-03; one came on 2025-09-02"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_039",
+   "TX0041057 dated 2025-09-08; it is 2025-09-05"
+  ],
+  [
+   "hard_unmarked_haiku_reworded",
+   "hard_037",
+   "three intermediaries said to return funds; one of the three payers is not an intermediary"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_033",
+   "four further payments announced, three listed"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_034",
+   "a sentence breaks off and is followed by a false correction; three channels stated, four used"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_137",
+   "four credits announced, three in the window"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_140",
+   "the final recipient's bank named among those of the intermediaries"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_025",
+   "TX0134671 listed among the transfers between ACC86476409 and ACC93114611; it came from ACC71054141"
+  ],
+  [
+   "ordinary_unmarked_haiku",
+   "case_130",
+   "TX0047832 of 2025-08-09 listed among the transfers outside the window"
+  ],
+  [
+   "ordinary_unmarked_haiku",
+   "case_065",
+   "two credits outside the window announced, three listed"
+  ],
+  [
+   "ordinary_unmarked_haiku",
+   "case_056",
+   "two transactions outside the window announced, three listed"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_039",
+   "two transactions outside the window announced, three listed"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_130",
+   "two payments outside the window announced, three listed"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_040",
+   "two transactions outside the window stated, three in the evidence"
+  ],
+  [
+   "ordinary_marked_haiku",
+   "case_049",
+   "two transactions outside the window stated, three in the evidence"
+  ],
+  [
+   "ordinary_unmarked_haiku_both",
+   "case_055",
+   "three channels stated for the outbound transfers, four used"
+  ],
+  [
+   "hard_unmarked_haiku_both",
+   "hard_027",
+   "INR 180,912.94 listed among transfers near-equal to those of the loop; the one it resembles is INR 810,912.94"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_002",
+   "INR 112,104.42 called the largest inbound amount; TX0112586 went to another account, the largest is INR 93,432.67"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_038",
+   "13 credits said to come from the dispersal accounts, 8 do; ACC78304596 given as one of them"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_013",
+   "2025-08-06 called the heaviest day; more was sent on 2025-08-07"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "hard_027",
+   "three transfers to outside accounts called legs on the same route"
+  ],
+  [
+   "hard_unmarked_haiku_both_run2",
+   "hard_033",
+   "two recipients said to have funded the collecting account; they did not"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_025",
+   "13 transfers said to run in a loop; three of them go to accounts outside it"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_033",
+   "two intermediaries said to take part in more than one of the transfers; five do"
+  ],
+  [
+   "ordinary_unmarked_haiku_complete",
+   "case_005",
+   "senders at six institutions stated, eight in the window"
+  ],
+  [
+   "ordinary_unmarked_haiku_both",
+   "case_140",
+   "the last recipient of the chain listed among the intermediate accounts"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_032",
+   "five accounts paid in the window stated, six in the evidence"
+  ],
+  [
+   "hard_unmarked_opus",
+   "hard_033",
+   "five accounts paid in the window stated, seven in the evidence"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_092",
+   "five accounts paid on two days stated, seven in the evidence, one of the other two mentioned"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_037",
+   "11 accounts said to have paid the collecting account; eight did"
+  ],
+  [
+   "hard_unmarked_haiku_all",
+   "hard_049",
+   "ACC46437436 said to have sent three of these transactions; it sent four, one of them the return named in the sentence before"
+  ],
+  [
+   "hard_unmarked_haiku_all",
+   "hard_013",
+   "the narrative breaks off in its second sentence: fifteen transfers 'to fifteen distinct', the evidence has thirteen recipients"
   ]
  ],
- "llama_sonnet_only_flags": "The 29 well-formed flags of Table 6 that the direct check did not raise: the 28 listed under extractor_only in arm_C_audit.json were read as narrator errors, the WINDOW flag of case_128 as an extraction error."
+ "arguable_statements_known": [
+  [
+   "hard_unmarked_haiku",
+   "hard_011",
+   "TX0145531 and TX0036848 called the first outflows; TX0161342 left earlier"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_023",
+   "the sum received back called close to the sum sent out; the two credits named make 1.85 times that sum"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_042",
+   "a flow said to have returned to ACC77548491; it returned to ACC75952517 and ACC37067933"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_038",
+   "one dispersal account said to return money; two do"
+  ],
+  [
+   "hard_unmarked_haiku_totals",
+   "hard_045",
+   "twelve transfers said to pass successively through four accounts; three leave the chain"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_046",
+   "TX0016043 said to pass on the money of TX0119300; it left four hours before that arrived"
+  ]
+ ],
+ "llama_sonnet_only_flags": "The 29 well-formed flags of Table 4 that the direct check did not raise: the 28 listed under extractor_only in arm_C_audit.json were read as narrator errors, the WINDOW flag of case_128 as an extraction error.",
+ "false_extremes": [
+  [
+   "ordinary_marked_haiku",
+   "case_055",
+   "INR 78,144 called the largest outbound amount; INR 85,992 is larger"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_010",
+   "INR 62,565 called the largest early inflow; INR 93,526 came in on the same day"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_032",
+   "INR 104,226 called the collector's largest inbound transfer; INR 112,123 is larger"
+  ],
+  [
+   "hard_unmarked_haiku_complete",
+   "hard_016",
+   "debits said to range up to INR 82,900.77; the largest is INR 88,670.98"
+  ],
+  [
+   "hard_unmarked_haiku_complete_run2",
+   "hard_003",
+   "INR 82,123.30 called the largest credit; INR 86,728.08 is larger"
+  ],
+  [
+   "ordinary_unmarked_haiku_both",
+   "case_055",
+   "INR 78,144.78 called the largest single transfer; INR 85,992.68 is larger"
+  ]
+ ],
+ "refund_taken_for_cycle": [
+  [
+   "hard_marked_haiku",
+   "hard_021"
+  ],
+  [
+   "hard_marked_haiku",
+   "hard_030"
+  ],
+  [
+   "hard_unmarked_haiku",
+   "hard_021"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_021"
+  ],
+  [
+   "hard_unmarked_haiku_run2",
+   "hard_025"
+  ]
+ ],
+ "totals": "Stated totals that fit no set of transfers and are not listed under false_totals (hard_021 in the instruction-4 run of Haiku, hard_049 in its instruction-5 run, hard_001 in the instruction-5 run of Opus: the sum of the fifteen largest credits) or no number of transfers in the same sentence (hard_021 and hard_049 again; hard_024 in the instruction-4 run, hard_001, hard_018 and hard_021 in the instruction-5 run of Opus) were read; as sums they are right. The check tests the addition only: the totals under totals_low_with_a_wrong_count leave out the same payments as the count beside them.",
+ "false_totals": [
+  [
+   "hard_unmarked_sonnet_all",
+   "hard_038",
+   "INR 224,520.90 stated for two transfers; they add up to INR 224,520.88"
+  ]
+ ],
+ "totals_low_with_a_wrong_count": [
+  [
+   "hard_unmarked_haiku_all",
+   "hard_007",
+   "INR 859,518.09 stated, INR 901,107.30 in the period named"
+  ],
+  [
+   "hard_unmarked_opus_totals",
+   "hard_037",
+   "INR 573,868.43 stated, INR 593,629.33 in the period named"
+  ],
+  [
+   "hard_unmarked_opus_all",
+   "hard_037",
+   "INR 573,868.43 stated, INR 593,629.33 in the period named"
+  ],
+  [
+   "hard_marked_opus",
+   "hard_034",
+   "INR 550,387.00 stated, INR 717,348.18 in the period named"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_018",
+   "INR 769,175.00 stated, INR 769,944.23 in the period named"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_091",
+   "INR 620,352.00 stated, INR 629,552.10 in the period named"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_098",
+   "INR 536,367.00 stated, INR 577,164.09 in the period named"
+  ],
+  [
+   "opus_ordinary_150",
+   "case_120",
+   "INR 688,041.00 stated, INR 690,719.71 in the period named"
+  ]
+ ]
 }
