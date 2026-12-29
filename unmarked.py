@@ -1,9 +1,9 @@
-"""unmarked.py -- the same cases without the marks the generator leaves on its patterns (Section 8.7).
+"""unmarked.py -- the same cases without the marks the generator leaves on its patterns (Section 4.4).
 
 In the generated files the injected transactions of a case carry consecutive identifiers above all background
 identifiers, and their amounts are whole rupees, which background amounts almost never are. A narrator can
-therefore find the pattern without reading it. This script rewrites the evidence of the 50 harder cases and of
-50 ordinary cases: every transaction gets a random identifier, and injected and planted amounts get random paise
+therefore find the pattern without reading it. This script rewrites the evidence of the 50 harder and of all 150
+ordinary cases: every transaction gets a random identifier, and injected and planted amounts get random paise
 (a refund keeps the amount of the transfer it returns; a near-repeat keeps its paise). Fractions of a second are
 dropped, and a look-alike that preceded its original is moved behind it.
 Writes results/unmarked_{hard,ordinary}_{evidence,groundtruth,systemT}.json.
@@ -74,25 +74,21 @@ def template(ev, gt):
 def main():
     rng = random.Random(SEED)
     ids = [f"TX{i:07d}" for i in rng.sample(range(1, 170_000), 20_000)]
-    base = {x["case_id"] for x in a.load("haiku_base50_gen.json")}
-    for name, e, g, keep in (("hard", "hard_evidence.json", "hard_groundtruth.json", None),
-                             ("ordinary", "bench_seed7_evidence.json", "bench_seed7_groundtruth.json", base)):
-        G = {x["case_id"]: x for x in a.load(g)}
-        E, H, T, bad = [], [], [], 0
-        for ev in a.load(e):
-            if keep and ev["case_id"] not in keep:
-                continue
+    first = {x["case_id"] for x in a.load("haiku_base50_gen.json")}      # the 50 ordinary cases that were narrated
+    for name, e, g in (("hard", "hard_evidence.json", "hard_groundtruth.json"),
+                       ("ordinary", "bench_seed7_evidence.json", "bench_seed7_groundtruth.json")):
+        G, cases, done, bad = {x["case_id"]: x for x in a.load(g)}, a.load(e), {}, 0
+        # random numbers are drawn for the narrated cases first, so that extending the set leaves them unchanged
+        for ev in sorted(cases, key=lambda x: name == "ordinary" and x["case_id"] not in first):
             ev, gt = unmark(ev, G[ev["case_id"]], rng, ids)
             text, case = template(ev, gt)
             r = sb.score_narrative(text, case, ev, mode="EXT")
             bad += r["GP"] != 1 or r["ER"] != 1
-            E.append(ev)
-            H.append(gt)
-            T.append({"case_id": ev["case_id"], "narrative": text})
-        for part, x in (("evidence", E), ("groundtruth", H), ("systemT", T)):
+            done[ev["case_id"]] = ev, gt, {"case_id": ev["case_id"], "narrative": text}
+        for k, part in enumerate(("evidence", "groundtruth", "systemT")):
             with open(f"{a.RES}/unmarked_{name}_{part}.json", "w") as f:
-                json.dump(x, f, separators=(",", ":"), ensure_ascii=False)
-        print(name, len(E), "cases; template narratives below 1.0:", bad)
+                json.dump([done[c["case_id"]][k] for c in cases], f, separators=(",", ":"), ensure_ascii=False)
+        print(name, len(cases), "cases; template narratives below 1.0:", bad)
 
 
 if __name__ == "__main__":
