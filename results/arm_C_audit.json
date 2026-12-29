@@ -138,9 +138,9 @@
   "G_by_llama": {
    "claims": 1680,
    "rejected": 161,
-   "ill_typed": 309,
+   "ill_typed": 336,
    "flagged": 543,
-   "flagged_ill_typed": 309,
+   "flagged_ill_typed": 336,
    "totals_flagged": 45,
    "GP": 0.6901293303358891,
    "ER": 0.628806123067294

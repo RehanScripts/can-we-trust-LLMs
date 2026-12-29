@@ -53,20 +53,23 @@ def full(rx, x):
     return isinstance(x, str) and rx.fullmatch(x) is not None
 
 
+CHANNEL = re.compile("|".join(sb.CHANNELS), re.I)
+PLACE = re.compile("IN-[A-Z]{2}|Andhra Pradesh|Gujarat|Karnataka|Kerala|Madhya Pradesh|Maharashtra|Rajasthan|Tamil Nadu|"
+                   "Telangana|Uttar Pradesh|West Bengal")
+
+
 def well_typed(c):
-    """Every identifier/date slot holds a value of the right lexical kind.
-    Says nothing about whether the claim is true."""
+    """Every account, institution, transaction, date and channel slot holds a value of the right kind: a channel slot one of the
+    five channels, an institution slot no account, transaction, channel or state. Says nothing about whether the claim is true."""
     t, a = c[0], c[1:]
     if t == "ENTITY" or t in ("AGG_TOTAL_IN", "AGG_TOTAL_OUT"):
         return full(ACC, a[0])
     if t == "INST":
-        return isinstance(a[0], str) and bool(a[0]) and not (
-            ACC.fullmatch(a[0]) or TX.fullmatch(a[0]))
+        return isinstance(a[0], str) and bool(a[0]) and not any(full(rx, a[0]) for rx in (ACC, TX, CHANNEL, PLACE))
     if t in ("VALUE", "AGG_TXAMT"):
         return full(TX, a[0])
     if t == "CHANNEL":
-        return full(TX, a[0]) and isinstance(a[1], str) and a[1].strip().lower() not in (
-            "", "null", "none", "not specified", "unknown")
+        return full(TX, a[0]) and full(CHANNEL, a[1])
     if t == "TEMPORAL":
         return full(TX, a[0]) and full(DATE, a[1])
     if t == "REL":

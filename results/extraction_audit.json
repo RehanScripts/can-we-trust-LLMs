@@ -231,8 +231,8 @@
   "verdicts": {
    "supported": 4437,
    "inferential": 174,
-   "ill_typed_scored_as_fabrication": 1361,
-   "unsupported_well_typed": 1106,
+   "ill_typed_scored_as_fabrication": 1529,
+   "unsupported_well_typed": 938,
    "vacuously_supported": 3
   },
   "by_type": {
@@ -242,8 +242,8 @@
    },
    "INST": {
     "supported": 961,
-    "unsupported_well_typed": 32,
-    "ill_typed_scored_as_fabrication": 38
+    "ill_typed_scored_as_fabrication": 55,
+    "unsupported_well_typed": 15
    },
    "WINDOW": {
     "supported": 157,
@@ -269,9 +269,9 @@
     "supported": 627
    },
    "CHANNEL": {
-    "ill_typed_scored_as_fabrication": 178,
+    "ill_typed_scored_as_fabrication": 329,
     "supported": 170,
-    "unsupported_well_typed": 155
+    "unsupported_well_typed": 4
    },
    "ORDER": {
     "unsupported_well_typed": 99,
@@ -295,8 +295,8 @@
     "ill_typed_scored_as_fabrication": 6
    }
   },
-  "ill_typed_share_of_unsupported": 0.551682205107418,
-  "GP_excluding_ill_typed": 0.8276235181364211,
+  "ill_typed_share_of_unsupported": 0.6197811106607215,
+  "GP_excluding_ill_typed": 0.8488214155957834,
   "n_cases_GP_excluding": 148
  },
  "value_claims": {

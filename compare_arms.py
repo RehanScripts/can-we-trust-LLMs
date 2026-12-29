@@ -1,4 +1,4 @@
-"""compare_arms.py -- a second narrator and a second extractor (Section 8.6, Table 6).
+"""compare_arms.py -- a second narrator and a second extractor (Section 8.6, Table 4).
 
 Reads the arm C narratives (Claude Opus 5.6, 150 cases) and the claims that Claude Sonnet 5.6 extracted from
 the same 30 cases of arm G and arm C. Writes results/arm_C_audit.json. See results/claude_runs_manifest.json.

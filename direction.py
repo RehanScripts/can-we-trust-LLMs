@@ -9,6 +9,7 @@ ADV = r"(?:\s+(?:also|then|subsequently|later|additionally|further))*"
 SUBJ = re.compile(rf"\b{P}(?:,\s*ACC\d{{8}},?)?{LOC}*,?{ADV}\s+({SENT}|{RECV})\b")
 SUBJ_AND = re.compile(rf"\band\s+(?:then\s+|also\s+)?({SENT}|{RECV})\b|,\s*(?:then\s+)?({SENT}|{RECV})\b", re.I)
 FROM, TO = re.compile(rf"\bfrom\s+(?:account\s+)?{P}"), re.compile(rf"\bto\s+(?:account\s+)?{P}")
+PAIR = re.compile(rf"(?:^|[(:;,|\u2014\u2013-])\s*(ACC\d{{8}}){LOC}*\s*(?:(?:back\s+)?to|->|\u2192)\s*(ACC\d{{8}})")      # lists: "TX0140703: ACC a to ACC b"
 TXM = re.compile(r"TX\d{7}")
 AFTER = re.compile(r"\)?\s*(?:was\b|were\b|to\s+(?:ACC|the focal|account)|from\s+(?:ACC|the focal|account)|via\s+\w+\s+(?:to|from)\b)")
 
@@ -34,6 +35,9 @@ def asserted(u, ms, i, foc):
         seg = re.split(r",\s*and\s*$|;\s*and\s*$|\band\s+(?:the focal account|ACC\d{8})\b", seg)[0]
     if re.search(r"\bwhich\b|\brespectively\b|\bitself\b|to and from", u[:hi]) or re.search(r"\bvia\s+ACC", seg):
         return None, None
+    pair = set(PAIR.findall(seg))
+    if len(pair) == 1 and "respectively" not in u:
+        return pair.pop()
     fr, to = FROM.findall(seg), TO.findall(seg)
     if len(set(fr)) > 1 or len(set(to)) > 1:
         return None, None
